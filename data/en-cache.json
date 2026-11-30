@@ -1639,6 +1639,10 @@
 "e": "Dä Saint Nicholas ignites d'Liechter aa",
 "p": "Dä Sankt Nikolaus zündet d'Liechter aa"
 },
+"E Verhäxti Vollmondnacht mit dem Figurentheater Winterthur": {
+"e": "E Verhäxti Full Moon Night with the Figurentheater Winterthur",
+"p": "E Verhäxti Vollmondnacht mit dem Figurentheater Winterthur"
+},
 "EISDISCO": {
 "e": "Ice-disco",
 "p": "Eisdisco"
@@ -3939,6 +3943,10 @@
 "e": "Children's concert «Tschüss Parrot»",
 "p": "Kinderkonzert «Tschüss Papagei»"
 },
+"Kinderkonzert: Billy & Benno - GZ Oerlikon": {
+"e": "Children's concert: Billy & Benno - GZ Oerlikon",
+"p": "Kinderkonzert: Billy & Benno - GZ Oerlikon"
+},
 "Kinderkunstkurs: Korean Minhwa – der freundliche Tiger": {
 "e": "Children's Art Course: Korean Minhwa – the friendly tiger",
 "p": "Kinderkunstkurs: Korean Minhwa – der freundliche Tiger"
@@ -5747,6 +5755,10 @@
 "e": "Chopping Club",
 "p": "Schopfclub"
 },
+"Schubert Theater Wien «Circus Archetypus»": {
+"e": "Schubert Theater Wien «Circus Archetypus»",
+"p": "Schubert Theater Wien «Circus Archetypus»"
+},
 "Schulsilvester Zmorge im Familienzentrum": {
 "e": "Schulsilvester breakfast in the family center",
 "p": "Schulsilvester Frühstück im Familienzentrum"
@@ -6274,6 +6286,10 @@
 "The Singing Christmas Tree": {
 "e": "The Singing Christmas Tree",
 "p": "The Singing Christmas Tree"
+},
+"The Singing Christmas Tree und «Wiehnachtsmärt»": {
+"e": "The Singing Christmas Tree and «Wiehnachtsmärt»",
+"p": "The Singing Christmas Tree und «Wiehnachtsmärt»"
 },
 "Theater mit dem Kater": {
 "e": "Theatre with the hangover",
@@ -7398,6 +7414,10 @@
 "Ökum. Adventsfeier, Teufenbachweiher": {
 "e": "Ecum. Advent celebration, Teufenbachweiher",
 "p": "Ökum. Adventsfeier, Teufenbachweiher"
+},
+"Ökum. Adventsfeier, Teufenbachweiher (entfällt)": {
+"e": "Ecum. Advent celebration, Teufenbachweiher (not applicable)",
+"p": "Ökum. Adventsfeier, Teufenbachweiher (entfällt)"
 },
 "Ökum. Chinderfiir": {
 "e": "Ecum. Children's party",
