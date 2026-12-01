@@ -107,6 +107,10 @@
 "e": "7. Advent window 2026",
 "p": "7. Adventsfenster 2026"
 },
+"7ab7-Kino: «Asterix und das Königreich Nubien» – Ein neuer Asterix Film für die ganze Familie": {
+"e": "7ab7 Cinema: «Asterix and the Kingdom of Nubia» – A new Asterix film for the whole family",
+"p": "7ab7-Kino: «Asterix und das Königreich Nubien» – Ein neuer Asterix Film für die ganze Familie"
+},
 "8. Adventsfenster 2026": {
 "e": "8th Advent Window 2026",
 "p": "8. Adventsfenster 2026"
@@ -411,6 +415,10 @@
 "e": "Advent magic / Christmas market / candle pulling",
 "p": "Adventszauber / Weihnachtsmarkt / Kerzenziehen"
 },
+"Adventszauber bei Aquarina": {
+"e": "Advent Magic at Aquarina",
+"p": "Adventszauber bei Aquarina"
+},
 "Adventszauber in der LANDI Mönchaltorf": {
 "e": "Advent magic in the Landi Mönchaltorf",
 "p": "Adventszauber in der Landi Mönchaltorf"
@@ -519,6 +527,10 @@
 "e": "Cinderella",
 "p": "Aschenputtel"
 },
+"Atelier Adolf Holzmann im Advent, 6./ 13./ 20./ Dezember": {
+"e": "Atelier Adolf Holzmann im Advent, 6. / 13. / 20./ December",
+"p": "Atelier Adolf Holzmann im Advent, 6./ 13./ 20./ Dezember"
+},
 "Auf Kaktus-Safari mit Sara Dorn": {
 "e": "On cactus safari with Sara Dorn",
 "p": "Auf Kaktus-Safari mit Sara Dorn"
@@ -611,6 +623,10 @@
 "e": "Baby Massage Course Illnau",
 "p": "Baby Massage Kurs Illnau"
 },
+"Baby- & Kleinkinderschwimmen mit Aquakidz": {
+"e": "Baby & toddler swimming with Aquakidz",
+"p": "Baby- & Kleinkinderschwimmen mit Aquakidz"
+},
 "BabyTreff mit Mütter- und Väterberatung": {
 "e": "BabyTreff with Mother and Father Counselling",
 "p": "BabyTreff mit Mütter- und Väterberatung"
@@ -631,6 +647,14 @@
 "e": "Baby massage",
 "p": "Babymassage"
 },
+"Babyschwimmen mit AquaKidz – Sanfte Wassergewöhnung ab 4 Monate": {
+"e": "Baby swimming with AquaKidz – gentle water habitation from 4 months",
+"p": "Babyschwimmen mit AquaKidz – Sanfte Wassergewöhnung ab 4 Monate"
+},
+"Babyschwimmen mit Aquakidz - Sanfte Wassergewöhnung ab 4 Monate": {
+"e": "Baby swimming with Aquakidz - Gentle water habitation from 4 months",
+"p": "Babyschwimmen mit Aquakidz - Sanfte Wassergewöhnung ab 4 Monate"
+},
 "Bad & Wellness": {
 "e": "Bath & Wellness",
 "p": "Bad & Wellness"
@@ -642,6 +666,14 @@
 "Bastelangebot für Kinder mit Verpflegung": {
 "e": "Handicrafts for children with food",
 "p": "Bastelangebot für Kinder mit Verpflegung"
+},
+"Basteln für Kinder 2. und 3. Klasse": {
+"e": "Crafting for children 2nd and 3rd grade",
+"p": "Basteln für Kinder 2. und 3. Klasse"
+},
+"Basteln für Kindergarten Kinder und 1. Klasse": {
+"e": "Crafting for kindergarten children and 1st grade",
+"p": "Basteln für Kindergarten Kinder und 1. Klasse"
 },
 "Basteln für schulpflichtige Kinder": {
 "e": "Crafting for school children",
@@ -910,6 +942,10 @@
 "Buchstart - Reim und Spiel": {
 "e": "Bookstart - Rhyme and game",
 "p": "Buchstart - Reim und Spiel"
+},
+"Buchstart - Reim und Spiel mit Lotta": {
+"e": "Book start - rhyme and game with Lotta",
+"p": "Buchstart - Reim und Spiel mit Lotta"
 },
 "Buchstart - Sprache entdecken": {
 "e": "Bookstart - Discover language",
@@ -1779,6 +1815,10 @@
 "e": "Elki-Treff",
 "p": "Elki-Treff"
 },
+"Elkoki-Tag": {
+"e": "Elkoki Day",
+"p": "Elkoki-Tag"
+},
 "Eltern-Coaching": {
 "e": "Parent coaching",
 "p": "Eltern-Coaching"
@@ -1863,6 +1903,10 @@
 "e": "First aid course 0-4 years",
 "p": "Erste Hilfe Kurs 0-4 Jahre"
 },
+"Erweiterungsbau Kunsthaus": {
+"e": "Extension building Kunsthaus",
+"p": "Erweiterungsbau Kunsthaus"
+},
 "Erziehungsberatung im ElKi": {
 "e": "Education counseling in ElKi",
 "p": "Erziehungsberatung im ElKi"
@@ -1927,6 +1971,10 @@
 "e": "Eucharistic celebration with the sending of the Star Singers27",
 "p": "Eucharistiefeier mit Aussendung der Sternsingern27"
 },
+"Eucharistiefeier mit Aussendung unserer Sternsinger": {
+"e": "Eucharistic celebration with the sending of our Sternsinger",
+"p": "Eucharistiefeier mit Aussendung unserer Sternsinger"
+},
 "Eucharistiefeier mit Kindersegnung": {
 "e": "Eucharistic Celebration with Child Blessing",
 "p": "Eucharistiefeier mit Kindersegnung"
@@ -1951,9 +1999,17 @@
 "e": "Eucharistic celebration of the Feast of the Holy Family",
 "p": "Eucharistiefeier zum Fest der Heiligen Familie"
 },
+"Eucharistiefeier zur Rückkehr der Sternsinger": {
+"e": "Eucharistic celebration on the return of the Sternsinger",
+"p": "Eucharistiefeier zur Rückkehr der Sternsinger"
+},
 "Eucharistiefeier, Familiengottesdienst mit den Erstklässlern": {
 "e": "Eucharistic celebration, family service with the first graders",
 "p": "Eucharistiefeier, Familiengottesdienst mit den Erstklässlern"
+},
+"Eucharistiefeier, Festgottesdienst Patrozinium St. Antonius": {
+"e": "Eucharistic Celebration, Festive Service Patrocinium St. Antonius",
+"p": "Eucharistiefeier, Festgottesdienst Patrozinium St. Antonius"
 },
 "Eucharistiefeier: Familien-Gottesdienst mit Krippenspiel": {
 "e": "Eucharistic celebration: Family service with nativity play",
@@ -2251,6 +2307,10 @@
 "e": "Family service with the Sternsingeren",
 "p": "Familiengottesdienst mit den Sternsingern"
 },
+"Familiengottesdienst ohne Kommunion in Männedorf": {
+"e": "Family service without communion in Männedorf",
+"p": "Familiengottesdienst ohne Kommunion in Männedorf"
+},
 "Familiengottesdienst und Kinderliturgie mit Empfang der Sternsinger": {
 "e": "Family service and children's liturgy with reception of the Sternsinger",
 "p": "Familiengottesdienst und Kinderliturgie mit Empfang der Sternsinger"
@@ -2547,6 +2607,10 @@
 "e": "Celebrations with the little ones and de Grosse",
 "p": "Feiern mit den Kleinen und de Grosse"
 },
+"Fiire mit de Chliine zu Weihnachten in Uetikon": {
+"e": "Celebrating with the little ones for Christmas in Uetikon",
+"p": "Feiern mit den Kleinen zu Weihnachten in Uetikon"
+},
 "Fiire mit de Chliine zur Fasnacht": {
 "e": "Celebrating with the little ones for Carnival",
 "p": "Feiern mit den Kleinen zur Fasnacht"
@@ -2582,6 +2646,10 @@
 "Fingerspiele und Kinderverse": {
 "e": "Finger games and children's verses",
 "p": "Fingerspiele und Kinderverse"
+},
+"Finissage mit Samichlaus-Besuch": {
+"e": "Finissage with Saint Nicholas visit",
+"p": "Finissage mit Sankt Nikolaus-Besuch"
 },
 "FinkeZwitschere": {
 "e": "FinkeTwitters",
@@ -2686,6 +2754,10 @@
 "Funkesamschtig": {
 "e": "Spark-powerful",
 "p": "Funkesamschtig"
+},
+"Fussballcamp Richterswil": {
+"e": "Football camp Richterswil",
+"p": "Fussballcamp Richterswil"
 },
 "Fussballplausch Rickenbach": {
 "e": "Football chat Rickenbach",
@@ -3307,6 +3379,10 @@
 "e": "Informações sobre o sistema escolar de Zurique",
 "p": "Informações sobre o sistema escolar de Zurique"
 },
+"Intensiv-Ferienkurse Sportferien 2027": {
+"e": "Intensive holiday courses Sport holidays 2027",
+"p": "Intensiv-Ferienkurse Sportferien 2027"
+},
 "JETZT - Der Zauber des Augenblicks": {
 "e": "Now - The spell of the moment",
 "p": "Jetzt - Der Zauber des Augenblicks"
@@ -3318,6 +3394,10 @@
 "Jahreskonzert 2027 - Harmoniemusik Wald (Familienkonzert)": {
 "e": "Annual Concert 2027 - Harmoniemusik Wald (Family Concert)",
 "p": "Jahreskonzert 2027 - Harmoniemusik Wald (Familienkonzert)"
+},
+"Jahresschlusskonzert 2026 | Familienkonzert": {
+"e": "End of year concert 2026 的 Family concert",
+"p": "Jahresschlusskonzert 2026 | Familienkonzert"
 },
 "Jeden 1. u d 3. Sonntag im Monat von 11:00-16:00, oder nach Absprache.": {
 "e": "Every 1st and 3rd Sunday of the month from 11:00-16:00, or by appointment.",
@@ -3354,6 +3434,10 @@
 "Jugendtreff": {
 "e": "Youth meeting",
 "p": "Jugendtreff"
+},
+"Jugi Chill": {
+"e": "Jugi Chill",
+"p": "Jugi Chill"
 },
 "Jungscharnachmittag": {
 "e": "Boys' afternoon",
@@ -3843,6 +3927,10 @@
 "e": "Kinderfilm 'Minions & Monster'",
 "p": "Kinderfilm 'Minions & Monster'"
 },
+"Kinderfilm: » De Rägebogefisch» – Der Fisch mit den schillernden Schuppen wagt den Sprung – beziehungsweise den Schwumm – auf die grosse Leinwand!": {
+"e": "Kinderfilm: » De Rägebogefisch« – The fish with the dazzling scales dares to jump – or the swum – onto the big screen!",
+"p": "Kinderfilm: » De Rägebogefisch» – Der Fisch mit den schillernden Schuppen wagt den Sprung – beziehungsweise den Schwumm – auf die grosse Leinwand!"
+},
 "Kinderfreundliches Restaurant mit einem erneuerten Spielplatz und Sitzplätzen direkt am Rheinufer. Laut Eintrag täglich ab 9 Uhr geöffnet.": {
 "e": "Child-friendly restaurant with a renewed playground and seating directly on the banks of the Rhine. According to entry open daily from 9 o'clock.",
 "p": "Kinderfreundliches Restaurant mit einem erneuerten Spielplatz und Sitzplätzen direkt am Rheinufer. Laut Eintrag täglich ab 9 Uhr geöffnet."
@@ -3862,6 +3950,14 @@
 "Kindergottesdienst": {
 "e": "Children's Service",
 "p": "Kindergottesdienst"
+},
+"Kindergottesdienst im Pfarreizentrum Hirzel": {
+"e": "Children's service in the parish centre of Hirzel",
+"p": "Kindergottesdienst im Pfarreizentrum Hirzel"
+},
+"Kindergottesdienst in Männedorf": {
+"e": "Children's service in Männedorf",
+"p": "Kindergottesdienst in Männedorf"
 },
 "Kindergottesdienst zum Sami-": {
 "e": "Children's service to the Sami-",
@@ -3946,6 +4042,10 @@
 "Kinderkonzert: Billy & Benno - GZ Oerlikon": {
 "e": "Children's concert: Billy & Benno - GZ Oerlikon",
 "p": "Kinderkonzert: Billy & Benno - GZ Oerlikon"
+},
+"Kinderkonzert: Duo Firlifant mit «D’Geschicht vom FIRLI GwunderFANT» – Ein tierisches Mitmachkonzert": {
+"e": "Children's concert: Duo Firlifant with «D-History of the Firli GwunderFANT» – An animal participation concert",
+"p": "Kinderkonzert: Duo Firlifant mit «D’Geschicht vom Firli GwunderFANT» – Ein tierisches Mitmachkonzert"
 },
 "Kinderkunstkurs: Korean Minhwa – der freundliche Tiger": {
 "e": "Children's Art Course: Korean Minhwa – the friendly tiger",
@@ -4191,6 +4291,10 @@
 "e": "Knirpsenreff in the game room",
 "p": "Knirpsentreff im Spielzimmer"
 },
+"Koffer Kino Kamishibai": {
+"e": "Suitcase Cinema Kamishibai",
+"p": "Koffer Kino Kamishibai"
+},
 "Koffer-Kino ( Kamishi Bai)": {
 "e": "Suitcase cinema ( Kamishi Bai)",
 "p": "Koffer-Kino ( Kamishi Bai)"
@@ -4270,6 +4374,10 @@
 "Kranzen - GZ Riesbach": {
 "e": "Cranes - GZ Riesbach",
 "p": "Kranzen - GZ Riesbach"
+},
+"Kreativ mitenand!": {
+"e": "Creative mitenand!",
+"p": "Kreativ mitenand!"
 },
 "Kreativ zwischen Kakteen": {
 "e": "Creative between cacti",
@@ -4523,6 +4631,18 @@
 "e": "Lisa Brunner in the local museum Küsnacht",
 "p": "Lisa Brunner im Ortsmuseum Küsnacht"
 },
+"Literatur: Katinka Ruffieux: «Zu wenig vom Guten» – Literatur in Pfäffikon – Thema: familienverstrickt": {
+"e": "Literature: Katinka Ruffieux: «Too little of good» – Literature in Pfäffikon – Topic: family entangled",
+"p": "Literatur: Katinka Ruffieux: «Zu wenig vom Guten» – Literatur in Pfäffikon – Thema: familienverstrickt"
+},
+"Literatur: Katja Früh: «Vielleicht ist die Liebe so» – Wie geht man mit einer narzisstischen und übergriffigen Mutter um, die Ihrem Leben mit 70 ein Ende setzen will? – Literatur in Pfäffikon – Thema: familienverstrickt": {
+"e": "Literature: Katja Früh: \"Perhaps love is like this\" – How do you deal with a narcissistic and overt mother who wants to put an end to her life at 70? – Literature in Pfäffikon – Subject: Family entangled",
+"p": "Literatur: Katja Früh: «Vielleicht ist die Liebe so» – Wie geht man mit einer narzisstischen und übergriffigen Mutter um, die Ihrem Leben mit 70 ein Ende setzen will? – Literatur in Pfäffikon – Thema: familienverstrickt"
+},
+"Literatur: Thilo Krause: «Jetzt, wo du ein Held bist» – Mit Wärme und Witz erzählt Thilo Krause vom Leben des 12-jährigen Toni in Dresden vor dem Fall der Mauer – Literatur in Pfäffikon – Thema: familienverstrickt": {
+"e": "Literature: Thilo Krause: \"Now that you are a hero\" – Thilo Krause tells with warmth and wit about the life of 12-year-old Toni in Dresden before the fall of the Wall – Literature in Pfäffikon – Theme: family entangled",
+"p": "Literatur: Thilo Krause: «Jetzt, wo du ein Held bist» – Mit Wärme und Witz erzählt Thilo Krause vom Leben des 12-jährigen Toni in Dresden vor dem Fall der Mauer – Literatur in Pfäffikon – Thema: familienverstrickt"
+},
 "Lorenz Paulis Erzähltheater": {
 "e": "Lorenz Pauli's Narrative Theatre",
 "p": "Lorenz Paulis Erzähltheater"
@@ -4639,6 +4759,10 @@
 "e": "Meier's Christmas Magic",
 "p": "Meiers Weihnachtszauber"
 },
+"MiKi* - Mitmachkirche für Kinder": {
+"e": "MiKi* - Church for children",
+"p": "MiKi* - Mitmachkirche für Kinder"
+},
 "Micro-OL": {
 "e": "Micro-OL",
 "p": "Micro-OL"
@@ -4747,6 +4871,10 @@
 "e": "Mitenand Treff",
 "p": "Mitenand Treff"
 },
+"Mitmach-Café - GZ Loogarten": {
+"e": "Joining Café - GZ Loogarten",
+"p": "Mitmach-Café - GZ Loogarten"
+},
 "Mitmachgeschichte - \"Fröhliche Winternacht\" mit Jennifer Wabel": {
 "e": "Joining Story - \"Happy Winter Night\" with Jennifer Wabel",
 "p": "Mitmachgeschichte - \"Fröhliche Winternacht\" mit Jennifer Wabel"
@@ -4846,6 +4974,10 @@
 "Märli - Frau Holle": {
 "e": "Märli - Mrs Holle",
 "p": "Märli - Frau Holle"
+},
+"Märli - Spannende Abenteuer in der Bibliothek": {
+"e": "Märli - Exciting adventures in the library",
+"p": "Märli - Spannende Abenteuer in der Bibliothek"
 },
 "Märli Nachmittag": {
 "e": "Marli afternoon",
@@ -5139,9 +5271,25 @@
 "e": "Easter cakes in the Bibi",
 "p": "Osterbasteln in der Bibi"
 },
+"Osterweg": {
+"e": "Easter Trail",
+"p": "Osterweg"
+},
 "Outdoor Escape: Die Rache des Schneemanns": {
 "e": "Outdoor Escape: The Revenge of the Snowman",
 "p": "Outdoor Escape: Die Rache des Schneemanns"
+},
+"Outdoorcamp Männedorf": {
+"e": "Outdoorcamp Männedorf",
+"p": "Outdoorcamp Männedorf"
+},
+"Outdoorcamp Richterswil": {
+"e": "Outdoorcamp Richterswil",
+"p": "Outdoorcamp Richterswil"
+},
+"Outdoorcamp Wallisellen": {
+"e": "Outdoorcamp Wallisellen",
+"p": "Outdoorcamp Wallisellen"
 },
 "Ovaler Burghügel mit Mauerspuren, umgeben von einem Wall mit zwei Öffnungen. Wohl ursprünglich frühmittelalterliche Motte, die im 13. Jh. in eine Steinburg umgewandelt wurde. Die Herren v. Hengart erw": {
 "e": "Oval castle hill with traces of the wall, surrounded by a wall with two openings. Probably originally early medieval moth, which was converted into a stone castle in the 13th century.",
@@ -5226,6 +5374,18 @@
 "Polarzauber am Hauptbahnhof Zürich": {
 "e": "Polarzauber at Zurich Central Station",
 "p": "Polarzauber am Hauptbahnhof Zürich"
+},
+"Polysport-Camp für Kids von 4 - 13 Jahren": {
+"e": "Polysport Camp for kids from 4 - 13 years",
+"p": "Polysport-Camp für Kids von 4 - 13 Jahren"
+},
+"Polysportcamp Hinwil": {
+"e": "Polysportcamp Hinwil",
+"p": "Polysportcamp Hinwil"
+},
+"Popcorn Kino": {
+"e": "Popcorn Cinema",
+"p": "Popcorn Kino"
 },
 "Portugiesische Kindergeschichten inkl. Live-Musik aus Portugal": {
 "e": "Portuguese children's stories including live music from Portugal",
@@ -5443,7 +5603,15 @@
 "e": "Slide, Climbing castle, Baby swing, Children swing, Sandpit, Water games, Climbing scaffold",
 "p": "Rutschbahn, Kletterburg, Baby-Schaukel, Kinder-Schaukel, Sandkasten, Wasserspiele, Klettergerüst"
 },
+"Räbelicht schnitzen": {
+"e": "Carving tanning",
+"p": "Räbelicht schnitzen"
+},
 "Räbeliechtli-Umzug": {
+"e": "Turnip lantern removal",
+"p": "Rübenlaternen-Umzug"
+},
+"Räbeliechtliumzug": {
 "e": "Turnip lantern removal",
 "p": "Rübenlaternen-Umzug"
 },
@@ -5838,6 +6006,10 @@
 "So ein Chaos!": {
 "e": "What a mess!",
 "p": "So ein Chaos!"
+},
+"Sommerferien": {
+"e": "Summer holidays",
+"p": "Sommerferien"
 },
 "Sommerfest - Fiire mit de Chliine": {
 "e": "Summer Festival - Celebrations with the little ones",
@@ -6239,6 +6411,10 @@
 "e": "Dance at Lake 2026",
 "p": "Tanz am See 2026"
 },
+"Tanzcamp Uetikon am See": {
+"e": "Tanzcamp Uetikon am See",
+"p": "Tanzcamp Uetikon am See"
+},
 "Taschenlampenführung für Kinder": {
 "e": "Flashlight guide for children",
 "p": "Taschenlampenführung für Kinder"
@@ -6487,6 +6663,10 @@
 "e": "Reading afternoon in Purzelhuus",
 "p": "Vorlesenachmittag im Purzelhuus"
 },
+"Vorlesestunde Elternverein Kilchberg": {
+"e": "Reading lesson Elternverein Kilchberg",
+"p": "Vorlesestunde Elternverein Kilchberg"
+},
 "Vorlesezeit": {
 "e": "Reading time",
 "p": "Vorlesezeit"
@@ -6550,6 +6730,10 @@
 "Wandertheater Compagnie Pas de Deux und Gäste": {
 "e": "Wandertheater Compagnie Pas de Deux and guests",
 "p": "Wandertheater Compagnie Pas de Deux und Gäste"
+},
+"Wangemer Adventskalender beim Dorfbrunnen": {
+"e": "Wangemer Advent Calendar at the village fountain",
+"p": "Wangemer Adventskalender beim Dorfbrunnen"
 },
 "Wannen für die Gelbbauchunke": {
 "e": "Baths for the yellow belly",
@@ -6655,6 +6839,10 @@
 "e": "Christmas tins for children",
 "p": "Weihnachtsbasteln für Kinder"
 },
+"Weihnachtsbaumverkauf": {
+"e": "Christmas tree sale",
+"p": "Weihnachtsbaumverkauf"
+},
 "Weihnachtsbazar - GZ Schindlergut": {
 "e": "Christmas bazar - GZ Schindlergut",
 "p": "Weihnachtsbazar - GZ Schindlergut"
@@ -6714,6 +6902,10 @@
 "Weihnachtsgottesdienst mit Krippenspiel": {
 "e": "Christmas service with nativity play",
 "p": "Weihnachtsgottesdienst mit Krippenspiel"
+},
+"Weihnachtsguetsli backen in der Burg": {
+"e": "Baking Christmas guetsli in the castle",
+"p": "Weihnachtsguetsli backen in der Burg"
 },
 "Weihnachtsguetzli backen": {
 "e": "Bake Christmas cookies",
@@ -7195,6 +7387,10 @@
 "e": "Two playgrounds at the hotel",
 "p": "Zwei Spielplätze beim Hotel"
 },
+"Zwei halbrunde Gräben mit Wall und Fundamentpartien einer polygonalen Ringmauer erhalten.": {
+"e": "Two semicircular trenches with wall and foundations of a polygonal ring wall are preserved.",
+"p": "Zwei halbrunde Gräben mit Wall und Fundamentpartien einer polygonalen Ringmauer erhalten."
+},
 "Zweisprachige Kinderlesung: Ana Sofia und die Tränenwolke": {
 "e": "Bilingual Children's Reading: Ana Sofia and the Tear Cloud",
 "p": "Zweisprachige Kinderlesung: Ana Sofia und die Tränenwolke"
@@ -7450,6 +7646,10 @@
 "Ökumenischer Familiengottesdienst (Suppentag)": {
 "e": "Ecumenical Family Service (Suppentag)",
 "p": "Ökumenischer Familiengottesdienst (Suppentag)"
+},
+"Ökumenischer Gottesdienst": {
+"e": "Ecumenical Worship",
+"p": "Ökumenischer Gottesdienst"
 },
 "Ökumenischer Kindergottesdienst": {
 "e": "Ecumenical Children's Service",
