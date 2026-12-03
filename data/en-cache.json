@@ -47,6 +47,10 @@
 "e": "16. Advent Window 2026",
 "p": "16. Adventsfenster 2026"
 },
+"16GB: TISCHTENNISPLATTEN-POLITIK": {
+"e": "16gb: table tennis board policy",
+"p": "16gb: tischtennisplatten-politik"
+},
 "17. Adventsfenster 2026": {
 "e": "17th Advent Window 2026",
 "p": "17. Adventsfenster 2026"
@@ -126,6 +130,10 @@
 "ABGESAGT - Buchstart - Sprache entdecken": {
 "e": "Canceled - Bookstart - Discover language",
 "p": "Abgesagt - Buchstart - Sprache entdecken"
+},
+"ABO EXTRA": {
+"e": "Extra subscription",
+"p": "Abo extra"
 },
 "ABRI - DAS VERMÄCHTNIS DER GEFÄHRTEN": {
 "e": "Abri - the legacy of the companions",
@@ -915,6 +923,10 @@
 "e": "Visit to Saint Nicholas",
 "p": "Besuch beim Sankt Nikolaus"
 },
+"Buchser Fasnacht 2027": {
+"e": "Buchser Fasnacht 2027",
+"p": "Buchser Fasnacht 2027"
+},
 "Buchspatz": {
 "e": "Penalty",
 "p": "Buchspatz"
@@ -1018,6 +1030,10 @@
 "Buchstart-Treff \"Reim und Spiel\"": {
 "e": "Book Start Treff \"Rhyme and Game\"",
 "p": "Buchstart-Treff \"Reim und Spiel\""
+},
+"Buchstart-Treff \"Reim und Spiele\"": {
+"e": "Book Start Treff \"Rhyme and Games\"",
+"p": "Buchstart-Treff \"Reim und Spiele\""
 },
 "Buchstart: Reim und Spiel": {
 "e": "Book Start: Rhyme and Game",
@@ -1398,6 +1414,10 @@
 "DER KLEINE PRINZ": {
 "e": "The little prince",
 "p": "Der kleine prinz"
+},
+"DIE DREI ???": {
+"e": "The three???",
+"p": "Die drei ???"
 },
 "DIY: Adventskranzbinden": {
 "e": "DIY: Advent wreath bindings",
@@ -1983,6 +2003,10 @@
 "e": "Eucharistic Celebration with Child Blessing",
 "p": "Eucharistiefeier mit Kindersegnung"
 },
+"Eucharistiefeier mit Tauferneuerung der Erstkommunikanten": {
+"e": "Eucharistic Celebration with Renewal of the Baptism of the First communicators",
+"p": "Eucharistiefeier mit Tauferneuerung der Erstkommunikanten"
+},
 "Eucharistiefeier mit den": {
 "e": "Eucharistic celebration with the",
 "p": "Eucharistiefeier mit den"
@@ -2435,6 +2459,10 @@
 "e": "Family meeting",
 "p": "Familientreff"
 },
+"Familientreff - Puzzeln": {
+"e": "Family meeting - Puzzles",
+"p": "Familientreff - Puzzeln"
+},
 "Familientreff Winterhalbjahr 2026/2027": {
 "e": "Family meeting winter half year 2026/2027",
 "p": "Familientreff Winterhalbjahr 2026/2027"
@@ -2446,6 +2474,14 @@
 "Familientreff: Mandalabilder ausmalen": {
 "e": "Family meeting: colouring mandala images",
 "p": "Familientreff: Mandalabilder ausmalen"
+},
+"Familienverein - Frühlingsbörse": {
+"e": "Family Association - Spring Exchange",
+"p": "Familienverein - Frühlingsbörse"
+},
+"Familienverein - Osterspaziergang": {
+"e": "Family club - Easter walk",
+"p": "Familienverein - Osterspaziergang"
 },
 "Familienverein am Weihnachtsmarkt": {
 "e": "Family Association at the Christmas Market",
@@ -3298,6 +3334,10 @@
 "Hotel Sonne Küsnacht - Winterzaubergarten": {
 "e": "Hotel Sonne Küsnacht - Winter Magic Garden",
 "p": "Hotel Sonne Küsnacht - Winterzaubergarten"
+},
+"Hunde-Erzählcafé": {
+"e": "Dog Telling Café",
+"p": "Hunde-Erzählcafé"
 },
 "Häsli Turne": {
 "e": "Häsli Turne",
@@ -4255,6 +4295,10 @@
 "e": "Church Kunterbunt «I keep you» Annual draw 2027",
 "p": "Kirche Kunterbunt «ich halte dich» Jahreslosung 2027"
 },
+"Kirche Kunterbunt – frech und wild und wundervoll": {
+"e": "Church of Kunterbunt – cheeky and wild and wonderful",
+"p": "Kirche Kunterbunt – frech und wild und wundervoll"
+},
 "Kirche-für-Kinder (2.KG-1.Kl.) Unti-Treff": {
 "e": "Church-for-children (2.KG-1.Kl.) Unti-Treff",
 "p": "Kirche-für-Kinder (2.KG-1.Kl.) Unti-Treff"
@@ -4414,6 +4458,10 @@
 "Kreativ zwischen Kakteen": {
 "e": "Creative between cacti",
 "p": "Kreativ zwischen Kakteen"
+},
+"KreativSamstag - Osterwoche": {
+"e": "CreativeSaturday - Easter Week",
+"p": "KreativSamstag - Osterwoche"
 },
 "Kreativer Nachmittag mit Robotik und Coding für Kinder": {
 "e": "Creative afternoon with robotics and coding for children",
@@ -5327,6 +5375,10 @@
 "e": "Outdoor camp Hinwil",
 "p": "Outdoorcamp Hinwil"
 },
+"Outdoorcamp Horgen": {
+"e": "Outdoor Camp Horgen",
+"p": "Outdoorcamp Horgen"
+},
 "Outdoorcamp Männedorf": {
 "e": "Outdoorcamp Männedorf",
 "p": "Outdoorcamp Männedorf"
@@ -5358,6 +5410,10 @@
 "Paar bleiben mit kleinen Kindern": {
 "e": "Couple stay with small children",
 "p": "Paar bleiben mit kleinen Kindern"
+},
+"Palmbuschbinden": {
+"e": "Palmbusch bindings",
+"p": "Palmbuschbinden"
 },
 "Panorama view of the Alps, Ruine Schauenberg": {
 "e": "Panorama view of the Alps, Ruine Schauenberg",
@@ -5642,6 +5698,10 @@
 "Rorate-Zmorge für Alle": {
 "e": "Rorate breakfast for all",
 "p": "Rorate-Frühstück für Alle"
+},
+"Rosenbingo in der Dorflinde": {
+"e": "Rosenbingo in the villagelinde",
+"p": "Rosenbingo in der Dorflinde"
 },
 "Rumpelstilzli": {
 "e": "Rumpelstilzli",
@@ -6663,6 +6723,10 @@
 "e": "Rental: Local association Hegi",
 "p": "Vermietung: Ortsverein Hegi"
 },
+"Vernissage Neujahrsblatt 2027": {
+"e": "Opening New Year's Day 2027",
+"p": "Vernissage Neujahrsblatt 2027"
+},
 "Verse, Lieder und Geschichten für die Kleinsten - Buchstart": {
 "e": "Verses, songs and stories for the youngest - book start",
 "p": "Verse, Lieder und Geschichten für die Kleinsten - Buchstart"
@@ -6839,6 +6903,10 @@
 "e": "Christmas for all",
 "p": "Weihnachten für alle"
 },
+"Weihnachten im SJO: Trio Les Canaches": {
+"e": "Christmas at the SJO: Trio Les Canaches",
+"p": "Weihnachten im SJO: Trio Les Canaches"
+},
 "Weihnachtliche Aquarell Karten gestalten": {
 "e": "Design Christmas Watercolor Cards",
 "p": "Weihnachtliche Aquarell Karten gestalten"
@@ -6970,6 +7038,10 @@
 "Weihnachtsgeschichten": {
 "e": "Christmas Stories",
 "p": "Weihnachtsgeschichten"
+},
+"Weihnachtsgottesdienst": {
+"e": "Christmas service",
+"p": "Weihnachtsgottesdienst"
 },
 "Weihnachtsgottesdienst mit Krippenspiel": {
 "e": "Christmas service with nativity play",
@@ -7226,6 +7298,10 @@
 "Winterzauber": {
 "e": "Winter magic",
 "p": "Winterzauber"
+},
+"Winterzauber - GZ Grünau": {
+"e": "Winter magic - GZ Grünau",
+"p": "Winterzauber - GZ Grünau"
 },
 "Winterzauber Weihnachtsmarkt": {
 "e": "Winter magic Christmas market",
