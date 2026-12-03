@@ -1,6 +1,33 @@
 {
- "stand": "2026-11-20",
+ "stand": "2026-12-03",
  "g": {
+  "aeugst": {
+   "pages": 3,
+   "items": [
+    {
+     "n": "Kinderkrippe Coccolino",
+     "k": "kita",
+     "w": "http://www.coccolino.ch/kinderkrippe-aeugst-am-albis",
+     "u": "https://www.aeugst-albis.ch/bildung-gesellschaft/gesellschaft/familienergaenzende-kinderbetreuung.html/554",
+     "src": "https://www.aeugst-albis.ch/bildung-gesellschaft/gesellschaft/familienergaenzende-kinderbetreuung.html/554"
+    },
+    {
+     "n": "Spielgruppe Räupli",
+     "k": "spiel",
+     "w": "",
+     "u": "https://www.aeugst-albis.ch/bildung-gesellschaft/gesellschaft/familienergaenzende-kinderbetreuung/spielgruppe-raeupli.html/556",
+     "src": "https://www.aeugst-albis.ch/bildung-gesellschaft/gesellschaft/familienergaenzende-kinderbetreuung.html/554"
+    },
+    {
+     "n": "Tagesfamilien des Bezirks Affoltern",
+     "k": "kita",
+     "w": "https://www.tagesfamilien-aaa.ch/",
+     "u": "https://www.aeugst-albis.ch/bildung-gesellschaft/gesellschaft/familienergaenzende-kinderbetreuung.html/554",
+     "src": "https://www.aeugst-albis.ch/bildung-gesellschaft/gesellschaft/familienergaenzende-kinderbetreuung.html/554"
+    }
+   ],
+   "alt": 1
+  },
   "hedingen": {
    "pages": 2,
    "items": [
@@ -56,32 +83,56 @@
    ],
    "alt": 1
   },
-  "aeugst": {
-   "pages": 3,
+  "kappelamalbis": {
+   "pages": 12,
    "items": [
     {
-     "n": "Kinderkrippe Coccolino",
+     "n": "Kindergarten Uerzlikon",
      "k": "kita",
-     "w": "http://www.coccolino.ch/kinderkrippe-aeugst-am-albis",
-     "u": "https://www.aeugst-albis.ch/bildung-gesellschaft/gesellschaft/familienergaenzende-kinderbetreuung.html/554",
-     "src": "https://www.aeugst-albis.ch/bildung-gesellschaft/gesellschaft/familienergaenzende-kinderbetreuung.html/554"
-    },
+     "w": "http://www.primarschulekappel.ch/",
+     "u": "https://www.kappel-am-albis.ch/kindergarten",
+     "src": "https://www.kappel-am-albis.ch/gk-schulefreizeit/kapitel/2855",
+     "a": "Hauptikonerstrasse 5, Uerzlikon Tel. 044 764 16 45 sc",
+     "plz": "8926"
+    }
+   ]
+  },
+  "affolternamalbis": {
+   "pages": 15,
+   "items": [
     {
-     "n": "Spielgruppe Räupli",
-     "k": "spiel",
-     "w": "",
-     "u": "https://www.aeugst-albis.ch/bildung-gesellschaft/gesellschaft/familienergaenzende-kinderbetreuung/spielgruppe-raeupli.html/556",
-     "src": "https://www.aeugst-albis.ch/bildung-gesellschaft/gesellschaft/familienergaenzende-kinderbetreuung.html/554"
-    },
-    {
-     "n": "Tagesfamilien des Bezirks Affoltern",
+     "n": "hier",
      "k": "kita",
      "w": "https://www.tagesfamilien-aaa.ch/",
-     "u": "https://www.aeugst-albis.ch/bildung-gesellschaft/gesellschaft/familienergaenzende-kinderbetreuung.html/554",
-     "src": "https://www.aeugst-albis.ch/bildung-gesellschaft/gesellschaft/familienergaenzende-kinderbetreuung.html/554"
+     "u": "https://www.stadtaffoltern.ch/kinderbetreuung",
+     "src": "https://www.stadtaffoltern.ch/kinderbetreuung"
+    },
+    {
+     "n": "Menüpläne Tagesstrukturen",
+     "k": "kita",
+     "w": "https://www.psa.ch/betreuungsangebote/9451",
+     "u": "https://www.psa.ch/",
+     "src": "https://www.psa.ch/"
+    },
+    {
+     "n": "Regionalbibliothek",
+     "k": "bib",
+     "w": "",
+     "u": "https://www.stadtaffoltern.ch/_rte/thema2/62995",
+     "src": "https://www.stadtaffoltern.ch/freizeit-kultur"
+    },
+    {
+     "n": "Jugendtreff Hirtschür",
+     "k": "treff",
+     "w": "http://www.ja-aaa.ch/",
+     "u": "https://www.stadtaffoltern.ch/_rte/sehenswuerdigkeit/10351",
+     "src": "https://www.stadtaffoltern.ch/sportanlagen",
+     "a": "Jonentalstrasse 3, Affoltern am Albis",
+     "plz": "8910",
+     "lat": 47.27524,
+     "lon": 8.45709
     }
-   ],
-   "alt": 1
+   ]
   },
   "knonau": {
    "pages": 3,
@@ -99,6 +150,40 @@
      "w": "https://www.bibliotheken-zh.ch/Knonau/",
      "u": "https://www.knonau.ch/gesellschaft/lebenslagen/fruehe-kindheit.html/767",
      "src": "https://www.knonau.ch/gesellschaft/lebenslagen/fruehe-kindheit.html/767"
+    }
+   ],
+   "alt": 1
+  },
+  "mettmenstetten": {
+   "pages": 3,
+   "items": [
+    {
+     "n": "familienzentrum-bezirk-affoltern.ch",
+     "k": "treff",
+     "w": "http://www.familienzentrum-bezirk-affoltern.ch/",
+     "u": "https://www.mettmenstetten.ch/themen-a-z/kinder-jugend-und-familie/betreuungsangebote.html/74",
+     "src": "https://www.mettmenstetten.ch/themen-a-z/kinder-jugend-und-familie/betreuungsangebote.html/74"
+    },
+    {
+     "n": "bibliotheken-zh.ch",
+     "k": "bib",
+     "w": "http://www.bibliotheken-zh.ch/mettmenstetten",
+     "u": "https://www.mettmenstetten.ch/themen-a-z/kinder-jugend-und-familie/betreuungsangebote.html/74",
+     "src": "https://www.mettmenstetten.ch/themen-a-z/kinder-jugend-und-familie/betreuungsangebote.html/74"
+    },
+    {
+     "n": "tagesfamilien-aaa.ch",
+     "k": "kita",
+     "w": "http://www.tagesfamilien-aaa.ch/",
+     "u": "https://www.mettmenstetten.ch/themen-a-z/kinder-jugend-und-familie/betreuungsangebote.html/74",
+     "src": "https://www.mettmenstetten.ch/themen-a-z/kinder-jugend-und-familie/betreuungsangebote.html/74"
+    },
+    {
+     "n": "familienverein-mettmenstetten.ch",
+     "k": "spiel",
+     "w": "http://www.familienverein-mettmenstetten.ch/",
+     "u": "https://www.mettmenstetten.ch/themen-a-z/kinder-jugend-und-familie/betreuungsangebote.html/74",
+     "src": "https://www.mettmenstetten.ch/themen-a-z/kinder-jugend-und-familie/betreuungsangebote.html/74"
     }
    ],
    "alt": 1
@@ -143,58 +228,6 @@
     }
    ],
    "alt": 1
-  },
-  "mettmenstetten": {
-   "pages": 3,
-   "items": [
-    {
-     "n": "familienzentrum-bezirk-affoltern.ch",
-     "k": "treff",
-     "w": "http://www.familienzentrum-bezirk-affoltern.ch/",
-     "u": "https://www.mettmenstetten.ch/themen-a-z/kinder-jugend-und-familie/betreuungsangebote.html/74",
-     "src": "https://www.mettmenstetten.ch/themen-a-z/kinder-jugend-und-familie/betreuungsangebote.html/74"
-    },
-    {
-     "n": "bibliotheken-zh.ch",
-     "k": "bib",
-     "w": "http://www.bibliotheken-zh.ch/mettmenstetten",
-     "u": "https://www.mettmenstetten.ch/themen-a-z/kinder-jugend-und-familie/betreuungsangebote.html/74",
-     "src": "https://www.mettmenstetten.ch/themen-a-z/kinder-jugend-und-familie/betreuungsangebote.html/74"
-    },
-    {
-     "n": "tagesfamilien-aaa.ch",
-     "k": "kita",
-     "w": "http://www.tagesfamilien-aaa.ch/",
-     "u": "https://www.mettmenstetten.ch/themen-a-z/kinder-jugend-und-familie/betreuungsangebote.html/74",
-     "src": "https://www.mettmenstetten.ch/themen-a-z/kinder-jugend-und-familie/betreuungsangebote.html/74"
-    },
-    {
-     "n": "familienverein-mettmenstetten.ch",
-     "k": "spiel",
-     "w": "http://www.familienverein-mettmenstetten.ch/",
-     "u": "https://www.mettmenstetten.ch/themen-a-z/kinder-jugend-und-familie/betreuungsangebote.html/74",
-     "src": "https://www.mettmenstetten.ch/themen-a-z/kinder-jugend-und-familie/betreuungsangebote.html/74"
-    }
-   ],
-   "alt": 1
-  },
-  "stallikon": {
-   "pages": 1,
-   "items": []
-  },
-  "kappelamalbis": {
-   "pages": 11,
-   "items": [
-    {
-     "n": "Kindergarten Uerzlikon",
-     "k": "kita",
-     "w": "http://www.primarschulekappel.ch/",
-     "u": "https://www.kappel-am-albis.ch/kindergarten",
-     "src": "https://www.kappel-am-albis.ch/gesetzeskapitel/kapitel/2855",
-     "a": "Hauptikonerstrasse 5, Uerzlikon Tel. 044 764 16 45 sc",
-     "plz": "8926"
-    }
-   ]
   },
   "maschwanden": {
    "pages": 18,
@@ -245,46 +278,21 @@
     }
    ]
   },
-  "affolternamalbis": {
-   "pages": 15,
+  "stallikon": {
+   "pages": 1,
+   "items": []
+  },
+  "rifferswil": {
+   "pages": 11,
    "items": [
     {
-     "n": "hier",
-     "k": "kita",
-     "w": "https://www.tagesfamilien-aaa.ch/",
-     "u": "https://www.stadtaffoltern.ch/kinderbetreuung",
-     "src": "https://www.stadtaffoltern.ch/kinderbetreuung"
-    },
-    {
-     "n": "Menüpläne Tagesstrukturen",
-     "k": "kita",
-     "w": "https://www.psa.ch/betreuungsangebote/9451",
-     "u": "https://www.psa.ch/",
-     "src": "https://www.psa.ch/"
-    },
-    {
-     "n": "Regionalbibliothek",
-     "k": "bib",
+     "n": "Spielgruppe Mariechäferli Rifferswil",
+     "k": "spiel",
      "w": "",
-     "u": "https://www.stadtaffoltern.ch/_rte/thema2/62995",
-     "src": "https://www.stadtaffoltern.ch/freizeit-kultur"
-    },
-    {
-     "n": "Jugendtreff Hirtschür",
-     "k": "treff",
-     "w": "http://www.ja-aaa.ch/",
-     "u": "https://www.stadtaffoltern.ch/_rte/sehenswuerdigkeit/10351",
-     "src": "https://www.stadtaffoltern.ch/sportanlagen",
-     "a": "Jonentalstrasse 3, Affoltern am Albis",
-     "plz": "8910",
-     "lat": 47.27524,
-     "lon": 8.45709
+     "u": "https://www.rifferswil.ch/_doc/6799903",
+     "src": "https://www.rifferswil.ch/jahre"
     }
    ]
-  },
-  "buchamirchel": {
-   "pages": 12,
-   "items": []
   },
   "andelfingen": {
    "pages": 13,
@@ -311,163 +319,6 @@
      "w": "",
      "u": "https://www.andelfingen.ch/_rte/information/2351086",
      "src": "https://www.andelfingen.ch/gk-schulefreizeit/kapitel/1151"
-    }
-   ]
-  },
-  "rifferswil": {
-   "pages": 11,
-   "items": [
-    {
-     "n": "Spielgruppe Mariechäferli Rifferswil",
-     "k": "spiel",
-     "w": "",
-     "u": "https://www.rifferswil.ch/_doc/6799903",
-     "src": "https://www.rifferswil.ch/jahre"
-    }
-   ]
-  },
-  "feuerthalen": {
-   "pages": 3,
-   "items": [
-    {
-     "n": "Frauenverein Feuerthalen-Langwiesen",
-     "k": "spiel",
-     "w": "",
-     "u": "https://www.feuerthalen.ch/gesellschaft/vereine/vereine-details.html/373/association/7",
-     "src": "https://www.feuerthalen.ch/gesellschaft/vereine.html/266"
-    }
-   ],
-   "alt": 1
-  },
-  "bonstetten": {
-   "pages": 24,
-   "items": [
-    {
-     "n": "Familienclub und Familienzentrum",
-     "k": "treff",
-     "w": "",
-     "u": "https://www.bonstetten.ch/_rte/thema2/29900",
-     "src": "https://www.bonstetten.ch/thema-familie-kinder"
-    },
-    {
-     "n": "tagesfamilien-aaa.ch",
-     "k": "kita",
-     "w": "https://tagesfamilien-aaa.ch/",
-     "u": "https://www.bonstetten.ch/thema-familie-kinder/33248",
-     "src": "https://www.bonstetten.ch/thema-familie-kinder/33248"
-    },
-    {
-     "n": "Familienzentrum Bezirk Affoltern",
-     "k": "treff",
-     "w": "https://familienzentrum-bezirk-affoltern.ch/",
-     "u": "https://www.bonstetten.ch/thema-familie-kinder/29900",
-     "src": "https://www.bonstetten.ch/thema-familie-kinder/29900"
-    },
-    {
-     "n": "naturspielgruppe-strumberg.weebly.com",
-     "k": "spiel",
-     "w": "http://www.naturspielgruppe-strumberg.weebly.com/",
-     "u": "https://www.bonstetten.ch/thema-familie-kinder/33254",
-     "src": "https://www.bonstetten.ch/thema-familie-kinder/33254"
-    },
-    {
-     "n": "spielgruppe-bonstetten.ch",
-     "k": "spiel",
-     "w": "http://www.spielgruppe-bonstetten.ch/",
-     "u": "https://www.bonstetten.ch/thema-familie-kinder/33254",
-     "src": "https://www.bonstetten.ch/thema-familie-kinder/33254"
-    }
-   ]
-  },
-  "kleinandelfingen": {
-   "pages": 1,
-   "items": []
-  },
-  "flurlingen": {
-   "pages": 5,
-   "items": [
-    {
-     "n": "Bibliothek (aktiv)",
-     "k": "bib",
-     "w": "http://www.schule-flurlingen.ch/angebote/bibliothek/",
-     "u": "https://www.flurlingen.ch/bibliotheken",
-     "src": "https://www.flurlingen.ch/bibliotheken/503",
-     "a": "Gründenstrasse 26, Flurlingen Tel. 052 659 18 75",
-     "plz": "8247"
-    },
-    {
-     "n": "Kindergarten (aktiv)",
-     "k": "kita",
-     "w": "",
-     "u": "https://www.flurlingen.ch/kindergarten",
-     "src": "https://www.flurlingen.ch/kindergarten"
-    }
-   ]
-  },
-  "laufenuhwiesen": {
-   "pages": 1,
-   "items": []
-  },
-  "dachsen": {
-   "pages": 17,
-   "items": [
-    {
-     "n": "Bibliotheken",
-     "k": "bib",
-     "w": "https://primarschuledachsen.ch/bibliothek/",
-     "u": "https://www.dachsen.ch/bibliotheken",
-     "src": "https://www.dachsen.ch/kitaundhort/29357",
-     "a": "Dorfstrasse 3, Dachsen Tel. 052 654 08 15 Webs",
-     "plz": "8447"
-    },
-    {
-     "n": "KITA-Leistungsvereinbarung mit Flurlingen",
-     "k": "kita",
-     "w": "",
-     "u": "https://www.dachsen.ch/_rtr/information_2036995",
-     "src": "https://www.dachsen.ch/kitaundhort/29357"
-    },
-    {
-     "n": "KITA-Leistungsvereinbarung mit Laufen-Uhwiesen",
-     "k": "kita",
-     "w": "",
-     "u": "https://www.dachsen.ch/_rtr/information_2036998",
-     "src": "https://www.dachsen.ch/kitaundhort/29357"
-    },
-    {
-     "n": "Kita und Hort",
-     "k": "kita",
-     "w": "https://primarschuledachsen.ch/eltern-abc/",
-     "u": "https://www.dachsen.ch/kitaundhort",
-     "src": "https://www.dachsen.ch/spielgruppe"
-    },
-    {
-     "n": "spielgruppe-frechdachse.ch",
-     "k": "spiel",
-     "w": "https://www.spielgruppe-frechdachse.ch/",
-     "u": "https://www.dachsen.ch/spielgruppe",
-     "src": "https://www.dachsen.ch/spielgruppe"
-    }
-   ]
-  },
-  "henggart": {
-   "pages": 16,
-   "items": [
-    {
-     "n": "Jugendtreff",
-     "k": "treff",
-     "w": "",
-     "u": "https://www.henggart.ch/jugendtreff",
-     "src": "https://www.henggart.ch/kinderbetreuung"
-    },
-    {
-     "n": "Bibliotheken",
-     "k": "bib",
-     "w": "http://www.winmedio.net/henggart",
-     "u": "https://www.henggart.ch/bibliotheken",
-     "src": "https://www.henggart.ch/schulen",
-     "a": "Dorfstrasse 39, Henggart Tel. 052 305 15 52 bib",
-     "plz": "8444"
     }
    ]
   },
@@ -508,13 +359,158 @@
     }
    ]
   },
-  "rheinau": {
-   "pages": 11,
+  "buchamirchel": {
+   "pages": 12,
    "items": []
   },
+  "feuerthalen": {
+   "pages": 3,
+   "items": [
+    {
+     "n": "Frauenverein Feuerthalen-Langwiesen",
+     "k": "spiel",
+     "w": "",
+     "u": "https://www.feuerthalen.ch/gesellschaft/vereine/vereine-details.html/373/association/7",
+     "src": "https://www.feuerthalen.ch/gesellschaft/vereine.html/266"
+    }
+   ],
+   "alt": 1
+  },
+  "bonstetten": {
+   "pages": 17,
+   "items": [
+    {
+     "n": "Familienclub und Familienzentrum",
+     "k": "treff",
+     "w": "",
+     "u": "https://www.bonstetten.ch/_rte/thema2/29900",
+     "src": "https://www.bonstetten.ch/thema-familie-kinder"
+    },
+    {
+     "n": "tagesfamilien-aaa.ch",
+     "k": "kita",
+     "w": "https://tagesfamilien-aaa.ch/",
+     "u": "https://www.bonstetten.ch/thema-familie-kinder/33248",
+     "src": "https://www.bonstetten.ch/thema-familie-kinder/33248"
+    },
+    {
+     "n": "Familienzentrum Bezirk Affoltern",
+     "k": "treff",
+     "w": "https://familienzentrum-bezirk-affoltern.ch/",
+     "u": "https://www.bonstetten.ch/thema-familie-kinder/29900",
+     "src": "https://www.bonstetten.ch/thema-familie-kinder/29900"
+    },
+    {
+     "n": "naturspielgruppe-strumberg.weebly.com",
+     "k": "spiel",
+     "w": "http://www.naturspielgruppe-strumberg.weebly.com/",
+     "u": "https://www.bonstetten.ch/thema-familie-kinder/33254",
+     "src": "https://www.bonstetten.ch/thema-familie-kinder/33254"
+    },
+    {
+     "n": "spielgruppe-bonstetten.ch",
+     "k": "spiel",
+     "w": "http://www.spielgruppe-bonstetten.ch/",
+     "u": "https://www.bonstetten.ch/thema-familie-kinder/33254",
+     "src": "https://www.bonstetten.ch/thema-familie-kinder/33254"
+    }
+   ]
+  },
+  "dachsen": {
+   "pages": 18,
+   "items": [
+    {
+     "n": "Bibliotheken",
+     "k": "bib",
+     "w": "https://primarschuledachsen.ch/bibliothek/",
+     "u": "https://www.dachsen.ch/bibliotheken",
+     "src": "https://www.dachsen.ch/kitaundhort/29357",
+     "a": "Dorfstrasse 3, Dachsen Tel. 052 654 08 15 Webs",
+     "plz": "8447"
+    },
+    {
+     "n": "KITA-Leistungsvereinbarung mit Flurlingen",
+     "k": "kita",
+     "w": "",
+     "u": "https://www.dachsen.ch/_rtr/information_2036995",
+     "src": "https://www.dachsen.ch/kitaundhort/29357"
+    },
+    {
+     "n": "KITA-Leistungsvereinbarung mit Laufen-Uhwiesen",
+     "k": "kita",
+     "w": "",
+     "u": "https://www.dachsen.ch/_rtr/information_2036998",
+     "src": "https://www.dachsen.ch/kitaundhort/29357"
+    },
+    {
+     "n": "Kita und Hort",
+     "k": "kita",
+     "w": "https://primarschuledachsen.ch/eltern-abc/",
+     "u": "https://www.dachsen.ch/kitaundhort",
+     "src": "https://www.dachsen.ch/spielgruppe"
+    },
+    {
+     "n": "spielgruppe-frechdachse.ch",
+     "k": "spiel",
+     "w": "https://www.spielgruppe-frechdachse.ch/",
+     "u": "https://www.dachsen.ch/spielgruppe",
+     "src": "https://www.dachsen.ch/spielgruppe"
+    }
+   ]
+  },
+  "flurlingen": {
+   "pages": 6,
+   "items": [
+    {
+     "n": "Bibliothek (aktiv)",
+     "k": "bib",
+     "w": "http://www.schule-flurlingen.ch/angebote/bibliothek/",
+     "u": "https://www.flurlingen.ch/bibliotheken",
+     "src": "https://www.flurlingen.ch/bibliotheken/503",
+     "a": "Gründenstrasse 26, Flurlingen Tel. 052 659 18 75",
+     "plz": "8247"
+    },
+    {
+     "n": "Kindergarten (aktiv)",
+     "k": "kita",
+     "w": "",
+     "u": "https://www.flurlingen.ch/kindergarten",
+     "src": "https://www.flurlingen.ch/kindergarten"
+    }
+   ]
+  },
   "flaach": {
-   "pages": 22,
+   "pages": 23,
    "items": []
+  },
+  "kleinandelfingen": {
+   "pages": 1,
+   "items": []
+  },
+  "laufenuhwiesen": {
+   "pages": 1,
+   "items": []
+  },
+  "henggart": {
+   "pages": 16,
+   "items": [
+    {
+     "n": "Jugendtreff",
+     "k": "treff",
+     "w": "",
+     "u": "https://www.henggart.ch/jugendtreff",
+     "src": "https://www.henggart.ch/kinderbetreuung"
+    },
+    {
+     "n": "Bibliotheken",
+     "k": "bib",
+     "w": "http://www.winmedio.net/henggart",
+     "u": "https://www.henggart.ch/bibliotheken",
+     "src": "https://www.henggart.ch/schulen",
+     "a": "Dorfstrasse 39, Henggart Tel. 052 305 15 52 bib",
+     "plz": "8444"
+    }
+   ]
   },
   "marthalen": {
    "pages": 13,
@@ -527,6 +523,48 @@
      "src": "https://www.marthalen.ch/spielgruppe/2235"
     }
    ]
+  },
+  "rheinau": {
+   "pages": 11,
+   "items": []
+  },
+  "truellikon": {
+   "pages": 8,
+   "items": [
+    {
+     "n": "# Kinder und Jugend Spielgruppe Bäärehööli Trüllikon",
+     "k": "spiel",
+     "w": "https://www.localcities.ch/de/vereine/truellikon/129/161336",
+     "u": "https://www.localcities.ch/de/vereine/truellikon/129",
+     "src": "https://www.localcities.ch/de/vereine/truellikon/129"
+    }
+   ]
+  },
+  "truttikon": {
+   "pages": 9,
+   "items": [
+    {
+     "n": "Bibliotheken",
+     "k": "bib",
+     "w": "https://ossingen.biblioweb.ch/",
+     "u": "https://www.truttikon.ch/bibliotheken",
+     "src": "https://www.truttikon.ch/gesetzeskapitel/kapitel/2143",
+     "a": "Guntibachstrasse 12, Ossingen Tel. 052 317 15 35 bib",
+     "plz": "8475"
+    }
+   ]
+  },
+  "stammheim": {
+   "pages": 14,
+   "items": []
+  },
+  "bachenbuelach": {
+   "pages": 1,
+   "items": []
+  },
+  "volken": {
+   "pages": 7,
+   "items": []
   },
   "bassersdorf": {
    "pages": 3,
@@ -583,18 +621,6 @@
    ],
    "alt": 1
   },
-  "truellikon": {
-   "pages": 7,
-   "items": []
-  },
-  "bachenbuelach": {
-   "pages": 1,
-   "items": []
-  },
-  "volken": {
-   "pages": 7,
-   "items": []
-  },
   "dietlikon": {
    "pages": 1,
    "items": []
@@ -607,34 +633,8 @@
    "pages": 1,
    "items": []
   },
-  "stammheim": {
-   "pages": 14,
-   "items": []
-  },
-  "truttikon": {
-   "pages": 9,
-   "items": [
-    {
-     "n": "Bibliotheken",
-     "k": "bib",
-     "w": "https://ossingen.biblioweb.ch/",
-     "u": "https://www.truttikon.ch/bibliotheken",
-     "src": "https://www.truttikon.ch/gesetzeskapitel/kapitel/2143",
-     "a": "Guntibachstrasse 12, Ossingen Tel. 052 317 15 35 bib",
-     "plz": "8475"
-    }
-   ]
-  },
-  "lufingen": {
-   "pages": 5,
-   "items": []
-  },
-  "oberembrach": {
-   "pages": 6,
-   "items": []
-  },
   "embrach": {
-   "pages": 15,
+   "pages": 13,
    "items": [
     {
      "n": "Spielgruppe plus",
@@ -679,14 +679,6 @@
      "src": "https://www.embrach.ch/familie/52073"
     }
    ]
-  },
-  "wasterkingen": {
-   "pages": 1,
-   "items": []
-  },
-  "wallisellen": {
-   "pages": 15,
-   "items": []
   },
   "kloten": {
    "pages": 24,
@@ -749,121 +741,13 @@
     }
    ]
   },
-  "rafz": {
-   "pages": 22,
-   "items": [
-    {
-     "n": "Spielgruppen, KITA, Tagesfamilien, Horte",
-     "k": "kita",
-     "w": "https://www.tfzu.ch/home",
-     "u": "https://www.rafz.ch/spielgruppen",
-     "src": "https://www.rafz.ch/familie"
-    },
-    {
-     "n": "Liste der Spielgruppen im Rafzerfeld",
-     "k": "spiel",
-     "w": "",
-     "u": "https://www.rafz.ch/_doc/7124791",
-     "src": "https://www.rafz.ch/spielgruppen"
-    }
-   ]
+  "lufingen": {
+   "pages": 5,
+   "items": []
   },
-  "winkel": {
-   "pages": 14,
-   "items": [
-    {
-     "n": "Kinderkrippe kleine RiESEN",
-     "k": "kita",
-     "w": "http://kleine-riesen.ch/",
-     "u": "https://www.winkel.ch/familie/11357",
-     "src": "https://www.winkel.ch/familie/11357"
-    },
-    {
-     "n": "Kinderkrippe Mini Meadows",
-     "k": "kita",
-     "w": "http://mini-meadows.ch/kinderkrippe/home.html",
-     "u": "https://www.winkel.ch/familie/11357",
-     "src": "https://www.winkel.ch/familie/11357"
-    },
-    {
-     "n": "Mini-Elki-Turnen",
-     "k": "spiel",
-     "w": "https://www.elternverein-winkel.ch/angebote/mini-elki-turnen",
-     "u": "https://www.winkel.ch/familie/11358",
-     "src": "https://www.winkel.ch/familie/11358"
-    },
-    {
-     "n": "Elki-Turnen",
-     "k": "spiel",
-     "w": "https://www.elternverein-winkel.ch/angebote/elki-turnen",
-     "u": "https://www.winkel.ch/familie/11358",
-     "src": "https://www.winkel.ch/familie/11358"
-    },
-    {
-     "n": "Ludothek Bülach",
-     "k": "ludo",
-     "w": "http://www.ludothek-buelach.ch/",
-     "u": "https://www.winkel.ch/familie/11358",
-     "src": "https://www.winkel.ch/familie/11358"
-    }
-   ]
-  },
-  "wil": {
-   "pages": 11,
-   "items": [
-    {
-     "n": "Spielgruppen, KITAs und Horte",
-     "k": "kita",
-     "w": "",
-     "u": "https://www.wil-zh.ch/spielgruppen",
-     "src": "https://www.wil-zh.ch/tagesfamilienzuercherunterland"
-    },
-    {
-     "n": "Tagesfamilien Zürcher Unterland",
-     "k": "kita",
-     "w": "http://www.tfzu.ch/",
-     "u": "https://www.wil-zh.ch/tagesfamilienzuercherunterland",
-     "src": "https://www.wil-zh.ch/spielgruppen",
-     "a": "Schäfligrabenstrasse 7, Wallisellen Tel. 044 883 71 00",
-     "plz": "8304"
-    },
-    {
-     "n": "Spielgruppen, KITA's und Horte im Rafzerfeld",
-     "k": "kita",
-     "w": "",
-     "u": "https://www.wil-zh.ch/_doc/6166912",
-     "src": "https://www.wil-zh.ch/spielgruppen"
-    },
-    {
-     "n": "Leistungsvereinbarung Verein Tagesfamilien Zürcher Unterland",
-     "k": "kita",
-     "w": "",
-     "u": "https://www.wil-zh.ch/_rte/information/1348972",
-     "src": "https://www.wil-zh.ch/gk-sozialesgesundheit/kapitel/2099"
-    },
-    {
-     "n": "Gemeindebibliothek",
-     "k": "bib",
-     "w": "http://www.dibiost.ch./",
-     "u": "https://www.wil-zh.ch/bibliotheken",
-     "src": "https://www.wil-zh.ch/anlaessevereine",
-     "a": "Dorfstrasse 15b, Wil ZH Tel. 044 879 20 87 bibli",
-     "plz": "8196"
-    }
-   ]
-  },
-  "daenikon": {
-   "pages": 2,
-   "items": [
-    {
-     "n": "waldspielgruppe.huettikon NULL @gmail.com",
-     "k": "spiel",
-     "w": "",
-     "u": "https://www.daenikon.ch/route/cms-index-redirectEmailLink/email/bWFpbHRvJTNBd2FsZHNwaWVsZ3J1cHBlJTJFaHVldHRpa29uJTQwZ21haWwlMkVjb20%3D",
-     "src": "https://www.daenikon.ch/verwaltung/soziales/soziale-dienste.html/309"
-    }
-   ],
-   "alt": 1
+  "oberembrach": {
+   "pages": 6,
+   "items": []
   },
   "buelach": {
    "pages": 24,
@@ -954,19 +838,109 @@
     }
    ]
   },
-  "huettikon": {
+  "wallisellen": {
+   "pages": 0,
+   "items": []
+  },
+  "wasterkingen": {
    "pages": 1,
    "items": []
   },
+  "wil": {
+   "pages": 11,
+   "items": [
+    {
+     "n": "Spielgruppen, KITAs und Horte",
+     "k": "kita",
+     "w": "",
+     "u": "https://www.wil-zh.ch/spielgruppen",
+     "src": "https://www.wil-zh.ch/tagesfamilienzuercherunterland"
+    },
+    {
+     "n": "Tagesfamilien Zürcher Unterland",
+     "k": "kita",
+     "w": "http://www.tfzu.ch/",
+     "u": "https://www.wil-zh.ch/tagesfamilienzuercherunterland",
+     "src": "https://www.wil-zh.ch/spielgruppen",
+     "a": "Schäfligrabenstrasse 7, Wallisellen Tel. 044 883 71 00",
+     "plz": "8304"
+    },
+    {
+     "n": "Spielgruppen, KITA's und Horte im Rafzerfeld",
+     "k": "kita",
+     "w": "",
+     "u": "https://www.wil-zh.ch/_doc/6166912",
+     "src": "https://www.wil-zh.ch/spielgruppen"
+    },
+    {
+     "n": "Leistungsvereinbarung Verein Tagesfamilien Zürcher Unterland",
+     "k": "kita",
+     "w": "",
+     "u": "https://www.wil-zh.ch/_rte/information/1348972",
+     "src": "https://www.wil-zh.ch/gk-sozialesgesundheit/kapitel/2099"
+    },
+    {
+     "n": "Gemeindebibliothek",
+     "k": "bib",
+     "w": "http://www.dibiost.ch./",
+     "u": "https://www.wil-zh.ch/bibliotheken",
+     "src": "https://www.wil-zh.ch/anlaessevereine",
+     "a": "Dorfstrasse 15b, Wil ZH Tel. 044 879 20 87 bibli",
+     "plz": "8196"
+    }
+   ]
+  },
+  "rafz": {
+   "pages": 10,
+   "items": [
+    {
+     "n": "Spielgruppen, KITA, Tagesfamilien, Horte",
+     "k": "kita",
+     "w": "",
+     "u": "https://www.rafz.ch/spielgruppen",
+     "src": "https://www.rafz.ch/familie"
+    },
+    {
+     "n": "Tagesfamilien Zürcher Unterland",
+     "k": "kita",
+     "w": "https://www.tfzu.ch/home",
+     "u": "https://www.rafz.ch/spielgruppen",
+     "src": "https://www.rafz.ch/spielgruppen"
+    },
+    {
+     "n": "Liste der Spielgruppen im Rafzerfeld",
+     "k": "spiel",
+     "w": "",
+     "u": "https://www.rafz.ch/_doc/7124791",
+     "src": "https://www.rafz.ch/spielgruppen"
+    }
+   ]
+  },
+  "buchs": {
+   "pages": 15,
+   "items": [
+    {
+     "n": "Eltern-Kind-Singen",
+     "k": "spiel",
+     "w": "https://www.remure.ch/eltern-kind-singen/",
+     "u": "https://www.remure.ch/",
+     "src": "https://www.remure.ch/"
+    }
+   ]
+  },
   "opfikon": {
-   "pages": 23,
+   "pages": 7,
    "items": [
     {
      "n": "Stadtbibliothek",
      "k": "bib",
      "w": "https://goo.gl/maps/wjkzkxcb18QR3BVB8",
      "u": "https://www.opfikon.ch/stadtbibliothek",
-     "src": "https://www.opfikon.ch/familie"
+     "src": "https://www.opfikon.ch/familie",
+     "a": "Dorfstrasse 32, Opfikon",
+     "plz": "8152",
+     "lat": 47.43143,
+     "lon": 8.57634
     },
     {
      "n": "spielgruppe.ch",
@@ -1009,49 +983,81 @@
      "w": "",
      "u": "https://www.opfikon.ch/_doc/6927988",
      "src": "https://www.opfikon.ch/familie/22481"
-    },
-    {
-     "n": "Müttertreff Blumenstrasse 2026 Aug-Dez",
-     "k": "spiel",
-     "w": "",
-     "u": "https://www.opfikon.ch/_doc/7094161",
-     "src": "https://www.opfikon.ch/familie/27833"
-    },
-    {
-     "n": "Familientreff Winterhalbjahr 2026/2027",
-     "k": "treff",
-     "w": "",
-     "u": "https://www.opfikon.ch/_doc/7290703",
-     "src": "https://www.opfikon.ch/familie/27833"
-    },
-    {
-     "n": "Krabbelgruppen ab Aug 2026",
-     "k": "spiel",
-     "w": "",
-     "u": "https://www.opfikon.ch/_doc/7109359",
-     "src": "https://www.opfikon.ch/familie/27833"
-    },
-    {
-     "n": "Digitale Bibliothek",
-     "k": "bib",
-     "w": "",
-     "u": "https://www.opfikon.ch/_rte/thema2/44714",
-     "src": "https://www.opfikon.ch/stadtbibliothek",
-     "a": "Oberhauserstrasse 25, Glattbrugg Tel. 044 829 81 11 S",
-     "plz": "8152"
-    },
-    {
-     "n": "Digitale Bibliothek Ostschweiz",
-     "k": "bib",
-     "w": "https://dibiost.onleihe.com/dibiost/frontend/login,0-0-0-800-0-0-0-0-0-0-0.html?libraryId=811",
-     "u": "https://www.opfikon.ch/stadtbibliothek/44714",
-     "src": "https://www.opfikon.ch/stadtbibliothek/44714"
     }
    ]
+  },
+  "dielsdorf": {
+   "pages": 14,
+   "items": [
+    {
+     "n": "bibliotheken-zh.ch",
+     "k": "bib",
+     "w": "http://www.bibliotheken-zh.ch/dielsdorf",
+     "u": "https://www.dielsdorf.ch/bibliotheken/128",
+     "src": "https://www.dielsdorf.ch/bibliotheken/128"
+    }
+   ]
+  },
+  "daenikon": {
+   "pages": 2,
+   "items": [
+    {
+     "n": "waldspielgruppe.huettikon NULL @gmail.com",
+     "k": "spiel",
+     "w": "",
+     "u": "https://www.daenikon.ch/route/cms-index-redirectEmailLink/email/bWFpbHRvJTNBd2FsZHNwaWVsZ3J1cHBlJTJFaHVldHRpa29uJTQwZ21haWwlMkVjb20%3D",
+     "src": "https://www.daenikon.ch/verwaltung/soziales/soziale-dienste.html/309"
+    }
+   ],
+   "alt": 1
+  },
+  "huettikon": {
+   "pages": 1,
+   "items": []
   },
   "neerach": {
    "pages": 1,
    "items": []
+  },
+  "winkel": {
+   "pages": 12,
+   "items": [
+    {
+     "n": "Kinderkrippe kleine RiESEN",
+     "k": "kita",
+     "w": "http://kleine-riesen.ch/",
+     "u": "https://www.winkel.ch/familie/11357",
+     "src": "https://www.winkel.ch/familie/11357"
+    },
+    {
+     "n": "Kinderkrippe Mini Meadows",
+     "k": "kita",
+     "w": "http://mini-meadows.ch/kinderkrippe/home.html",
+     "u": "https://www.winkel.ch/familie/11357",
+     "src": "https://www.winkel.ch/familie/11357"
+    },
+    {
+     "n": "Mini-Elki-Turnen",
+     "k": "spiel",
+     "w": "https://www.elternverein-winkel.ch/angebote/mini-elki-turnen",
+     "u": "https://www.winkel.ch/familie/11358",
+     "src": "https://www.winkel.ch/familie/11358"
+    },
+    {
+     "n": "Elki-Turnen",
+     "k": "spiel",
+     "w": "https://www.elternverein-winkel.ch/angebote/elki-turnen",
+     "u": "https://www.winkel.ch/familie/11358",
+     "src": "https://www.winkel.ch/familie/11358"
+    },
+    {
+     "n": "Ludothek Bülach",
+     "k": "ludo",
+     "w": "http://www.ludothek-buelach.ch/",
+     "u": "https://www.winkel.ch/familie/11358",
+     "src": "https://www.winkel.ch/familie/11358"
+    }
+   ]
   },
   "daellikon": {
    "pages": 11,
@@ -1062,6 +1068,13 @@
      "w": "http://www.mediothek-daellikon.ch/",
      "u": "https://www.daellikon.ch/bibliotheken",
      "src": "https://www.daellikon.ch/schulefreizeit/kapitel/1219"
+    },
+    {
+     "n": "Gemeinschaftszentrum Roos Rooststrasse 40 8105 Regensdorf",
+     "k": "treff",
+     "w": "",
+     "u": "https://www.daellikon.ch/ortsplan/a/8105%20Regensdorf/Rooststrasse%2040",
+     "src": "https://www.daellikon.ch/anlaesseaktuelles/7735138"
     }
    ]
   },
@@ -1092,57 +1105,8 @@
    ],
    "alt": 1
   },
-  "dielsdorf": {
-   "pages": 14,
-   "items": [
-    {
-     "n": "bibliotheken-zh.ch",
-     "k": "bib",
-     "w": "http://www.bibliotheken-zh.ch/dielsdorf",
-     "u": "https://www.dielsdorf.ch/bibliotheken/128",
-     "src": "https://www.dielsdorf.ch/bibliotheken/128"
-    }
-   ]
-  },
-  "buchs": {
-   "pages": 15,
-   "items": [
-    {
-     "n": "Eltern-Kind-Singen",
-     "k": "spiel",
-     "w": "https://www.remure.ch/eltern-kind-singen/",
-     "u": "https://www.remure.ch/",
-     "src": "https://www.remure.ch/"
-    }
-   ]
-  },
-  "regensberg": {
-   "pages": 1,
-   "items": []
-  },
-  "otelfingen": {
-   "pages": 3,
-   "items": [
-    {
-     "n": "Spielgruppe Otelfingen",
-     "k": "spiel",
-     "w": "",
-     "u": "https://www.otelfingen.ch/freizeit/vereine.html/856/association/120",
-     "src": "https://www.otelfingen.ch/leben/familie-und-gesundheit.html/825"
-    }
-   ],
-   "alt": 1
-  },
-  "oberweningen": {
-   "pages": 13,
-   "items": []
-  },
-  "schleinikon": {
-   "pages": 10,
-   "items": []
-  },
   "niederglatt": {
-   "pages": 13,
+   "pages": 12,
    "items": [
     {
      "n": "Leistungsvereinbarung Familienzentrum Fanizu",
@@ -1174,16 +1138,29 @@
     }
    ]
   },
-  "schoefflisdorf": {
-   "pages": 8,
+  "otelfingen": {
+   "pages": 3,
+   "items": [
+    {
+     "n": "Spielgruppe Otelfingen",
+     "k": "spiel",
+     "w": "",
+     "u": "https://www.otelfingen.ch/freizeit/vereine.html/856/association/120",
+     "src": "https://www.otelfingen.ch/leben/familie-und-gesundheit.html/825"
+    }
+   ],
+   "alt": 1
+  },
+  "regensberg": {
+   "pages": 1,
    "items": []
   },
-  "steinmaur": {
-   "pages": 3,
+  "oberweningen": {
+   "pages": 14,
    "items": []
   },
   "niederhasli": {
-   "pages": 19,
+   "pages": 18,
    "items": [
     {
      "n": "Mediothek",
@@ -1201,145 +1178,8 @@
     }
    ]
   },
-  "stadel": {
-   "pages": 8,
-   "items": []
-  },
-  "weiach": {
-   "pages": 3,
-   "items": [
-    {
-     "n": "Familienverein",
-     "k": "spiel",
-     "w": "",
-     "u": "https://www.weiach.ch/dorfleben/vereine.page/478/entityId/265/entityType/association_association",
-     "src": "https://www.weiach.ch/dorfleben/veranstaltungen.page/483/event/3182/eventdate/4353"
-    },
-    {
-     "n": "Familienverein - Krabbelgruppe Zwerglitreff (von 0-5 Jahren)",
-     "k": "spiel",
-     "w": "",
-     "u": "https://www.weiach.ch/dorfleben/veranstaltungen.page/483/event/3182/eventdate/4353",
-     "src": "https://www.weiach.ch/dorfleben/vereine.page/478/entityId/265/entityType/association_association"
-    },
-    {
-     "n": "Familienverein - Kinderfasnacht",
-     "k": "spiel",
-     "w": "",
-     "u": "https://www.weiach.ch/dorfleben/veranstaltungen.page/483/event/3160/eventdate/4224",
-     "src": "https://www.weiach.ch/dorfleben/vereine.page/478/entityId/265/entityType/association_association"
-    }
-   ],
-   "alt": 1
-  },
-  "geroldswil": {
-   "pages": 2,
-   "items": [
-    {
-     "n": "Kita Stärneland",
-     "k": "kita",
-     "w": "http://kita-staerneland.ch/",
-     "u": "https://www.geroldswil.ch/bildunggesellschaft/gesellschaft/familien-kinder.html/398",
-     "src": "https://www.geroldswil.ch/bildunggesellschaft/gesellschaft/familien-kinder.html/398"
-    },
-    {
-     "n": "Kinderkrippenverein Dietikon",
-     "k": "kita",
-     "w": "https://kkvd.ch/",
-     "u": "https://www.geroldswil.ch/bildunggesellschaft/gesellschaft/familien-kinder.html/398",
-     "src": "https://www.geroldswil.ch/bildunggesellschaft/gesellschaft/familien-kinder.html/398"
-    },
-    {
-     "n": "LMS Kita",
-     "k": "kita",
-     "w": "https://lms-privatschule.ch/unsere-kita/",
-     "u": "https://www.geroldswil.ch/bildunggesellschaft/gesellschaft/familien-kinder.html/398",
-     "src": "https://www.geroldswil.ch/bildunggesellschaft/gesellschaft/familien-kinder.html/398"
-    },
-    {
-     "n": "Kinderkrippen.online",
-     "k": "kita",
-     "w": "https://www.kinderkrippen-online.ch/kinderbetreuung",
-     "u": "https://www.geroldswil.ch/bildunggesellschaft/gesellschaft/familien-kinder.html/398",
-     "src": "https://www.geroldswil.ch/bildunggesellschaft/gesellschaft/familien-kinder.html/398"
-    },
-    {
-     "n": "Mittagstisch für Kindergarten- und Primarschüler",
-     "k": "kita",
-     "w": "https://www.psog.ch/angebot/tagesstrukturen/",
-     "u": "https://www.geroldswil.ch/bildunggesellschaft/gesellschaft/familien-kinder.html/398",
-     "src": "https://www.geroldswil.ch/bildunggesellschaft/gesellschaft/familien-kinder.html/398"
-    },
-    {
-     "n": "Mittagstisch für Oberstufenschüler",
-     "k": "kita",
-     "w": "https://www.oberstufeweiningen.ch/",
-     "u": "https://www.geroldswil.ch/bildunggesellschaft/gesellschaft/familien-kinder.html/398",
-     "src": "https://www.geroldswil.ch/bildunggesellschaft/gesellschaft/familien-kinder.html/398"
-    },
-    {
-     "n": "Familienverein Mikado",
-     "k": "spiel",
-     "w": "https://familienverein-mikado.ch/index.html",
-     "u": "https://www.geroldswil.ch/bildunggesellschaft/gesellschaft/familien-kinder.html/398",
-     "src": "https://www.geroldswil.ch/bildunggesellschaft/gesellschaft/familien-kinder.html/398"
-    }
-   ],
-   "alt": 1
-  },
-  "ruemlang": {
-   "pages": 23,
-   "items": [
-    {
-     "n": "Jugendarbeit und Jugendtreff",
-     "k": "treff",
-     "w": "",
-     "u": "https://www.ruemlang.ch/_rte/thema2/22054",
-     "src": "https://www.ruemlang.ch/jugend",
-     "a": "Glattalstrasse 201, Rümlang Telefon",
-     "plz": "8153",
-     "lat": 47.45029,
-     "lon": 8.53034
-    },
-    {
-     "n": "Kimi Rümlang",
-     "k": "kita",
-     "w": "https://www.kimikrippen.ch/kimi_standort/kimi-ruemlang/",
-     "u": "https://www.ruemlang.ch/jugend/50188",
-     "src": "https://www.ruemlang.ch/jugend/50188"
-    },
-    {
-     "n": "Chinderhuus Zauberwald",
-     "k": "kita",
-     "w": "http://chinderhuus-zauberwald.ch/",
-     "u": "https://www.ruemlang.ch/jugend/50188",
-     "src": "https://www.ruemlang.ch/jugend/50188"
-    },
-    {
-     "n": "Kita Löwenherz",
-     "k": "kita",
-     "w": "http://www.kita-loewenherz.ch/",
-     "u": "https://www.ruemlang.ch/jugend/50188",
-     "src": "https://www.ruemlang.ch/jugend/50188"
-    },
-    {
-     "n": "Tagesfamilien Zürich Unterland",
-     "k": "kita",
-     "w": "http://www.tfzu.ch/",
-     "u": "https://www.ruemlang.ch/jugend/50188",
-     "src": "https://www.ruemlang.ch/jugend/50188"
-    },
-    {
-     "n": "Informationen für selbständige Tagesfamilien",
-     "k": "kita",
-     "w": "",
-     "u": "https://www.ruemlang.ch/_rtr/dokument_2823301",
-     "src": "https://www.ruemlang.ch/jugend/50188"
-    }
-   ]
-  },
-  "aesch": {
-   "pages": 12,
+  "schleinikon": {
+   "pages": 11,
    "items": []
   },
   "regensdorf": {
@@ -1519,17 +1359,161 @@
     }
    ]
   },
-  "birmensdorf": {
-   "pages": 15,
+  "schoefflisdorf": {
+   "pages": 9,
+   "items": []
+  },
+  "stadel": {
+   "pages": 8,
+   "items": []
+  },
+  "ruemlang": {
+   "pages": 24,
    "items": [
     {
-     "n": "Elternforum",
+     "n": "Jugendarbeit und Jugendtreff",
+     "k": "treff",
+     "w": "",
+     "u": "https://www.ruemlang.ch/_rte/thema2/22054",
+     "src": "https://www.ruemlang.ch/jugend",
+     "a": "Glattalstrasse 201, Rümlang Telefon",
+     "plz": "8153",
+     "lat": 47.45029,
+     "lon": 8.53034
+    },
+    {
+     "n": "Kimi Rümlang",
+     "k": "kita",
+     "w": "https://www.kimikrippen.ch/kimi_standort/kimi-ruemlang/",
+     "u": "https://www.ruemlang.ch/jugend/50188",
+     "src": "https://www.ruemlang.ch/jugend/50188"
+    },
+    {
+     "n": "Chinderhuus Zauberwald",
+     "k": "kita",
+     "w": "http://chinderhuus-zauberwald.ch/",
+     "u": "https://www.ruemlang.ch/jugend/50188",
+     "src": "https://www.ruemlang.ch/jugend/50188"
+    },
+    {
+     "n": "Kita Löwenherz",
+     "k": "kita",
+     "w": "http://www.kita-loewenherz.ch/",
+     "u": "https://www.ruemlang.ch/jugend/50188",
+     "src": "https://www.ruemlang.ch/jugend/50188"
+    },
+    {
+     "n": "Tagesfamilien Zürich Unterland",
+     "k": "kita",
+     "w": "http://www.tfzu.ch/",
+     "u": "https://www.ruemlang.ch/jugend/50188",
+     "src": "https://www.ruemlang.ch/jugend/50188"
+    },
+    {
+     "n": "Informationen für selbständige Tagesfamilien",
+     "k": "kita",
+     "w": "",
+     "u": "https://www.ruemlang.ch/_rtr/dokument_2823301",
+     "src": "https://www.ruemlang.ch/jugend/50188"
+    },
+    {
+     "n": "Spielgruppe mit Sprachbildung",
      "k": "spiel",
-     "w": "http://www.elternforum-birmensdorf.ch/",
-     "u": "https://www.birmensdorf.ch/_rte/thema2/55462",
-     "src": "https://www.birmensdorf.ch/familiejugend"
+     "w": "",
+     "u": "https://www.ruemlang.ch/_doc/6591188",
+     "src": "https://www.ruemlang.ch/anlaesseaktuelles/7233353"
     }
    ]
+  },
+  "steinmaur": {
+   "pages": 3,
+   "items": []
+  },
+  "weiach": {
+   "pages": 3,
+   "items": [
+    {
+     "n": "Familienverein",
+     "k": "spiel",
+     "w": "",
+     "u": "https://www.weiach.ch/dorfleben/vereine.page/478/entityId/265/entityType/association_association",
+     "src": "https://www.weiach.ch/dorfleben/veranstaltungen.page/483/event/3182/eventdate/4353"
+    },
+    {
+     "n": "Familienverein - Krabbelgruppe Zwerglitreff (von 0-5 Jahren)",
+     "k": "spiel",
+     "w": "",
+     "u": "https://www.weiach.ch/dorfleben/veranstaltungen.page/483/event/3182/eventdate/4353",
+     "src": "https://www.weiach.ch/dorfleben/vereine.page/478/entityId/265/entityType/association_association"
+    },
+    {
+     "n": "Familienverein - Kinderfasnacht",
+     "k": "spiel",
+     "w": "",
+     "u": "https://www.weiach.ch/dorfleben/veranstaltungen.page/483/event/3160/eventdate/4224",
+     "src": "https://www.weiach.ch/dorfleben/vereine.page/478/entityId/265/entityType/association_association"
+    }
+   ],
+   "alt": 1
+  },
+  "aesch": {
+   "pages": 12,
+   "items": []
+  },
+  "geroldswil": {
+   "pages": 2,
+   "items": [
+    {
+     "n": "Kita Stärneland",
+     "k": "kita",
+     "w": "http://kita-staerneland.ch/",
+     "u": "https://www.geroldswil.ch/bildunggesellschaft/gesellschaft/familien-kinder.html/398",
+     "src": "https://www.geroldswil.ch/bildunggesellschaft/gesellschaft/familien-kinder.html/398"
+    },
+    {
+     "n": "Kinderkrippenverein Dietikon",
+     "k": "kita",
+     "w": "https://kkvd.ch/",
+     "u": "https://www.geroldswil.ch/bildunggesellschaft/gesellschaft/familien-kinder.html/398",
+     "src": "https://www.geroldswil.ch/bildunggesellschaft/gesellschaft/familien-kinder.html/398"
+    },
+    {
+     "n": "LMS Kita",
+     "k": "kita",
+     "w": "https://lms-privatschule.ch/unsere-kita/",
+     "u": "https://www.geroldswil.ch/bildunggesellschaft/gesellschaft/familien-kinder.html/398",
+     "src": "https://www.geroldswil.ch/bildunggesellschaft/gesellschaft/familien-kinder.html/398"
+    },
+    {
+     "n": "Kinderkrippen.online",
+     "k": "kita",
+     "w": "https://www.kinderkrippen-online.ch/kinderbetreuung",
+     "u": "https://www.geroldswil.ch/bildunggesellschaft/gesellschaft/familien-kinder.html/398",
+     "src": "https://www.geroldswil.ch/bildunggesellschaft/gesellschaft/familien-kinder.html/398"
+    },
+    {
+     "n": "Mittagstisch für Kindergarten- und Primarschüler",
+     "k": "kita",
+     "w": "https://www.psog.ch/angebot/tagesstrukturen/",
+     "u": "https://www.geroldswil.ch/bildunggesellschaft/gesellschaft/familien-kinder.html/398",
+     "src": "https://www.geroldswil.ch/bildunggesellschaft/gesellschaft/familien-kinder.html/398"
+    },
+    {
+     "n": "Mittagstisch für Oberstufenschüler",
+     "k": "kita",
+     "w": "https://www.oberstufeweiningen.ch/",
+     "u": "https://www.geroldswil.ch/bildunggesellschaft/gesellschaft/familien-kinder.html/398",
+     "src": "https://www.geroldswil.ch/bildunggesellschaft/gesellschaft/familien-kinder.html/398"
+    },
+    {
+     "n": "Familienverein Mikado",
+     "k": "spiel",
+     "w": "https://familienverein-mikado.ch/index.html",
+     "u": "https://www.geroldswil.ch/bildunggesellschaft/gesellschaft/familien-kinder.html/398",
+     "src": "https://www.geroldswil.ch/bildunggesellschaft/gesellschaft/familien-kinder.html/398"
+    }
+   ],
+   "alt": 1
   },
   "oberengstringen": {
    "pages": 15,
@@ -1540,6 +1524,48 @@
      "w": "https://www.bibliotheken-zh.ch/oberengstringen/",
      "u": "https://www.oberengstringen.ch/bibliothek/35423",
      "src": "https://www.oberengstringen.ch/bibliothek/35423"
+    }
+   ]
+  },
+  "dietikon": {
+   "pages": 24,
+   "items": [
+    {
+     "n": "Kinderbetreuung und Frühe Förderung",
+     "k": "kita",
+     "w": "",
+     "u": "https://www.dietikon.ch/kinderbetreuungthemen",
+     "src": "https://www.dietikon.ch/freizeitangebotefamilien"
+    },
+    {
+     "n": "Chrüzacher; Anmeldung Spielgruppenplatz DietikerInnen 2026_27 (1)",
+     "k": "spiel",
+     "w": "",
+     "u": "https://www.dietikon.ch/_doc/6960958",
+     "src": "https://www.dietikon.ch/chruezacher-spielgruppen"
+    },
+    {
+     "n": "Chrüzacher; Spielgruppen Bestimmungen 2026_27 (2)",
+     "k": "spiel",
+     "w": "",
+     "u": "https://www.dietikon.ch/_doc/6960979",
+     "src": "https://www.dietikon.ch/chruezacher-spielgruppen"
+    },
+    {
+     "n": "Stadt- und Regionalbibliothek",
+     "k": "bib",
+     "w": "",
+     "u": "https://www.dietikon.ch/stadtregiobibliothek",
+     "src": "https://www.dietikon.ch/schule-dietikon",
+     "a": "Bremgartnerstrasse 20, Dietikon Tel. 044 744 36 36 Kon",
+     "plz": "8953"
+    },
+    {
+     "n": "Digitale Bibliothek Ostschweiz",
+     "k": "bib",
+     "w": "http://www.dibiost.ch/",
+     "u": "https://www.dietikon.ch/stadtregiobibliothek/8239",
+     "src": "https://www.dietikon.ch/stadtregiobibliothek/8239"
     }
    ]
   },
@@ -1601,96 +1627,15 @@
     }
    ]
   },
-  "urdorf": {
-   "pages": 19,
+  "birmensdorf": {
+   "pages": 9,
    "items": [
-    {
-     "n": "bibliothek-urdorf.ch",
-     "k": "bib",
-     "w": "https://www.bibliotheken-zh.ch/Urdorf/",
-     "u": "https://www.urdorf.ch/anlaesseaktuelles",
-     "src": "https://www.urdorf.ch/anlaesseaktuelles"
-    },
     {
      "n": "Elternforum",
      "k": "spiel",
-     "w": "https://www.schuleurdorf.ch/web/index.php",
-     "u": "https://www.schuleurdorf.ch/web/index.php",
-     "src": "https://www.schuleurdorf.ch/web/index.php"
-    }
-   ]
-  },
-  "weiningen": {
-   "pages": 18,
-   "items": [
-    {
-     "n": "bibliotheken-zh.ch",
-     "k": "bib",
-     "w": "http://www.bibliotheken-zh.ch/weiningen/",
-     "u": "https://www.weiningen.ch/jugendangebote",
-     "src": "https://www.weiningen.ch/jugendangebote"
-    },
-    {
-     "n": "elternvereinweiningen.ch",
-     "k": "spiel",
-     "w": "http://www.elternvereinweiningen.ch/",
-     "u": "https://www.weiningen.ch/jugendangebote",
-     "src": "https://www.weiningen.ch/jugendangebote"
-    }
-   ]
-  },
-  "gr": {
-   "pages": 3,
-   "items": [
-    {
-     "n": "kita-vita.ch",
-     "k": "kita",
-     "w": "http://www.kita-vita.ch/",
-     "u": "https://www.grueningen.ch/dorfleben/gesellschaft/familie.html/102",
-     "src": "https://www.grueningen.ch/dorfleben/gesellschaft/familie.html/102"
-    }
-   ],
-   "alt": 1
-  },
-  "dietikon": {
-   "pages": 24,
-   "items": [
-    {
-     "n": "Kinderbetreuung und Frühe Förderung",
-     "k": "kita",
      "w": "",
-     "u": "https://www.dietikon.ch/kinderbetreuungthemen",
-     "src": "https://www.dietikon.ch/freizeitangebotefamilien"
-    },
-    {
-     "n": "Chrüzacher; Anmeldung Spielgruppenplatz DietikerInnen 2026_27 (1)",
-     "k": "spiel",
-     "w": "",
-     "u": "https://www.dietikon.ch/_doc/6960958",
-     "src": "https://www.dietikon.ch/chruezacher-spielgruppen"
-    },
-    {
-     "n": "Chrüzacher; Spielgruppen Bestimmungen 2026_27 (2)",
-     "k": "spiel",
-     "w": "",
-     "u": "https://www.dietikon.ch/_doc/6960979",
-     "src": "https://www.dietikon.ch/chruezacher-spielgruppen"
-    },
-    {
-     "n": "Stadt- und Regionalbibliothek",
-     "k": "bib",
-     "w": "",
-     "u": "https://www.dietikon.ch/stadtregiobibliothek",
-     "src": "https://www.dietikon.ch/schule-dietikon",
-     "a": "Bremgartnerstrasse 20, Dietikon Tel. 044 744 36 36 Kon",
-     "plz": "8953"
-    },
-    {
-     "n": "Digitale Bibliothek Ostschweiz",
-     "k": "bib",
-     "w": "http://www.dibiost.ch/",
-     "u": "https://www.dietikon.ch/stadtregiobibliothek/8239",
-     "src": "https://www.dietikon.ch/stadtregiobibliothek/8239"
+     "u": "https://www.birmensdorf.ch/_rte/thema2/55462",
+     "src": "https://www.birmensdorf.ch/familiejugend"
     }
    ]
   },
@@ -1750,21 +1695,46 @@
     }
    ]
   },
-  "ru": {
-   "pages": 3,
+  "urdorf": {
+   "pages": 20,
    "items": [
     {
-     "n": "Veranstaltung und Angebot Bibliothek Rüti Dürnten",
+     "n": "bibliothek-urdorf.ch",
      "k": "bib",
-     "w": "",
-     "u": "https://www.rueti.ch/freizeit-kultur/bibliothek/veranstaltungskalender.html/381",
-     "src": "https://www.rueti.ch/lebenslagen/familie.html/277"
+     "w": "https://www.bibliotheken-zh.ch/Urdorf/",
+     "u": "https://www.urdorf.ch/anlaesseaktuelles",
+     "src": "https://www.urdorf.ch/anlaesseaktuelles"
+    },
+    {
+     "n": "Elternforum",
+     "k": "spiel",
+     "w": "https://www.schuleurdorf.ch/web/index.php",
+     "u": "https://www.schuleurdorf.ch/web/index.php",
+     "src": "https://www.schuleurdorf.ch/web/index.php"
     }
-   ],
-   "alt": 1
+   ]
+  },
+  "weiningen": {
+   "pages": 18,
+   "items": [
+    {
+     "n": "bibliotheken-zh.ch",
+     "k": "bib",
+     "w": "http://www.bibliotheken-zh.ch/weiningen/",
+     "u": "https://www.weiningen.ch/jugendangebote",
+     "src": "https://www.weiningen.ch/jugendangebote"
+    },
+    {
+     "n": "elternvereinweiningen.ch",
+     "k": "spiel",
+     "w": "http://www.elternvereinweiningen.ch/",
+     "u": "https://www.weiningen.ch/jugendangebote",
+     "src": "https://www.weiningen.ch/jugendangebote"
+    }
+   ]
   },
   "bb": {
-   "pages": 18,
+   "pages": 16,
    "items": [
     {
      "n": "Bibliotheken",
@@ -1790,6 +1760,19 @@
      "src": "https://www.schule-bubikon.ch/p22009134.html"
     }
    ]
+  },
+  "gr": {
+   "pages": 3,
+   "items": [
+    {
+     "n": "kita-vita.ch",
+     "k": "kita",
+     "w": "http://www.kita-vita.ch/",
+     "u": "https://www.grueningen.ch/dorfleben/gesellschaft/familie.html/102",
+     "src": "https://www.grueningen.ch/dorfleben/gesellschaft/familie.html/102"
+    }
+   ],
+   "alt": 1
   },
   "du": {
    "pages": 16,
@@ -1826,6 +1809,66 @@
     }
    ]
   },
+  "ru": {
+   "pages": 3,
+   "items": [
+    {
+     "n": "Veranstaltung und Angebot Bibliothek Rüti Dürnten",
+     "k": "bib",
+     "w": "",
+     "u": "https://www.rueti.ch/freizeit-kultur/bibliothek/veranstaltungskalender.html/381",
+     "src": "https://www.rueti.ch/lebenslagen/familie.html/277"
+    }
+   ],
+   "alt": 1
+  },
+  "hw": {
+   "pages": 19,
+   "items": [
+    {
+     "n": "Kita Hinwil",
+     "k": "kita",
+     "w": "https://kitahinwil.ch/",
+     "u": "https://www.hinwil.ch/kitahinwil",
+     "src": "https://www.hinwil.ch/kitahinwil"
+    },
+    {
+     "n": "Spielgruppe Hinwil",
+     "k": "spiel",
+     "w": "https://www.spielgruppe-hinwil.ch/",
+     "u": "https://www.hinwil.ch/familie",
+     "src": "https://www.hinwil.ch/familie"
+    },
+    {
+     "n": "Spielgruppe Hadlikon",
+     "k": "spiel",
+     "w": "https://familientreff-hadlikon.weebly.com/spielgruppe.html",
+     "u": "https://www.hinwil.ch/familie",
+     "src": "https://www.hinwil.ch/familie"
+    },
+    {
+     "n": "Spielgruppe Ringwil",
+     "k": "spiel",
+     "w": "http://www.gigelitopf.ch/",
+     "u": "https://www.hinwil.ch/familie",
+     "src": "https://www.hinwil.ch/familie"
+    },
+    {
+     "n": "Spielgruppe Zauberburg",
+     "k": "spiel",
+     "w": "https://spielgruppe-zauberburg.ch/",
+     "u": "https://www.hinwil.ch/familie",
+     "src": "https://www.hinwil.ch/familie"
+    },
+    {
+     "n": "Bibliotheken",
+     "k": "bib",
+     "w": "",
+     "u": "https://www.hinwil.ch/_rtr/bibliotheken.list",
+     "src": "https://www.hinwil.ch/dorffreizeitkultur"
+    }
+   ]
+  },
   "wa": {
    "pages": 12,
    "items": [
@@ -1854,6 +1897,13 @@
      "n": "Tagesstruktur Hort",
      "k": "kita",
      "w": "https://www.schule-wald.ch/tagesstruktur-hort",
+     "u": "https://www.schule-wald.ch/",
+     "src": "https://www.schule-wald.ch/"
+    },
+    {
+     "n": "24.12.2026 Betriebsferien (Krippe geschloss...",
+     "k": "kita",
+     "w": "https://www.schule-wald.ch/_rte/anlass/188185",
      "u": "https://www.schule-wald.ch/",
      "src": "https://www.schule-wald.ch/"
     },
@@ -1908,8 +1958,55 @@
     }
    ]
   },
+  "sg": {
+   "pages": 11,
+   "items": [
+    {
+     "n": "Buurehofspielgruppe Summervogel",
+     "k": "spiel",
+     "w": "https://www.buurehofspielgruppe-summervogel.ch/",
+     "u": "https://www.seegraeben.ch/kindjugendfamilie",
+     "src": "https://www.seegraeben.ch/kindjugendfamilie"
+    },
+    {
+     "n": "Tagesfamilien Zürcher Oberland",
+     "k": "kita",
+     "w": "https://www.tfzo.ch/",
+     "u": "https://www.seegraeben.ch/kindjugendfamilie",
+     "src": "https://www.seegraeben.ch/kindjugendfamilie"
+    },
+    {
+     "n": "Familienzentrum Wetzikon",
+     "k": "treff",
+     "w": "https://fizwetzikon.ch/",
+     "u": "https://www.seegraeben.ch/kindjugendfamilie",
+     "src": "https://www.seegraeben.ch/kindjugendfamilie"
+    },
+    {
+     "n": "Beiträge an die familienergänzende Kinderbetreuung und weitere Angebote der Primarschule",
+     "k": "kita",
+     "w": "",
+     "u": "https://www.seegraeben.ch/_rte/information/910300",
+     "src": "https://www.seegraeben.ch/gk-schulefreizeit/kapitel/1255"
+    },
+    {
+     "n": "Leistungsvereinbarung für Tagesbetruung von Kindern in Tagesfamilien",
+     "k": "kita",
+     "w": "",
+     "u": "https://www.seegraeben.ch/_rte/information/1944583",
+     "src": "https://www.seegraeben.ch/gk-sozialesgesundheit/kapitel/1267"
+    },
+    {
+     "n": "Schulergänzende Tagesstrukturen",
+     "k": "kita",
+     "w": "https://www.schule-seegraeben.ch/_rtr/freieSeite_g16_mittagstisch",
+     "u": "https://www.schule-seegraeben.ch/",
+     "src": "https://www.schule-seegraeben.ch/"
+    }
+   ]
+  },
   "baeretswil": {
-   "pages": 21,
+   "pages": 15,
    "items": [
     {
      "n": "kinderkrippe-triangel.ch",
@@ -1960,100 +2057,6 @@
      "plz": "8345",
      "lat": 47.33997,
      "lon": 8.84389
-    }
-   ]
-  },
-  "hw": {
-   "pages": 19,
-   "items": [
-    {
-     "n": "Kita Hinwil",
-     "k": "kita",
-     "w": "https://kitahinwil.ch/",
-     "u": "https://www.hinwil.ch/kitahinwil",
-     "src": "https://www.hinwil.ch/kitahinwil"
-    },
-    {
-     "n": "Spielgruppe Hinwil",
-     "k": "spiel",
-     "w": "https://www.spielgruppe-hinwil.ch/",
-     "u": "https://www.hinwil.ch/familie",
-     "src": "https://www.hinwil.ch/familie"
-    },
-    {
-     "n": "Spielgruppe Hadlikon",
-     "k": "spiel",
-     "w": "https://familientreff-hadlikon.weebly.com/spielgruppe.html",
-     "u": "https://www.hinwil.ch/familie",
-     "src": "https://www.hinwil.ch/familie"
-    },
-    {
-     "n": "Spielgruppe Ringwil",
-     "k": "spiel",
-     "w": "http://www.gigelitopf.ch/",
-     "u": "https://www.hinwil.ch/familie",
-     "src": "https://www.hinwil.ch/familie"
-    },
-    {
-     "n": "Spielgruppe Zauberburg",
-     "k": "spiel",
-     "w": "https://spielgruppe-zauberburg.ch/",
-     "u": "https://www.hinwil.ch/familie",
-     "src": "https://www.hinwil.ch/familie"
-    },
-    {
-     "n": "Bibliotheken",
-     "k": "bib",
-     "w": "",
-     "u": "https://www.hinwil.ch/_rtr/bibliotheken.list",
-     "src": "https://www.hinwil.ch/dorffreizeitkultur"
-    }
-   ]
-  },
-  "sg": {
-   "pages": 11,
-   "items": [
-    {
-     "n": "Buurehofspielgruppe Summervogel",
-     "k": "spiel",
-     "w": "https://www.buurehofspielgruppe-summervogel.ch/",
-     "u": "https://www.seegraeben.ch/kindjugendfamilie",
-     "src": "https://www.seegraeben.ch/kindjugendfamilie"
-    },
-    {
-     "n": "Tagesfamilien Zürcher Oberland",
-     "k": "kita",
-     "w": "https://www.tfzo.ch/",
-     "u": "https://www.seegraeben.ch/kindjugendfamilie",
-     "src": "https://www.seegraeben.ch/kindjugendfamilie"
-    },
-    {
-     "n": "Familienzentrum Wetzikon",
-     "k": "treff",
-     "w": "https://fizwetzikon.ch/",
-     "u": "https://www.seegraeben.ch/kindjugendfamilie",
-     "src": "https://www.seegraeben.ch/kindjugendfamilie"
-    },
-    {
-     "n": "Beiträge an die familienergänzende Kinderbetreuung und weitere Angebote der Primarschule",
-     "k": "kita",
-     "w": "",
-     "u": "https://www.seegraeben.ch/_rte/information/910300",
-     "src": "https://www.seegraeben.ch/gk-schulefreizeit/kapitel/1255"
-    },
-    {
-     "n": "Leistungsvereinbarung für Tagesbetruung von Kindern in Tagesfamilien",
-     "k": "kita",
-     "w": "",
-     "u": "https://www.seegraeben.ch/_rte/information/1944583",
-     "src": "https://www.seegraeben.ch/gk-sozialesgesundheit/kapitel/1267"
-    },
-    {
-     "n": "Schulergänzende Tagesstrukturen",
-     "k": "kita",
-     "w": "https://www.schule-seegraeben.ch/_rtr/freieSeite_g16_mittagstisch",
-     "u": "https://www.schule-seegraeben.ch/",
-     "src": "https://www.schule-seegraeben.ch/"
     }
    ]
   },
@@ -2165,106 +2168,20 @@
     }
    ]
   },
-  "rueschlikon": {
-   "pages": 22,
+  "langnauamalbis": {
+   "pages": 10,
    "items": [
     {
-     "n": "bibliothek-rueschlikon.ch",
-     "k": "bib",
-     "w": "http://www.bibliothek-rueschlikon.ch/",
-     "u": "https://www.rueschlikon.ch/bibliothek",
-     "src": "https://www.rueschlikon.ch/bibliothek"
-    },
-    {
-     "n": "Unser Angebot",
-     "k": "bib",
-     "w": "https://bibliothek-rueschlikon.ch/angebot/",
-     "u": "https://bibliothek-rueschlikon.ch/",
-     "src": "https://bibliothek-rueschlikon.ch/"
-    },
-    {
-     "n": "Makerspace",
-     "k": "bib",
-     "w": "https://bibliothek-rueschlikon.ch/angebot/makerspace/",
-     "u": "https://bibliothek-rueschlikon.ch/",
-     "src": "https://bibliothek-rueschlikon.ch/"
-    },
-    {
-     "n": "Jugendzimmer",
-     "k": "bib",
-     "w": "https://bibliothek-rueschlikon.ch/angebot/jugendzimmer/",
-     "u": "https://bibliothek-rueschlikon.ch/",
-     "src": "https://bibliothek-rueschlikon.ch/"
-    },
-    {
-     "n": "Kundenbereich/Login",
-     "k": "bib",
-     "w": "https://bibliothek-rueschlikon.ch/kundenbereich/",
-     "u": "https://bibliothek-rueschlikon.ch/",
-     "src": "https://bibliothek-rueschlikon.ch/"
-    },
-    {
-     "n": "Ausleihe E-Medien",
-     "k": "bib",
-     "w": "https://bibliothek-rueschlikon.ch/e-medien/",
-     "u": "https://bibliothek-rueschlikon.ch/",
-     "src": "https://bibliothek-rueschlikon.ch/"
-    },
-    {
-     "n": "Veranstaltungen",
-     "k": "bib",
-     "w": "https://bibliothek-rueschlikon.ch/thema/veranstaltung/",
-     "u": "https://bibliothek-rueschlikon.ch/",
-     "src": "https://bibliothek-rueschlikon.ch/"
-    },
-    {
-     "n": "Über uns",
-     "k": "bib",
-     "w": "https://bibliothek-rueschlikon.ch/team/",
-     "u": "https://bibliothek-rueschlikon.ch/",
-     "src": "https://bibliothek-rueschlikon.ch/"
-    }
-   ]
-  },
-  "waedenswil": {
-   "pages": 22,
-   "items": [
-    {
-     "n": "Stadtbibliothek",
+     "n": "Bibliotheken",
      "k": "bib",
      "w": "",
-     "u": "https://www.waedenswil.ch/stadtbibliothen",
-     "src": "https://www.waedenswil.ch/gk-zivilrecht/kapitel/4054"
-    },
-    {
-     "n": "Zur Webseite",
-     "k": "spiel",
-     "w": "https://www.spielgruppe-loki-emma.ch/",
-     "u": "https://www.freizeitanlage-waedi.ch/",
-     "src": "https://www.freizeitanlage-waedi.ch/"
-    },
-    {
-     "n": "Angebot und Informationen der Stadtbibliothek",
-     "k": "bib",
-     "w": "http://www.dibiost.ch/",
-     "u": "https://www.waedenswil.ch/_rtr/dienst_108616",
-     "src": "https://www.waedenswil.ch/dienststellenteams/10804"
-    },
-    {
-     "n": "bibliotheken-zh.ch",
-     "k": "bib",
-     "w": "https://www.bibliotheken-zh.ch/waedenswil",
-     "u": "https://www.waedenswil.ch/dienststellenteams/10804",
-     "src": "https://www.waedenswil.ch/dienststellenteams/10804"
+     "u": "https://www.langnauamalbis.ch/bibliothekred",
+     "src": "https://www.langnauamalbis.ch/familie"
     }
    ]
   },
-  "l": {
-   "pages": 1,
-   "items": []
-  },
   "richterswil": {
-   "pages": 24,
+   "pages": 21,
    "items": [
     {
      "n": "Kindertagesstätte",
@@ -2285,7 +2202,9 @@
      "k": "kita",
      "w": "",
      "u": "https://www.richterswil.ch/_rtr/person_15242",
-     "src": "https://www.richterswil.ch/bildungkrippe"
+     "src": "https://www.richterswil.ch/bildungkrippe",
+     "a": "Etzelstrasse 24, Richterswil Tel. 044 784 06 65",
+     "plz": "8805"
     },
     {
      "n": "Fabienne Jung, Leiterin KITA Drei Eichen Samstagern",
@@ -2354,17 +2273,224 @@
     }
    ]
   },
-  "langnauamalbis": {
-   "pages": 17,
+  "adliswil": {
+   "pages": 24,
    "items": [
     {
-     "n": "Bibliotheken",
+     "n": "Kinderhaus Werd",
+     "k": "kita",
+     "w": "",
+     "u": "https://www.adliswil.ch/kinderhauswerd",
+     "src": "https://www.adliswil.ch/kindervorschulalter"
+    },
+    {
+     "n": "Kinderbetreuung im Vorschulalter",
+     "k": "kita",
+     "w": "",
+     "u": "https://www.adliswil.ch/_rte/thema2/49448",
+     "src": "https://www.adliswil.ch/kindervorschulalter"
+    },
+    {
+     "n": "Eltern-Kind-Zirkus",
+     "k": "spiel",
+     "w": "https://marotte.ch/zirkusschule/angebote_kurse/eltern-kind-zirkus/10.4.4.0.html",
+     "u": "https://www.adliswil.ch/kindervorschulalter/49442",
+     "src": "https://www.adliswil.ch/kindervorschulalter/49442"
+    },
+    {
+     "n": "Eltern-Kind-Musizieren",
+     "k": "spiel",
+     "w": "http://www.schule-adliswil.ch/musikschule/unterricht/angebote/p-183890/",
+     "u": "https://www.adliswil.ch/kindervorschulalter/49442",
+     "src": "https://www.adliswil.ch/kindervorschulalter/49442"
+    },
+    {
+     "n": "Montessori Eltern-Baby-Kurse",
+     "k": "spiel",
+     "w": "https://www.elkiblumenau.ch/de/home",
+     "u": "https://www.adliswil.ch/kindervorschulalter/49442",
+     "src": "https://www.adliswil.ch/kindervorschulalter/49442"
+    },
+    {
+     "n": "Eltern-Kind-Schwimmen",
+     "k": "spiel",
+     "w": "http://www.aqua-activ.ch/adliswil-elki.html",
+     "u": "https://www.adliswil.ch/kindervorschulalter/49442",
+     "src": "https://www.adliswil.ch/kindervorschulalter/49442"
+    },
+    {
+     "n": "Spielgruppe Kuckuck",
+     "k": "spiel",
+     "w": "https://spielgruppekuckuck.ch/",
+     "u": "https://www.adliswil.ch/kindervorschulalter/49442",
+     "src": "https://www.adliswil.ch/kindervorschulalter/49442"
+    },
+    {
+     "n": "Wald-Spielgruppe Kuckuck",
+     "k": "spiel",
+     "w": "https://spielgruppekuckuck.ch/waldspielgruppe/",
+     "u": "https://www.adliswil.ch/kindervorschulalter/49442",
+     "src": "https://www.adliswil.ch/kindervorschulalter/49442"
+    },
+    {
+     "n": "Wald-Spielgruppe Sihlwichtel",
+     "k": "spiel",
+     "w": "https://www.sihlwichtel.ch/",
+     "u": "https://www.adliswil.ch/kindervorschulalter/49442",
+     "src": "https://www.adliswil.ch/kindervorschulalter/49442"
+    },
+    {
+     "n": "Spielgruppe Sihlau",
+     "k": "spiel",
+     "w": "https://www.steiner-schule.ch/paedagogik/spielgruppe/",
+     "u": "https://www.adliswil.ch/kindervorschulalter/49442",
+     "src": "https://www.adliswil.ch/kindervorschulalter/49442"
+    },
+    {
+     "n": "Kitas in Adliswil",
+     "k": "kita",
+     "w": "",
+     "u": "https://www.adliswil.ch/_rtr/dienst_71905",
+     "src": "https://www.adliswil.ch/kindervorschulalter/49448"
+    },
+    {
+     "n": "Tagesfamilien in Adliswil",
+     "k": "kita",
+     "w": "https://www.nidino.com/",
+     "u": "https://www.adliswil.ch/_rtr/dienst_71911",
+     "src": "https://www.adliswil.ch/kindervorschulalter/49448"
+    },
+    {
+     "n": "Spielgruppen in Adliswil",
+     "k": "spiel",
+     "w": "",
+     "u": "https://www.adliswil.ch/_rtr/thema2_49442",
+     "src": "https://www.adliswil.ch/kindervorschulalter/49448"
+    },
+    {
+     "n": "Verband Kinderbetreuung Schweiz",
+     "k": "kita",
+     "w": "https://www.kibesuisse.ch/",
+     "u": "https://www.adliswil.ch/kindervorschulalter/49448",
+     "src": "https://www.adliswil.ch/kindervorschulalter/49448"
+    },
+    {
+     "n": "Gemeindeerlass Subventionierung Tagesstrukturen und Ferienbetreuung",
+     "k": "kita",
+     "w": "",
+     "u": "https://www.adliswil.ch/_rte/information/3046498",
+     "src": "https://www.adliswil.ch/rechtssammlung/bildungschule/kapitel/454"
+    },
+    {
+     "n": "Gemeindeerlass Subventionierung Tagesstrukturen und Ferienbetreuung gültig ab 01.02.2027",
+     "k": "kita",
+     "w": "",
+     "u": "https://www.adliswil.ch/_doc/7344139",
+     "src": "https://www.adliswil.ch/rechtssammlung/bildungschule/info/3046498"
+    },
+    {
+     "n": "Haus Brugg & Bibliothek",
      "k": "bib",
      "w": "",
-     "u": "https://www.langnauamalbis.ch/bibliothekred",
-     "src": "https://www.langnauamalbis.ch/familie"
+     "u": "https://www.adliswil.ch/hausbruggbibliothek",
+     "src": "https://www.adliswil.ch/alleevents"
+    },
+    {
+     "n": "Regionalbibliothek",
+     "k": "bib",
+     "w": "http://www.winmedio.net/adliswil",
+     "u": "https://www.adliswil.ch/_rte/thema2/13465",
+     "src": "https://www.adliswil.ch/hausbruggbibliothek"
+    },
+    {
+     "n": "Veranstaltungen Bibliothek",
+     "k": "bib",
+     "w": "",
+     "u": "https://www.adliswil.ch/_rte/thema2/14521",
+     "src": "https://www.adliswil.ch/hausbruggbibliothek"
     }
    ]
+  },
+  "rueschlikon": {
+   "pages": 22,
+   "items": [
+    {
+     "n": "bibliothek-rueschlikon.ch",
+     "k": "bib",
+     "w": "http://www.bibliothek-rueschlikon.ch/",
+     "u": "https://www.rueschlikon.ch/bibliothek",
+     "src": "https://www.rueschlikon.ch/bibliothek"
+    },
+    {
+     "n": "Unser Angebot",
+     "k": "bib",
+     "w": "https://bibliothek-rueschlikon.ch/angebot/",
+     "u": "https://bibliothek-rueschlikon.ch/",
+     "src": "https://bibliothek-rueschlikon.ch/"
+    },
+    {
+     "n": "Makerspace",
+     "k": "bib",
+     "w": "https://bibliothek-rueschlikon.ch/angebot/makerspace/",
+     "u": "https://bibliothek-rueschlikon.ch/",
+     "src": "https://bibliothek-rueschlikon.ch/"
+    },
+    {
+     "n": "Jugendzimmer",
+     "k": "bib",
+     "w": "https://bibliothek-rueschlikon.ch/angebot/jugendzimmer/",
+     "u": "https://bibliothek-rueschlikon.ch/",
+     "src": "https://bibliothek-rueschlikon.ch/"
+    },
+    {
+     "n": "Kundenbereich/Login",
+     "k": "bib",
+     "w": "https://bibliothek-rueschlikon.ch/kundenbereich/",
+     "u": "https://bibliothek-rueschlikon.ch/",
+     "src": "https://bibliothek-rueschlikon.ch/"
+    },
+    {
+     "n": "Ausleihe E-Medien",
+     "k": "bib",
+     "w": "https://bibliothek-rueschlikon.ch/e-medien/",
+     "u": "https://bibliothek-rueschlikon.ch/",
+     "src": "https://bibliothek-rueschlikon.ch/"
+    },
+    {
+     "n": "Veranstaltungen",
+     "k": "bib",
+     "w": "https://bibliothek-rueschlikon.ch/thema/veranstaltung/",
+     "u": "https://bibliothek-rueschlikon.ch/",
+     "src": "https://bibliothek-rueschlikon.ch/"
+    },
+    {
+     "n": "Über uns",
+     "k": "bib",
+     "w": "https://bibliothek-rueschlikon.ch/team/",
+     "u": "https://bibliothek-rueschlikon.ch/",
+     "src": "https://bibliothek-rueschlikon.ch/"
+    }
+   ]
+  },
+  "b": {
+   "pages": 24,
+   "items": [
+    {
+     "n": "Familienzentrum Flüügepilz",
+     "k": "treff",
+     "w": "https://xn--flgepilz-75aa.ch/",
+     "u": "https://www.erlenbach.ch/de/leben/jugend-familien/familienzentrum-flueuegepilz/",
+     "src": "https://www.erlenbach.ch/de/leben/jugend-familien/"
+    }
+   ]
+  },
+  "l": {
+   "pages": 1,
+   "items": []
+  },
+  "hb": {
+   "pages": 0,
+   "items": []
   },
   "thalwil": {
    "pages": 24,
@@ -2566,223 +2692,6 @@
    ],
    "alt": 1
   },
-  "hb": {
-   "pages": 0,
-   "items": []
-  },
-  "o": {
-   "pages": 3,
-   "items": [
-    {
-     "n": "Kita Perlä",
-     "k": "kita",
-     "w": "https://www.xn--kita-perl-32a.ch/",
-     "u": "https://www.oetwil.ch/gesellschaft/familienbelange/familien-und-schulergaenzende-betreuung.html/209",
-     "src": "https://www.oetwil.ch/gesellschaft/familienbelange/familien-und-schulergaenzende-betreuung.html/209"
-    },
-    {
-     "n": "Kita KiMi",
-     "k": "kita",
-     "w": "https://www.kimikrippen.ch/kimi_standort/kita-kimi-oetwil-am-see/",
-     "u": "https://www.oetwil.ch/gesellschaft/familienbelange/familien-und-schulergaenzende-betreuung.html/209",
-     "src": "https://www.oetwil.ch/gesellschaft/familienbelange/familien-und-schulergaenzende-betreuung.html/209"
-    },
-    {
-     "n": "Tagesfamilien Zürichsee Oberland",
-     "k": "kita",
-     "w": "https://www.tfzo.ch/home",
-     "u": "https://www.oetwil.ch/gesellschaft/familienbelange/familien-und-schulergaenzende-betreuung.html/209",
-     "src": "https://www.oetwil.ch/gesellschaft/familienbelange/familien-und-schulergaenzende-betreuung.html/209"
-    },
-    {
-     "n": "Spielgruppe Häsli Hüpf und Feldhäsli",
-     "k": "spiel",
-     "w": "https://hahuplus.ch/",
-     "u": "https://www.oetwil.ch/gesellschaft/familienbelange/familien-und-schulergaenzende-betreuung.html/209",
-     "src": "https://www.oetwil.ch/gesellschaft/familienbelange/familien-und-schulergaenzende-betreuung.html/209"
-    }
-   ],
-   "alt": 1
-  },
-  "b": {
-   "pages": 24,
-   "items": [
-    {
-     "n": "Familienzentrum Flüügepilz",
-     "k": "treff",
-     "w": "https://xn--flgepilz-75aa.ch/",
-     "u": "https://www.erlenbach.ch/de/leben/jugend-familien/familienzentrum-flueuegepilz/",
-     "src": "https://www.erlenbach.ch/de/leben/jugend-familien/"
-    }
-   ]
-  },
-  "adliswil": {
-   "pages": 24,
-   "items": [
-    {
-     "n": "Kinderhaus Werd",
-     "k": "kita",
-     "w": "",
-     "u": "https://www.adliswil.ch/kinderhauswerd",
-     "src": "https://www.adliswil.ch/kindervorschulalter"
-    },
-    {
-     "n": "Kinderbetreuung im Vorschulalter",
-     "k": "kita",
-     "w": "",
-     "u": "https://www.adliswil.ch/_rte/thema2/49448",
-     "src": "https://www.adliswil.ch/kindervorschulalter"
-    },
-    {
-     "n": "Spielgruppe mit Sprachförderung",
-     "k": "spiel",
-     "w": "https://spielgruppekuckuck.ch/",
-     "u": "https://www.adliswil.ch/kindervorschulalter/49406",
-     "src": "https://www.adliswil.ch/kindervorschulalter/49406"
-    },
-    {
-     "n": "Kurs: Startklar - Fit für den Kindergarten (Adliswil)",
-     "k": "kita",
-     "w": "https://spielgruppekuckuck.ch/starklar-kurs/",
-     "u": "https://www.adliswil.ch/_rtr/dienst_56594",
-     "src": "https://www.adliswil.ch/kindervorschulalter/49406",
-     "a": "Kirchstrasse 2, Adliswil Der Kurs ist kostenlos",
-     "plz": "8134"
-    },
-    {
-     "n": "Eltern-Kind-Zirkus",
-     "k": "spiel",
-     "w": "https://marotte.ch/zirkusschule/angebote_kurse/eltern-kind-zirkus/10.4.4.0.html",
-     "u": "https://www.adliswil.ch/kindervorschulalter/49442",
-     "src": "https://www.adliswil.ch/kindervorschulalter/49442"
-    },
-    {
-     "n": "Eltern-Kind-Musizieren",
-     "k": "spiel",
-     "w": "http://www.schule-adliswil.ch/musikschule/unterricht/angebote/p-183890/",
-     "u": "https://www.adliswil.ch/kindervorschulalter/49442",
-     "src": "https://www.adliswil.ch/kindervorschulalter/49442"
-    },
-    {
-     "n": "Montessori Eltern-Baby-Kurse",
-     "k": "spiel",
-     "w": "https://www.elkiblumenau.ch/de/home",
-     "u": "https://www.adliswil.ch/kindervorschulalter/49442",
-     "src": "https://www.adliswil.ch/kindervorschulalter/49442"
-    },
-    {
-     "n": "Eltern-Kind-Schwimmen",
-     "k": "spiel",
-     "w": "http://www.aqua-activ.ch/adliswil-elki.html",
-     "u": "https://www.adliswil.ch/kindervorschulalter/49442",
-     "src": "https://www.adliswil.ch/kindervorschulalter/49442"
-    },
-    {
-     "n": "Wald-Spielgruppe Kuckuck",
-     "k": "spiel",
-     "w": "https://spielgruppekuckuck.ch/waldspielgruppe/",
-     "u": "https://www.adliswil.ch/kindervorschulalter/49442",
-     "src": "https://www.adliswil.ch/kindervorschulalter/49442"
-    },
-    {
-     "n": "Wald-Spielgruppe Sihlwichtel",
-     "k": "spiel",
-     "w": "https://www.sihlwichtel.ch/",
-     "u": "https://www.adliswil.ch/kindervorschulalter/49442",
-     "src": "https://www.adliswil.ch/kindervorschulalter/49442"
-    },
-    {
-     "n": "Spielgruppe Sihlau",
-     "k": "spiel",
-     "w": "https://www.steiner-schule.ch/paedagogik/spielgruppe/",
-     "u": "https://www.adliswil.ch/kindervorschulalter/49442",
-     "src": "https://www.adliswil.ch/kindervorschulalter/49442"
-    },
-    {
-     "n": "Kitas in Adliswil",
-     "k": "kita",
-     "w": "",
-     "u": "https://www.adliswil.ch/_rtr/dienst_71905",
-     "src": "https://www.adliswil.ch/kindervorschulalter/49448"
-    },
-    {
-     "n": "Tagesfamilien in Adliswil",
-     "k": "kita",
-     "w": "",
-     "u": "https://www.adliswil.ch/_rtr/dienst_71911",
-     "src": "https://www.adliswil.ch/kindervorschulalter/49448"
-    },
-    {
-     "n": "Spielgruppen in Adliswil",
-     "k": "spiel",
-     "w": "",
-     "u": "https://www.adliswil.ch/_rtr/thema2_49442",
-     "src": "https://www.adliswil.ch/kindervorschulalter/49448"
-    },
-    {
-     "n": "Verband Kinderbetreuung Schweiz",
-     "k": "kita",
-     "w": "https://www.kibesuisse.ch/",
-     "u": "https://www.adliswil.ch/kindervorschulalter/49448",
-     "src": "https://www.adliswil.ch/kindervorschulalter/49448"
-    },
-    {
-     "n": "Gemeindeerlass Subventionierung Tagesstrukturen und Ferienbetreuung",
-     "k": "kita",
-     "w": "",
-     "u": "https://www.adliswil.ch/_rte/information/3046498",
-     "src": "https://www.adliswil.ch/rechtssammlung/bildungschule/kapitel/454"
-    },
-    {
-     "n": "Gemeindeerlass Subventionierung Tagesstrukturen und Ferienbetreuung gültig ab 01.02.2027",
-     "k": "kita",
-     "w": "",
-     "u": "https://www.adliswil.ch/_doc/7344139",
-     "src": "https://www.adliswil.ch/rechtssammlung/sammlung/3046498"
-    },
-    {
-     "n": "Haus Brugg & Bibliothek",
-     "k": "bib",
-     "w": "",
-     "u": "https://www.adliswil.ch/hausbruggbibliothek",
-     "src": "https://www.adliswil.ch/alleevents"
-    },
-    {
-     "n": "Regionalbibliothek",
-     "k": "bib",
-     "w": "http://www.winmedio.net/adliswil",
-     "u": "https://www.adliswil.ch/_rte/thema2/13465",
-     "src": "https://www.adliswil.ch/hausbruggbibliothek"
-    },
-    {
-     "n": "Veranstaltungen Bibliothek",
-     "k": "bib",
-     "w": "",
-     "u": "https://www.adliswil.ch/_rte/thema2/14521",
-     "src": "https://www.adliswil.ch/hausbruggbibliothek"
-    }
-   ]
-  },
-  "ba": {
-   "pages": 1,
-   "items": []
-  },
-  "a": {
-   "pages": 19,
-   "items": [
-    {
-     "n": "Familienzentrum Männedorf",
-     "k": "treff",
-     "w": "",
-     "u": "https://www.maennedorf.ch/_rtr/thema2_63262",
-     "src": "https://www.maennedorf.ch/jugendfamilie/63262",
-     "a": "Saurenbachstrasse 6, Männedorf Karte",
-     "plz": "8708",
-     "lat": 47.25008,
-     "lon": 8.69758
-    }
-   ]
-  },
   "i": {
    "pages": 24,
    "items": [
@@ -2835,89 +2744,295 @@
      "u": "https://www.meilen.ch/bibliothek",
      "src": "https://www.meilen.ch/bibliothek"
     }
+   ],
+   "alt": 1
+  },
+  "o": {
+   "pages": 3,
+   "items": [
+    {
+     "n": "Kita Perlä",
+     "k": "kita",
+     "w": "https://www.xn--kita-perl-32a.ch/",
+     "u": "https://www.oetwil.ch/gesellschaft/familienbelange/familien-und-schulergaenzende-betreuung.html/209",
+     "src": "https://www.oetwil.ch/gesellschaft/familienbelange/familien-und-schulergaenzende-betreuung.html/209"
+    },
+    {
+     "n": "Kita KiMi",
+     "k": "kita",
+     "w": "https://www.kimikrippen.ch/kimi_standort/kita-kimi-oetwil-am-see/",
+     "u": "https://www.oetwil.ch/gesellschaft/familienbelange/familien-und-schulergaenzende-betreuung.html/209",
+     "src": "https://www.oetwil.ch/gesellschaft/familienbelange/familien-und-schulergaenzende-betreuung.html/209"
+    },
+    {
+     "n": "Tagesfamilien Zürichsee Oberland",
+     "k": "kita",
+     "w": "https://www.tfzo.ch/home",
+     "u": "https://www.oetwil.ch/gesellschaft/familienbelange/familien-und-schulergaenzende-betreuung.html/209",
+     "src": "https://www.oetwil.ch/gesellschaft/familienbelange/familien-und-schulergaenzende-betreuung.html/209"
+    },
+    {
+     "n": "Spielgruppe Häsli Hüpf und Feldhäsli",
+     "k": "spiel",
+     "w": "https://hahuplus.ch/",
+     "u": "https://www.oetwil.ch/gesellschaft/familienbelange/familien-und-schulergaenzende-betreuung.html/209",
+     "src": "https://www.oetwil.ch/gesellschaft/familienbelange/familien-und-schulergaenzende-betreuung.html/209"
+    }
+   ],
+   "alt": 1
+  },
+  "waedenswil": {
+   "pages": 15,
+   "items": [
+    {
+     "n": "Stadtbibliothek",
+     "k": "bib",
+     "w": "",
+     "u": "https://www.waedenswil.ch/stadtbibliothen",
+     "src": "https://www.waedenswil.ch/gk-zivilrecht/kapitel/4054"
+    },
+    {
+     "n": "Zur Webseite",
+     "k": "spiel",
+     "w": "https://www.spielgruppe-loki-emma.ch/",
+     "u": "https://www.freizeitanlage-waedi.ch/",
+     "src": "https://www.freizeitanlage-waedi.ch/"
+    },
+    {
+     "n": "Angebot und Informationen der Stadtbibliothek",
+     "k": "bib",
+     "w": "http://www.dibiost.ch/",
+     "u": "https://www.waedenswil.ch/_rtr/dienst_108616",
+     "src": "https://www.waedenswil.ch/dienststellenteams/10804"
+    },
+    {
+     "n": "bibliotheken-zh.ch",
+     "k": "bib",
+     "w": "https://www.bibliotheken-zh.ch/waedenswil",
+     "u": "https://www.waedenswil.ch/dienststellenteams/10804",
+     "src": "https://www.waedenswil.ch/dienststellenteams/10804"
+    }
    ]
   },
-  "z": {
+  "a": {
+   "pages": 17,
+   "items": [
+    {
+     "n": "Familienzentrum Männedorf",
+     "k": "treff",
+     "w": "",
+     "u": "https://www.maennedorf.ch/_rtr/thema2_63262",
+     "src": "https://www.maennedorf.ch/jugendfamilie/63262",
+     "a": "Saurenbachstrasse 6, Männedorf Karte",
+     "plz": "8708",
+     "lat": 47.25008,
+     "lon": 8.69758
+    }
+   ]
+  },
+  "t": {
    "pages": 24,
    "items": [
     {
-     "n": "Kinderkrippe Bienehuus Zollikon",
-     "k": "kita",
-     "w": "https://bienehuus.ch/",
-     "u": "https://www.zollikon.ch/familie/64156",
-     "src": "https://www.zollikon.ch/familie/64156"
+     "n": "Eltern-Kind-Zentrum MEMORY",
+     "k": "spiel",
+     "w": "",
+     "u": "https://www.uetikonamsee.ch/elternkindzentrummemory",
+     "src": "https://www.uetikonamsee.ch/elternkindzentrummemory"
     },
     {
-     "n": "Kinderkrippe Ferdinand",
-     "k": "kita",
-     "w": "https://www.kinderkrippeferdinand.ch/",
-     "u": "https://www.zollikon.ch/familie/64156",
-     "src": "https://www.zollikon.ch/familie/64156"
+     "n": "Familiencafé",
+     "k": "treff",
+     "w": "",
+     "u": "https://www.uetikonamsee.ch/_rtr/dokument_5329996",
+     "src": "https://www.uetikonamsee.ch/elternkindzentrummemory/23743"
     },
     {
-     "n": "KiTa Akidemy",
-     "k": "kita",
-     "w": "https://www.akidemy.ch/",
-     "u": "https://www.zollikon.ch/familie/64156",
-     "src": "https://www.zollikon.ch/familie/64156"
+     "n": "Spielgruppen in Uetikon",
+     "k": "spiel",
+     "w": "",
+     "u": "https://www.uetikonamsee.ch/soziales/25822",
+     "src": "https://www.uetikonamsee.ch/soziales/25825",
+     "a": "Bergstrasse 90, Uetikon am See Tel. 044 922 72",
+     "plz": "8707"
     },
     {
-     "n": "Globegarden Kinderkrippe Giacometti",
+     "n": "Kinderkrippe Tatzelwurm",
      "k": "kita",
-     "w": "https://www.globegarden.ch/",
-     "u": "https://www.zollikon.ch/familie/64156",
-     "src": "https://www.zollikon.ch/familie/64156"
+     "w": "https://www.tatzelwurm.ch/",
+     "u": "https://www.uetikonamsee.ch/soziales/25825",
+     "src": "https://www.uetikonamsee.ch/soziales/25825"
     },
     {
-     "n": "KiMi Kinderkrippe Zollikerberg",
+     "n": "Kinderkrippe Pandakids",
      "k": "kita",
-     "w": "https://www.kimikrippen.ch/kimi_standort/kita-kimi-zollikerberg/",
-     "u": "https://www.zollikon.ch/familie/64156",
-     "src": "https://www.zollikon.ch/familie/64156"
+     "w": "https://www.pandakids.ch/uetikon-am-see-kita/",
+     "u": "https://www.uetikonamsee.ch/soziales/25825",
+     "src": "https://www.uetikonamsee.ch/soziales/25825"
     },
     {
-     "n": "Tagesfamilienverein Zollikon",
+     "n": "Vorkindergarten Pandakids II",
      "k": "kita",
-     "w": "http://www.tfv-zollikon-kuesnacht.ch/",
-     "u": "https://www.zollikon.ch/familie/64156",
-     "src": "https://www.zollikon.ch/familie/64156"
+     "w": "https://www.pandakids.ch/uetikon-am-see-vorkindergarten-hort/",
+     "u": "https://www.uetikonamsee.ch/soziales/25825",
+     "src": "https://www.uetikonamsee.ch/soziales/25825"
     },
     {
-     "n": "Tagesfamilien Zürcher Oberland",
+     "n": "Tagesfamilie finden",
      "k": "kita",
-     "w": "https://www.tfzo.ch/",
-     "u": "https://www.zollikon.ch/familie/64156",
-     "src": "https://www.zollikon.ch/familie/64156"
+     "w": "https://www.tatzelwurm.ch/tagesfamilie-uetikon",
+     "u": "https://www.uetikonamsee.ch/soziales/25825",
+     "src": "https://www.uetikonamsee.ch/soziales/25825"
+    },
+    {
+     "n": "Tagesfamilie werden",
+     "k": "kita",
+     "w": "https://www.tatzelwurm.ch/anmeldung-tageseltern",
+     "u": "https://www.uetikonamsee.ch/soziales/25825",
+     "src": "https://www.uetikonamsee.ch/soziales/25825"
+    },
+    {
+     "n": "Vermittlungsstelle für Tagesfamilien",
+     "k": "kita",
+     "w": "https://www.tatzelwurm.ch/?option=com_content&view=category&id=10&layout=blog&Itemid=20",
+     "u": "https://www.uetikonamsee.ch/soziales/25825",
+     "src": "https://www.uetikonamsee.ch/soziales/25825"
+    },
+    {
+     "n": "Bibliothek - Ein Ort für Alle",
+     "k": "bib",
+     "w": "",
+     "u": "https://www.uetikonamsee.ch/bibliotheken/24634",
+     "src": "https://www.uetikonamsee.ch/bibliotheken/24634"
+    },
+    {
+     "n": "Kanton Zürich",
+     "k": "bib",
+     "w": "https://www.bibliotheken-zh.ch/biblio-zh/start/",
+     "u": "https://www.uetikonamsee.ch/bibliotheken/24634",
+     "src": "https://www.uetikonamsee.ch/bibliotheken/24634"
+    },
+    {
+     "n": "Spielgruppe Grossdorf Chäfer",
+     "k": "spiel",
+     "w": "https://grossdorf-chaefer.ch/",
+     "u": "https://www.uetikonamsee.ch/soziales/25822",
+     "src": "https://www.uetikonamsee.ch/soziales/25822"
+    },
+    {
+     "n": "Spielgruppe Sunneburg",
+     "k": "spiel",
+     "w": "http://www.spielgruppe-sunneburg.ch/index.html",
+     "u": "https://www.uetikonamsee.ch/soziales/25822",
+     "src": "https://www.uetikonamsee.ch/soziales/25822"
+    },
+    {
+     "n": "Waldspielgruppe Stötzlischnägge",
+     "k": "spiel",
+     "w": "https://www.waldspielgruppe-stoetzlischnaegge.ch/index.html",
+     "u": "https://www.uetikonamsee.ch/soziales/25822",
+     "src": "https://www.uetikonamsee.ch/soziales/25822"
+    }
+   ]
+  },
+  "k": {
+   "pages": 24,
+   "items": [
+    {
+     "n": "Gemeinschaftszentrum",
+     "k": "treff",
+     "w": "https://www.gemeinschaftszentrum-zumikon.ch/",
+     "u": "https://www.zumikon.ch/gemeinschaftszentrum",
+     "src": "https://www.zumikon.ch/familieundkinder"
+    },
+    {
+     "n": "Chinderhuus Zumikon",
+     "k": "kita",
+     "w": "https://www.chinderhuus-zumikon.ch/",
+     "u": "https://www.zumikon.ch/familieundkinder",
+     "src": "https://www.zumikon.ch/familieundkinder"
+    },
+    {
+     "n": "Konzept Personalentwicklung Kindergarten und Primarschule",
+     "k": "kita",
+     "w": "",
+     "u": "https://www.zumikon.ch/_rte/information/975254",
+     "src": "https://www.zumikon.ch/schulefreizeit/kapitel/1007"
+    },
+    {
+     "n": "Konzept für den Einsatz von Praktikanten an Kindergarten und Primarschule",
+     "k": "kita",
+     "w": "",
+     "u": "https://www.zumikon.ch/_rte/information/975269",
+     "src": "https://www.zumikon.ch/schulefreizeit/kapitel/1007"
+    },
+    {
+     "n": "Statuten Chinderhuus",
+     "k": "kita",
+     "w": "",
+     "u": "https://www.zumikon.ch/_rte/information/975422",
+     "src": "https://www.zumikon.ch/schulefreizeit/kapitel/1007"
+    },
+    {
+     "n": "Leistungsvereinbarung Chinderhuus",
+     "k": "kita",
+     "w": "",
+     "u": "https://www.zumikon.ch/_rte/information/2799202",
+     "src": "https://www.zumikon.ch/schulefreizeit/kapitel/1007"
     },
     {
      "n": "Bibliotheken",
      "k": "bib",
-     "w": "",
-     "u": "https://www.zollikon.ch/_rte/amt/2589",
-     "src": "https://www.zollikon.ch/departemente/64"
+     "w": "https://www.schule-zumikon.ch/bibliothek",
+     "u": "https://www.schule-zumikon.ch/bibliothek",
+     "src": "https://www.schule-zumikon.ch/bibliothek"
     },
     {
-     "n": "Freizeitdienst/Quartiertreff",
-     "k": "treff",
-     "w": "",
-     "u": "https://www.zollikon.ch/_rte/amt/1358",
-     "src": "https://www.zollikon.ch/departemente/64"
-    },
-    {
-     "n": "Geresaal/Quartiertreff",
-     "k": "treff",
-     "w": "",
-     "u": "https://www.zollikon.ch/_rte/thema2/63214",
-     "src": "https://www.zollikon.ch/departemente/64"
-    },
-    {
-     "n": "MedioPass Bibliotheken im Kanton Zürich.",
+     "n": "Gemeindebibliothek",
      "k": "bib",
-     "w": "https://www.bibliotheken-zh.ch/VerbundZH/",
-     "u": "https://www.zollikon.ch/bibliotheken",
-     "src": "https://www.zollikon.ch/bibliotheken"
+     "w": "https://www.schule-zumikon.ch/gemeindebibliothek",
+     "u": "https://www.schule-zumikon.ch/bibliothek",
+     "src": "https://www.schule-zumikon.ch/bibliothek"
+    },
+    {
+     "n": "Schulbibliothek",
+     "k": "bib",
+     "w": "https://www.schule-zumikon.ch/schulbibliothek",
+     "u": "https://www.schule-zumikon.ch/bibliothek",
+     "src": "https://www.schule-zumikon.ch/bibliothek"
+    },
+    {
+     "n": "bibliotheken-zh.ch",
+     "k": "bib",
+     "w": "http://www.bibliotheken-zh.ch/Zumikon",
+     "u": "https://www.schule-zumikon.ch/bibliothek",
+     "src": "https://www.schule-zumikon.ch/bibliothek"
     }
    ]
+  },
+  "ba": {
+   "pages": 1,
+   "items": []
+  },
+  "h": {
+   "pages": 16,
+   "items": [
+    {
+     "n": "Gemeindebibliothek",
+     "k": "bib",
+     "w": "",
+     "u": "https://www.fehraltorf.ch/gemeindebibliothek",
+     "src": "https://www.fehraltorf.ch/vereinsliste"
+    },
+    {
+     "n": "Leistungsvereinbarung für die Tagesfamilien Zürcher Oberland",
+     "k": "kita",
+     "w": "",
+     "u": "https://www.fehraltorf.ch/_rte/information/1743755",
+     "src": "https://www.fehraltorf.ch/gk-zivilrecht/kapitel/3379"
+    }
+   ],
+   "alt": 1
   },
   "hi": {
    "pages": 10,
@@ -3008,301 +3123,8 @@
     }
    ]
   },
-  "h": {
-   "pages": 16,
-   "items": [
-    {
-     "n": "Gemeindebibliothek",
-     "k": "bib",
-     "w": "",
-     "u": "https://www.fehraltorf.ch/gemeindebibliothek",
-     "src": "https://www.fehraltorf.ch/vereinsliste"
-    },
-    {
-     "n": "Leistungsvereinbarung für die Tagesfamilien Zürcher Oberland",
-     "k": "kita",
-     "w": "",
-     "u": "https://www.fehraltorf.ch/_rte/information/1743755",
-     "src": "https://www.fehraltorf.ch/gk-zivilrecht/kapitel/3379"
-    }
-   ]
-  },
-  "k": {
-   "pages": 24,
-   "items": [
-    {
-     "n": "Gemeinschaftszentrum",
-     "k": "treff",
-     "w": "https://www.gemeinschaftszentrum-zumikon.ch/",
-     "u": "https://www.zumikon.ch/gemeinschaftszentrum",
-     "src": "https://www.zumikon.ch/familieundkinder"
-    },
-    {
-     "n": "Chinderhuus Zumikon",
-     "k": "kita",
-     "w": "https://www.chinderhuus-zumikon.ch/",
-     "u": "https://www.zumikon.ch/familieundkinder",
-     "src": "https://www.zumikon.ch/familieundkinder"
-    },
-    {
-     "n": "Konzept Personalentwicklung Kindergarten und Primarschule",
-     "k": "kita",
-     "w": "",
-     "u": "https://www.zumikon.ch/_rte/information/975254",
-     "src": "https://www.zumikon.ch/schulefreizeit/kapitel/1007"
-    },
-    {
-     "n": "Konzept für den Einsatz von Praktikanten an Kindergarten und Primarschule",
-     "k": "kita",
-     "w": "",
-     "u": "https://www.zumikon.ch/_rte/information/975269",
-     "src": "https://www.zumikon.ch/schulefreizeit/kapitel/1007"
-    },
-    {
-     "n": "Statuten Chinderhuus",
-     "k": "kita",
-     "w": "",
-     "u": "https://www.zumikon.ch/_rte/information/975422",
-     "src": "https://www.zumikon.ch/schulefreizeit/kapitel/1007"
-    },
-    {
-     "n": "Leistungsvereinbarung Chinderhuus",
-     "k": "kita",
-     "w": "",
-     "u": "https://www.zumikon.ch/_rte/information/2799202",
-     "src": "https://www.zumikon.ch/schulefreizeit/kapitel/1007"
-    },
-    {
-     "n": "Bibliotheken",
-     "k": "bib",
-     "w": "https://www.schule-zumikon.ch/bibliothek",
-     "u": "https://www.schule-zumikon.ch/",
-     "src": "https://www.schule-zumikon.ch/"
-    },
-    {
-     "n": "Gemeindebibliothek",
-     "k": "bib",
-     "w": "https://www.schule-zumikon.ch/gemeindebibliothek",
-     "u": "https://www.schule-zumikon.ch/",
-     "src": "https://www.schule-zumikon.ch/"
-    },
-    {
-     "n": "Schulbibliothek",
-     "k": "bib",
-     "w": "https://www.schule-zumikon.ch/schulbibliothek",
-     "u": "https://www.schule-zumikon.ch/",
-     "src": "https://www.schule-zumikon.ch/"
-    },
-    {
-     "n": "bibliotheken-zh.ch",
-     "k": "bib",
-     "w": "http://www.bibliotheken-zh.ch/Zumikon",
-     "u": "https://www.schule-zumikon.ch/bibliothek",
-     "src": "https://www.schule-zumikon.ch/bibliothek"
-    }
-   ]
-  },
-  "ws": {
-   "pages": 7,
-   "items": [
-    {
-     "n": "Kita Chinderstern Weisslingen",
-     "k": "kita",
-     "w": "https://www.chinderstern.ch/weisslingen/",
-     "u": "https://www.weisslingen.ch/kita",
-     "src": "https://www.weisslingen.ch/kita"
-    },
-    {
-     "n": "Gemeindebibliothek",
-     "k": "bib",
-     "w": "",
-     "u": "https://www.weisslingen.ch/gemeindebibliothek",
-     "src": "https://www.weisslingen.ch/homebibliothek"
-    }
-   ]
-  },
-  "wi": {
-   "pages": 3,
-   "items": [
-    {
-     "n": "Spielgruppe Chäferfäscht",
-     "k": "spiel",
-     "w": "",
-     "u": "https://www.wila.ch/leben/vereine/vereinsdetails.html/331/association/24",
-     "src": "https://www.wila.ch/leben/vereine.html/232"
-    },
-    {
-     "n": "Familienverein Wila",
-     "k": "spiel",
-     "w": "",
-     "u": "https://www.wila.ch/leben/vereine/vereinsdetails.html/331/association/159",
-     "src": "https://www.wila.ch/leben/vereine.html/232"
-    }
-   ],
-   "alt": 1
-  },
-  "rs": {
-   "pages": 15,
-   "items": [
-    {
-     "n": "Tagesfamilien Zürcher Oberland",
-     "k": "kita",
-     "w": "http://www.tfzo.ch/",
-     "u": "https://www.russikon.ch/kinderbetreuung",
-     "src": "https://www.russikon.ch/kinderbetreuung"
-    },
-    {
-     "n": "Tagesstrukturen der Schule Russikon",
-     "k": "kita",
-     "w": "http://www.schulerussikon.ch/de/angebote/dienste/",
-     "u": "https://www.russikon.ch/kinderbetreuung",
-     "src": "https://www.russikon.ch/kinderbetreuung"
-    },
-    {
-     "n": "spielgrupperussikon.ch",
-     "k": "spiel",
-     "w": "http://www.spielgrupperussikon.ch/",
-     "u": "https://www.russikon.ch/kinderbetreuung",
-     "src": "https://www.russikon.ch/kinderbetreuung"
-    },
-    {
-     "n": "waldspielgruppe-maulwurf.jimdo.com",
-     "k": "spiel",
-     "w": "http://www.waldspielgruppe-maulwurf.jimdo.com/",
-     "u": "https://www.russikon.ch/kinderbetreuung",
-     "src": "https://www.russikon.ch/kinderbetreuung"
-    },
-    {
-     "n": "Gemeindebibliothek",
-     "k": "bib",
-     "w": "http://www.bibliothek-russikon.ch/",
-     "u": "https://www.russikon.ch/bibliotheken",
-     "src": "https://www.russikon.ch/freizeitkultur",
-     "a": "Madetswilerstrasse 2, Russikon Tel. 044 954 04 61 bib",
-     "plz": "8332"
-    },
-    {
-     "n": "Bibliothek Russikon",
-     "k": "bib",
-     "w": "https://www.schulerussikon.ch/",
-     "u": "https://www.schulerussikon.ch/",
-     "src": "https://www.schulerussikon.ch/"
-    }
-   ]
-  },
-  "t": {
-   "pages": 24,
-   "items": [
-    {
-     "n": "Eltern-Kind-Zentrum MEMORY",
-     "k": "spiel",
-     "w": "",
-     "u": "https://www.uetikonamsee.ch/elternkindzentrummemory",
-     "src": "https://www.uetikonamsee.ch/elternkindzentrummemory"
-    },
-    {
-     "n": "Familiencafé",
-     "k": "treff",
-     "w": "",
-     "u": "https://www.uetikonamsee.ch/_rtr/dokument_5329996",
-     "src": "https://www.uetikonamsee.ch/elternkindzentrummemory/23743"
-    },
-    {
-     "n": "Spielgruppen in Uetikon",
-     "k": "spiel",
-     "w": "",
-     "u": "https://www.uetikonamsee.ch/soziales/25822",
-     "src": "https://www.uetikonamsee.ch/soziales/25825",
-     "a": "Bergstrasse 90, Uetikon am See Tel. 044 922 72",
-     "plz": "8707"
-    },
-    {
-     "n": "Kinderkrippe Tatzelwurm",
-     "k": "kita",
-     "w": "https://www.tatzelwurm.ch/",
-     "u": "https://www.uetikonamsee.ch/soziales/25825",
-     "src": "https://www.uetikonamsee.ch/soziales/25825"
-    },
-    {
-     "n": "Kinderkrippe Pandakids",
-     "k": "kita",
-     "w": "https://www.pandakids.ch/uetikon-am-see-kita/",
-     "u": "https://www.uetikonamsee.ch/soziales/25825",
-     "src": "https://www.uetikonamsee.ch/soziales/25825"
-    },
-    {
-     "n": "Vorkindergarten Pandakids II",
-     "k": "kita",
-     "w": "https://www.pandakids.ch/uetikon-am-see-vorkindergarten-hort/",
-     "u": "https://www.uetikonamsee.ch/soziales/25825",
-     "src": "https://www.uetikonamsee.ch/soziales/25825"
-    },
-    {
-     "n": "Tagesfamilie finden",
-     "k": "kita",
-     "w": "https://www.tatzelwurm.ch/tagesfamilie-uetikon",
-     "u": "https://www.uetikonamsee.ch/soziales/25825",
-     "src": "https://www.uetikonamsee.ch/soziales/25825"
-    },
-    {
-     "n": "Tagesfamilie werden",
-     "k": "kita",
-     "w": "https://www.tatzelwurm.ch/anmeldung-tageseltern",
-     "u": "https://www.uetikonamsee.ch/soziales/25825",
-     "src": "https://www.uetikonamsee.ch/soziales/25825"
-    },
-    {
-     "n": "Vermittlungsstelle für Tagesfamilien",
-     "k": "kita",
-     "w": "https://www.tatzelwurm.ch/?option=com_content&view=category&id=10&layout=blog&Itemid=20",
-     "u": "https://www.uetikonamsee.ch/soziales/25825",
-     "src": "https://www.uetikonamsee.ch/soziales/25825"
-    },
-    {
-     "n": "Bibliothek - Ein Ort für Alle",
-     "k": "bib",
-     "w": "",
-     "u": "https://www.uetikonamsee.ch/bibliotheken/24634",
-     "src": "https://www.uetikonamsee.ch/bibliotheken",
-     "a": "Bergstrasse 137, Uetikon am See Tel. 044 922 71",
-     "plz": "8707"
-    },
-    {
-     "n": "Kanton Zürich",
-     "k": "bib",
-     "w": "https://www.bibliotheken-zh.ch/biblio-zh/start/",
-     "u": "https://www.uetikonamsee.ch/bibliotheken/24634",
-     "src": "https://www.uetikonamsee.ch/bibliotheken/24634"
-    },
-    {
-     "n": "Spielgruppe Grossdorf Chäfer",
-     "k": "spiel",
-     "w": "https://grossdorf-chaefer.ch/",
-     "u": "https://www.uetikonamsee.ch/soziales/25822",
-     "src": "https://www.uetikonamsee.ch/soziales/25822"
-    },
-    {
-     "n": "Spielgruppe Sunneburg",
-     "k": "spiel",
-     "w": "http://www.spielgruppe-sunneburg.ch/index.html",
-     "u": "https://www.uetikonamsee.ch/soziales/25822",
-     "src": "https://www.uetikonamsee.ch/soziales/25822"
-    },
-    {
-     "n": "Waldspielgruppe Stötzlischnägge",
-     "k": "spiel",
-     "w": "https://www.waldspielgruppe-stoetzlischnaegge.ch/index.html",
-     "u": "https://www.uetikonamsee.ch/soziales/25822",
-     "src": "https://www.uetikonamsee.ch/soziales/25822"
-    }
-   ]
-  },
-  "wd": {
-   "pages": 10,
-   "items": []
-  },
   "li": {
-   "pages": 18,
+   "pages": 19,
    "items": [
     {
      "n": "Kindertagesstätte",
@@ -3329,8 +3151,8 @@
      "n": "Kindergarten Allgemein",
      "k": "kita",
      "w": "https://www.schule-lindau.ch/kindergartenallgemein",
-     "u": "https://www.schule-lindau.ch/primarschuleallgemein",
-     "src": "https://www.schule-lindau.ch/primarschuleallgemein"
+     "u": "https://www.schule-lindau.ch/kindergartenallgemein",
+     "src": "https://www.schule-lindau.ch/kindergartenallgemein"
     },
     {
      "n": "Bibliotheksteam",
@@ -3341,34 +3163,117 @@
     }
    ]
   },
-  "d": {
-   "pages": 9,
+  "z": {
+   "pages": 21,
    "items": [
     {
-     "n": "Stadtbibliothek Bettlistrasse 22 8600 Dübendorf",
-     "k": "bib",
-     "w": "",
-     "u": "https://www.duebendorf.ch/ortsplan/a/8600%20D%C3%BCbendorf/Bettlistrasse%2022",
-     "src": "https://www.duebendorf.ch/veranstaltungengd/7588474",
-     "a": "Usterstrasse 2, Dübendorf",
-     "plz": "8600",
-     "lat": 47.39693,
-     "lon": 8.61825
-    }
-   ]
-  },
-  "r": {
-   "pages": 3,
-   "items": [
+     "n": "Kinderkrippe Bienehuus Zollikon",
+     "k": "kita",
+     "w": "https://bienehuus.ch/",
+     "u": "https://www.zollikon.ch/familie/64156",
+     "src": "https://www.zollikon.ch/familie/64156"
+    },
+    {
+     "n": "Kinderkrippe Ferdinand",
+     "k": "kita",
+     "w": "https://www.kinderkrippeferdinand.ch/",
+     "u": "https://www.zollikon.ch/familie/64156",
+     "src": "https://www.zollikon.ch/familie/64156"
+    },
+    {
+     "n": "KiTa Akidemy",
+     "k": "kita",
+     "w": "https://www.akidemy.ch/",
+     "u": "https://www.zollikon.ch/familie/64156",
+     "src": "https://www.zollikon.ch/familie/64156"
+    },
+    {
+     "n": "Globegarden Kinderkrippe Giacometti",
+     "k": "kita",
+     "w": "https://www.globegarden.ch/",
+     "u": "https://www.zollikon.ch/familie/64156",
+     "src": "https://www.zollikon.ch/familie/64156"
+    },
+    {
+     "n": "KiMi Kinderkrippe Zollikerberg",
+     "k": "kita",
+     "w": "https://www.kimikrippen.ch/kimi_standort/kita-kimi-zollikerberg/",
+     "u": "https://www.zollikon.ch/familie/64156",
+     "src": "https://www.zollikon.ch/familie/64156"
+    },
+    {
+     "n": "Tagesfamilienverein Zollikon",
+     "k": "kita",
+     "w": "http://www.tfv-zollikon-kuesnacht.ch/",
+     "u": "https://www.zollikon.ch/familie/64156",
+     "src": "https://www.zollikon.ch/familie/64156"
+    },
+    {
+     "n": "Tagesfamilien Zürcher Oberland",
+     "k": "kita",
+     "w": "https://www.tfzo.ch/",
+     "u": "https://www.zollikon.ch/familie/64156",
+     "src": "https://www.zollikon.ch/familie/64156"
+    },
     {
      "n": "Bibliotheken",
      "k": "bib",
-     "w": "https://bibliothek-maur.ch/",
-     "u": "https://www.maur.ch/themen/freizeit-mobilitaet.html/416",
-     "src": "https://www.maur.ch/themen/freizeit-mobilitaet.html/416"
+     "w": "",
+     "u": "https://www.zollikon.ch/_rte/amt/2589",
+     "src": "https://www.zollikon.ch/departemente/64"
+    },
+    {
+     "n": "Freizeitdienst/Quartiertreff",
+     "k": "treff",
+     "w": "",
+     "u": "https://www.zollikon.ch/_rte/amt/1358",
+     "src": "https://www.zollikon.ch/departemente/64"
+    },
+    {
+     "n": "Geresaal/Quartiertreff",
+     "k": "treff",
+     "w": "",
+     "u": "https://www.zollikon.ch/_rte/thema2/63214",
+     "src": "https://www.zollikon.ch/departemente/64"
+    },
+    {
+     "n": "MedioPass Bibliotheken im Kanton Zürich.",
+     "k": "bib",
+     "w": "https://www.bibliotheken-zh.ch/VerbundZH/",
+     "u": "https://www.zollikon.ch/bibliotheken",
+     "src": "https://www.zollikon.ch/bibliotheken"
+    },
+    {
+     "n": "gemeindeeigenen Bibliothek.",
+     "k": "bib",
+     "w": "http://www.dibiost.ch/",
+     "u": "https://www.zollikon.ch/_rtr/bibliotheken",
+     "src": "https://www.zollikon.ch/familie/64180",
+     "a": "Rotfluhstrasse 96, Zollikon 044 396 37 85",
+     "plz": "8702"
+    },
+    {
+     "n": "Spielgruppe Famiienclub Zollikon",
+     "k": "spiel",
+     "w": "https://www.familienclubzollikon.ch/unsere_dauerangebote/spielgruppe",
+     "u": "https://www.zollikon.ch/familie/64180",
+     "src": "https://www.zollikon.ch/familie/64180"
+    },
+    {
+     "n": "Waldspielgruppe – Familienclub Zollikon",
+     "k": "spiel",
+     "w": "https://www.familienclubzollikon.ch/unsere_dauerangebote/spielgruppe/waldspielgruppe",
+     "u": "https://www.zollikon.ch/familie/64180",
+     "src": "https://www.zollikon.ch/familie/64180"
+    },
+    {
+     "n": "Waldspielgruppe Wurzelzwergli",
+     "k": "spiel",
+     "w": "https://www.waldspielgruppe-zollikon.ch/",
+     "u": "https://www.zollikon.ch/familie/64180",
+     "src": "https://www.zollikon.ch/familie/64180"
     }
-   ],
-   "alt": 1
+   ]
   },
   "il": {
    "pages": 22,
@@ -3501,6 +3406,38 @@
     }
    ]
   },
+  "ws": {
+   "pages": 5,
+   "items": [
+    {
+     "n": "Kita Chinderstern Weisslingen",
+     "k": "kita",
+     "w": "https://www.chinderstern.ch/weisslingen/",
+     "u": "https://www.weisslingen.ch/kita",
+     "src": "https://www.weisslingen.ch/kita"
+    }
+   ]
+  },
+  "wi": {
+   "pages": 3,
+   "items": [
+    {
+     "n": "Spielgruppe Chäferfäscht",
+     "k": "spiel",
+     "w": "",
+     "u": "https://www.wila.ch/leben/vereine/vereinsdetails.html/331/association/24",
+     "src": "https://www.wila.ch/leben/vereine.html/232"
+    },
+    {
+     "n": "Familienverein Wila",
+     "k": "spiel",
+     "w": "",
+     "u": "https://www.wila.ch/leben/vereine/vereinsdetails.html/331/association/159",
+     "src": "https://www.wila.ch/leben/vereine.html/232"
+    }
+   ],
+   "alt": 1
+  },
   "pfaeffikon": {
    "pages": 24,
    "items": [
@@ -3540,6 +3477,190 @@
      "src": "https://www.pfaeffikon.ch/veranstaltungsort/familienverein-pfaeffikon/"
     }
    ]
+  },
+  "wd": {
+   "pages": 10,
+   "items": []
+  },
+  "d": {
+   "pages": 12,
+   "items": [
+    {
+     "n": "Stadtbibliothek Bettlistrasse 22 8600 Dübendorf",
+     "k": "bib",
+     "w": "",
+     "u": "https://www.duebendorf.ch/ortsplan/a/8600%20D%C3%BCbendorf/Bettlistrasse%2022",
+     "src": "https://www.duebendorf.ch/veranstaltungengd/7588480",
+     "a": "Usterstrasse 2, Dübendorf",
+     "plz": "8600",
+     "lat": 47.39693,
+     "lon": 8.61825
+    },
+    {
+     "n": "stadtbibliothek-duebendorf.ch",
+     "k": "bib",
+     "w": "https://www.stadtbibliothek-duebendorf.ch/",
+     "u": "https://www.duebendorf.ch/news/3058321",
+     "src": "https://www.duebendorf.ch/news/3058321"
+    },
+    {
+     "n": "Stadtbibliothek",
+     "k": "bib",
+     "w": "",
+     "u": "https://www.duebendorf.ch/_rte/amt/11029",
+     "src": "https://www.duebendorf.ch/news/3058321",
+     "a": "Bettlistrasse 22, Dübendorf Tel.",
+     "plz": "8600",
+     "lat": 47.39836,
+     "lon": 8.62401
+    },
+    {
+     "n": "«Digitalen Bibliothek Ostschweiz»",
+     "k": "bib",
+     "w": "https://dibiost.onleihe.com/dibiost/frontend/welcome,51-0-0-100-0-0-1-0-0-0-0.html",
+     "u": "https://www.duebendorf.ch/abteilungenbereiche/11029",
+     "src": "https://www.duebendorf.ch/abteilungenbereiche/11029"
+    },
+    {
+     "n": "01. Wie schreibe ich mich in der Stadtbibliothek ein?",
+     "k": "bib",
+     "w": "",
+     "u": "https://www.duebendorf.ch/abteilungenbereiche/11029",
+     "src": "https://www.duebendorf.ch/abteilungenbereiche/11029"
+    },
+    {
+     "n": "02. Wie kann ich mich über das Medienangebot der Stadtbibliothek informieren?",
+     "k": "bib",
+     "w": "",
+     "u": "https://www.duebendorf.ch/abteilungenbereiche/11029",
+     "src": "https://www.duebendorf.ch/abteilungenbereiche/11029"
+    },
+    {
+     "n": "03. Bietet die Stadtbibliothek auch digitale Medien an?",
+     "k": "bib",
+     "w": "",
+     "u": "https://www.duebendorf.ch/abteilungenbereiche/11029",
+     "src": "https://www.duebendorf.ch/abteilungenbereiche/11029"
+    },
+    {
+     "n": "Digitale Bibliothek Ostschweiz",
+     "k": "bib",
+     "w": "http://www.dibiost.ch/",
+     "u": "https://www.duebendorf.ch/abteilungenbereiche/11029",
+     "src": "https://www.duebendorf.ch/abteilungenbereiche/11029"
+    },
+    {
+     "n": "Startseite",
+     "k": "bib",
+     "w": "https://www.bibliotheken-zh.ch/Duebendorf/default.aspx",
+     "u": "https://www.duebendorf.ch/abteilungenbereiche/11029",
+     "src": "https://www.duebendorf.ch/abteilungenbereiche/11029"
+    },
+    {
+     "n": "05. Wie lange kann ich die Medien der Stadtbibliothek ausleihen?",
+     "k": "bib",
+     "w": "",
+     "u": "https://www.duebendorf.ch/abteilungenbereiche/11029",
+     "src": "https://www.duebendorf.ch/abteilungenbereiche/11029"
+    },
+    {
+     "n": "06. Welche Veranstaltungen bietet die Stadtbibliothek an?",
+     "k": "bib",
+     "w": "",
+     "u": "https://www.duebendorf.ch/abteilungenbereiche/11029",
+     "src": "https://www.duebendorf.ch/abteilungenbereiche/11029"
+    },
+    {
+     "n": "07. Was läuft sonst noch so in der Stadtbibliothek?",
+     "k": "bib",
+     "w": "",
+     "u": "https://www.duebendorf.ch/abteilungenbereiche/11029",
+     "src": "https://www.duebendorf.ch/abteilungenbereiche/11029"
+    },
+    {
+     "n": "09. Wie beende ich meine Bibliotheksmitgliedschaft?",
+     "k": "bib",
+     "w": "",
+     "u": "https://www.duebendorf.ch/abteilungenbereiche/11029",
+     "src": "https://www.duebendorf.ch/abteilungenbereiche/11029"
+    }
+   ]
+  },
+  "rs": {
+   "pages": 10,
+   "items": [
+    {
+     "n": "Tagesfamilien Zürcher Oberland",
+     "k": "kita",
+     "w": "http://www.tfzo.ch/",
+     "u": "https://www.russikon.ch/kinderbetreuung",
+     "src": "https://www.russikon.ch/kinderbetreuung"
+    },
+    {
+     "n": "Tagesstrukturen der Schule Russikon",
+     "k": "kita",
+     "w": "http://www.schulerussikon.ch/de/angebote/dienste/",
+     "u": "https://www.russikon.ch/kinderbetreuung",
+     "src": "https://www.russikon.ch/kinderbetreuung"
+    },
+    {
+     "n": "spielgrupperussikon.ch",
+     "k": "spiel",
+     "w": "http://www.spielgrupperussikon.ch/",
+     "u": "https://www.russikon.ch/kinderbetreuung",
+     "src": "https://www.russikon.ch/kinderbetreuung"
+    },
+    {
+     "n": "waldspielgruppe-maulwurf.jimdo.com",
+     "k": "spiel",
+     "w": "http://www.waldspielgruppe-maulwurf.jimdo.com/",
+     "u": "https://www.russikon.ch/kinderbetreuung",
+     "src": "https://www.russikon.ch/kinderbetreuung"
+    },
+    {
+     "n": "Gemeindebibliothek",
+     "k": "bib",
+     "w": "http://www.bibliothek-russikon.ch/",
+     "u": "https://www.russikon.ch/bibliotheken",
+     "src": "https://www.russikon.ch/freizeitkultur",
+     "a": "Madetswilerstrasse 2, Russikon Tel. 044 954 04 61 bib",
+     "plz": "8332"
+    }
+   ]
+  },
+  "e": {
+   "pages": 24,
+   "items": [
+    {
+     "n": "Spielgruppenangebote",
+     "k": "spiel",
+     "w": "https://www.igeli-finn.ch/",
+     "u": "https://www.egg.ch/_rte/thema2/83722",
+     "src": "https://www.egg.ch/familienkinderjugendliche",
+     "a": "Forchstrasse 145, Egg Tel. 043 277 12 01 gesellsc",
+     "plz": "8132"
+    },
+    {
+     "n": "Datenschutzerklärung Bibliothek",
+     "k": "bib",
+     "w": "",
+     "u": "https://www.egg.ch/_rte/information/2717189",
+     "src": "https://www.egg.ch/gesetzeskapitel/kapitel/1037"
+    }
+   ]
+  },
+  "r": {
+   "pages": 3,
+   "items": [
+    {
+     "n": "Bibliotheken",
+     "k": "bib",
+     "w": "https://bibliothek-maur.ch/",
+     "u": "https://www.maur.ch/themen/freizeit-mobilitaet.html/416",
+     "src": "https://www.maur.ch/themen/freizeit-mobilitaet.html/416"
+    }
+   ],
+   "alt": 1
   },
   "g": {
    "pages": 13,
@@ -3595,18 +3716,65 @@
     }
    ]
   },
-  "v": {
-   "pages": 3,
+  "f": {
+   "pages": 21,
    "items": [
     {
-     "n": "familienzentrum NULL @volketswil.ch",
+     "n": "GZ Fällanden",
+     "k": "treff",
+     "w": "https://goo.gl/maps/QPmxPNz1MvPb4N9R8",
+     "u": "https://www.faellanden.ch/gz-faellanden",
+     "src": "https://www.faellanden.ch/kinderfamilien",
+     "a": "Talgartenstrasse 8, Fällanden Standort auf Google M",
+     "plz": "8117"
+    },
+    {
+     "n": "Kinderhaus \"s'2. Dihei\"",
+     "k": "kita",
+     "w": "",
+     "u": "https://www.faellanden.ch/_rte/sehenswuerdigkeit/3247",
+     "src": "https://www.faellanden.ch/freizeitandere"
+    },
+    {
+     "n": "Kinderkrippe Tierlihof",
+     "k": "kita",
+     "w": "http://www.kinderkrippe-tierlihof.ch/",
+     "u": "https://www.faellanden.ch/_rte/sehenswuerdigkeit/17374",
+     "src": "https://www.faellanden.ch/freizeitandere",
+     "a": "Langäristrasse 7a, Fällanden 044 825 24 24",
+     "plz": "8117"
+    },
+    {
+     "n": "Kinderkrippe Villa Wunderchischte",
+     "k": "kita",
+     "w": "http://www.villa-wunderchischte.ch/",
+     "u": "https://www.faellanden.ch/_rte/sehenswuerdigkeit/692",
+     "src": "https://www.faellanden.ch/freizeitandere",
+     "a": "Wigartenstrasse 13, Fällanden Tel. 044 825 51 24 ki",
+     "plz": "8117"
+    },
+    {
+     "n": "Kita Pippis Spielstrumpf",
+     "k": "kita",
+     "w": "https://www.kita-pippis-spielstrumpf.ch/",
+     "u": "https://www.faellanden.ch/_rte/sehenswuerdigkeit/34831",
+     "src": "https://www.faellanden.ch/freizeitandere"
+    },
+    {
+     "n": "Gemeindebibliothek Schwerzenbachstrasse 10 8117 Fällanden",
+     "k": "bib",
+     "w": "",
+     "u": "https://www.faellanden.ch/ortsplan/a/8117%20F%C3%A4llanden/Schwerzenbachstrasse%2010",
+     "src": "https://www.faellanden.ch/anlaesseaktuelles/7762057"
+    },
+    {
+     "n": "Gemeinschaftszentrum Fällanden Talgartenstrasse 8 8117 Fällanden",
      "k": "treff",
      "w": "",
-     "u": "https://www.volketswil.ch/route/cms-index-redirectEmailLink/email/bWFpbHRvJTNBZmFtaWxpZW56ZW50cnVtJTQwdm9sa2V0c3dpbCUyRWNo",
-     "src": "https://www.volketswil.ch/alltag-und-gesellschaft/familie-und-kinder/familienzentren.html/410"
+     "u": "https://www.faellanden.ch/ortsplan/a/8117%20F%C3%A4llanden/Talgartenstrasse%20%208",
+     "src": "https://www.faellanden.ch/anlaesseaktuelles/7690426"
     }
-   ],
-   "alt": 1
+   ]
   },
   "s": {
    "pages": 20,
@@ -3676,225 +3844,18 @@
     }
    ]
   },
-  "f": {
-   "pages": 19,
-   "items": [
-    {
-     "n": "GZ Fällanden",
-     "k": "treff",
-     "w": "https://goo.gl/maps/QPmxPNz1MvPb4N9R8",
-     "u": "https://www.faellanden.ch/gz-faellanden",
-     "src": "https://www.faellanden.ch/kinderfamilien",
-     "a": "Talgartenstrasse 8, Fällanden Standort auf Google M",
-     "plz": "8117"
-    },
-    {
-     "n": "Kinderhaus \"s'2. Dihei\"",
-     "k": "kita",
-     "w": "http://www.kinderhaus-s2dihei.ch/",
-     "u": "https://www.faellanden.ch/_rte/sehenswuerdigkeit/3247",
-     "src": "https://www.faellanden.ch/freizeitandere",
-     "a": "Unterdorfstrasse 1, Fällanden Tel. 043 355 57 36 s2",
-     "plz": "8117"
-    },
-    {
-     "n": "Kinderkrippe Tierlihof",
-     "k": "kita",
-     "w": "http://www.kinderkrippe-tierlihof.ch/",
-     "u": "https://www.faellanden.ch/_rte/sehenswuerdigkeit/17374",
-     "src": "https://www.faellanden.ch/freizeitandere",
-     "a": "Langäristrasse 7a, Fällanden 044 825 24 24",
-     "plz": "8117"
-    },
-    {
-     "n": "Kinderkrippe Villa Wunderchischte",
-     "k": "kita",
-     "w": "http://www.villa-wunderchischte.ch/",
-     "u": "https://www.faellanden.ch/_rte/sehenswuerdigkeit/692",
-     "src": "https://www.faellanden.ch/freizeitandere",
-     "a": "Wigartenstrasse 13, Fällanden Tel. 044 825 51 24 ki",
-     "plz": "8117"
-    },
-    {
-     "n": "Kita Pippis Spielstrumpf",
-     "k": "kita",
-     "w": "https://www.kita-pippis-spielstrumpf.ch/",
-     "u": "https://www.faellanden.ch/_rte/sehenswuerdigkeit/34831",
-     "src": "https://www.faellanden.ch/freizeitandere"
-    },
-    {
-     "n": "Gemeindebibliothek Schwerzenbachstrasse 10 8117 Fällanden",
-     "k": "bib",
-     "w": "",
-     "u": "https://www.faellanden.ch/ortsplan/a/8117%20F%C3%A4llanden/Schwerzenbachstrasse%2010",
-     "src": "https://www.faellanden.ch/anlaesseaktuelles/7762057"
-    }
-   ]
-  },
-  "e": {
-   "pages": 24,
-   "items": [
-    {
-     "n": "Spielgruppenangebote",
-     "k": "spiel",
-     "w": "https://www.igeli-finn.ch/",
-     "u": "https://www.egg.ch/_rte/thema2/83722",
-     "src": "https://www.egg.ch/familienkinderjugendliche",
-     "a": "Forchstrasse 145, Egg Tel. 043 277 12 01 gesellsc",
-     "plz": "8132"
-    },
-    {
-     "n": "Datenschutzerklärung Bibliothek",
-     "k": "bib",
-     "w": "",
-     "u": "https://www.egg.ch/_rte/information/2717189",
-     "src": "https://www.egg.ch/gesetzeskapitel/kapitel/1037"
-    }
-   ]
-  },
-  "altikon": {
-   "pages": 1,
-   "items": []
-  },
-  "dinhard": {
+  "v": {
    "pages": 3,
    "items": [
     {
-     "n": "ElKi-Treff",
-     "k": "spiel",
-     "w": "",
-     "u": "https://www.dinhard.ch/gesellschaft/vereine.html/409/association/80",
-     "src": "https://www.dinhard.ch/gesellschaft/vereine.html/168"
-    },
-    {
-     "n": "Spielgruppenverein Dinhard",
-     "k": "spiel",
-     "w": "",
-     "u": "https://www.dinhard.ch/gesellschaft/vereine.html/409/association/22",
-     "src": "https://www.dinhard.ch/gesellschaft/vereine.html/168"
-    }
-   ],
-   "alt": 1
-  },
-  "bruetten": {
-   "pages": 7,
-   "items": []
-  },
-  "elgg": {
-   "pages": 1,
-   "items": []
-  },
-  "ellikonanderthur": {
-   "pages": 3,
-   "items": [
-    {
-     "n": "Familienzentrum Winterthur",
-     "k": "treff",
-     "w": "http://www.familienzentrum-winterthur.ch/",
-     "u": "https://www.ellikonanderthur.ch/gesellschaft/familie.html/138",
-     "src": "https://www.ellikonanderthur.ch/gesellschaft/familie.html/138"
-    },
-    {
-     "n": "Verein Tagesfamilien Winterthur Weinland",
-     "k": "kita",
-     "w": "http://www.tfww.ch/",
-     "u": "https://www.ellikonanderthur.ch/gesellschaft/familie.html/138",
-     "src": "https://www.ellikonanderthur.ch/gesellschaft/familie.html/138"
-    },
-    {
-     "n": "spielgruppedrachenhoehle.ch",
-     "k": "spiel",
-     "w": "https://www.spielgruppedrachenhoehle.ch/",
-     "u": "https://www.ellikonanderthur.ch/gesellschaft/kinder-und-jugend.html/137",
-     "src": "https://www.ellikonanderthur.ch/gesellschaft/kinder-und-jugend.html/137"
-    }
-   ],
-   "alt": 1
-  },
-  "daegerlen": {
-   "pages": 8,
-   "items": [
-    {
-     "n": "KITA-Beiträge",
-     "k": "kita",
-     "w": "http://kitarechner.ch/Daegerlen/",
-     "u": "https://www.daegerlen.ch/kitabeitraege",
-     "src": "https://www.daegerlen.ch/familie",
-     "a": "Dorfstrasse 8, Rutschwil",
-     "plz": "8471",
-     "lat": 47.55778,
-     "lon": 8.72935
-    }
-   ]
-  },
-  "daettlikon": {
-   "pages": 8,
-   "items": [
-    {
-     "n": "Pädagogisches Konzept der Schule und der freiwilligen Tagesschule Dättlikon",
-     "k": "kita",
-     "w": "",
-     "u": "https://www.daettlikon.ch/_rte/information/659695",
-     "src": "https://www.daettlikon.ch/schule/kapitel/292"
-    },
-    {
-     "n": "Bibliotheksmitarbeiter/in (ca. 10%) gesucht",
-     "k": "bib",
-     "w": "https://daettlikon.biblioweb.ch/aktuelles/0",
-     "u": "https://daettlikon.biblioweb.ch/",
-     "src": "https://daettlikon.biblioweb.ch/"
-    },
-    {
-     "n": "Gemeinde- und Schulbibliothek Dättlikon",
-     "k": "bib",
-     "w": "",
-     "u": "https://www.daettlikon.ch/_rte/verein/61946",
-     "src": "https://www.daettlikon.ch/anlaesseaktuelles/7201247",
-     "a": "Schulstrasse 3, Dättlikon Tel. 052 315 10 75 Ko",
-     "plz": "8421"
-    }
-   ]
-  },
-  "hagenbuch": {
-   "pages": 3,
-   "items": [
-    {
-     "n": "Frauenverein Hagenbuch",
-     "k": "spiel",
-     "w": "",
-     "u": "https://www.hagenbuch-zh.ch/freizeit/vereine.html/118/association/2",
-     "src": "https://www.hagenbuch-zh.ch/freizeit/vereine.html/105"
-    }
-   ],
-   "alt": 1
-  },
-  "elsau": {
-   "pages": 11,
-   "items": [
-    {
-     "n": "Jugendtreff",
+     "n": "familienzentrum NULL @volketswil.ch",
      "k": "treff",
      "w": "",
-     "u": "https://www.elsau.ch/jugendtreff",
-     "src": "https://www.elsau.ch/familiejugend",
-     "a": "Auwiesenstrasse 1, Elsau Telefon 052 368 78 00 E-M",
-     "plz": "8352"
-    },
-    {
-     "n": "ludothek-elsau.ch",
-     "k": "ludo",
-     "w": "http://www.ludothek-elsau.ch/",
-     "u": "https://www.elsau.ch/ludothek",
-     "src": "https://www.elsau.ch/ludothek"
-    },
-    {
-     "n": "bibliotheken-zh.ch",
-     "k": "bib",
-     "w": "https://www.bibliotheken-zh.ch/Elsau/",
-     "u": "https://www.elsau.ch/kontaktbibliothek",
-     "src": "https://www.elsau.ch/kontaktbibliothek"
+     "u": "https://www.volketswil.ch/route/cms-index-redirectEmailLink/email/bWFpbHRvJTNBZmFtaWxpZW56ZW50cnVtJTQwdm9sa2V0c3dpbCUyRWNo",
+     "src": "https://www.volketswil.ch/alltag-und-gesellschaft/familie-und-kinder/familienzentren.html/410"
     }
-   ]
+   ],
+   "alt": 1
   },
   "wb": {
    "pages": 18,
@@ -3971,307 +3932,33 @@
     }
    ]
   },
-  "hettlingen": {
-   "pages": 12,
-   "items": []
-  },
-  "rickenbach": {
-   "pages": 9,
-   "items": [
-    {
-     "n": "Familienverein Rickenbach ZH",
-     "k": "spiel",
-     "w": "http://www.familienverein.ch/",
-     "u": "https://www.rickenbach-zh.ch/de/vereinsverzeichnis/129_familienverein-rickenbach-zh",
-     "src": "https://www.rickenbach-zh.ch/de/vereinsverzeichnis/"
-    },
-    {
-     "n": "Indoorspielgruppe «Bärehüsli»",
-     "k": "spiel",
-     "w": "http://www.xn--brehsli-5wa3t.ch/",
-     "u": "https://www.rickenbach-zh.ch/de/vereinsverzeichnis/96_indoorspielgruppe-%C2%ABb%C3%A4reh%C3%BCsli%C2%BB",
-     "src": "https://www.rickenbach-zh.ch/de/vereinsverzeichnis/"
-    }
-   ]
-  },
-  "turbenthal": {
+  "altikon": {
    "pages": 1,
    "items": []
   },
-  "seuzach": {
-   "pages": 10,
+  "bruetten": {
+   "pages": 7,
    "items": []
   },
-  "pfungen": {
-   "pages": 17,
+  "dinhard": {
+   "pages": 3,
    "items": [
     {
-     "n": "Kindergarten Dorfstrasse",
-     "k": "kita",
+     "n": "ElKi-Treff",
+     "k": "spiel",
      "w": "",
-     "u": "https://www.pfungen.ch/kindergarten-dorfstrasse",
-     "src": "https://www.pfungen.ch/kinderbetreuung",
-     "a": "Dorfstrasse 25, Pfungen Tel. 052 305 07 70",
-     "plz": "8422"
+     "u": "https://www.dinhard.ch/gesellschaft/vereine.html/409/association/80",
+     "src": "https://www.dinhard.ch/gesellschaft/vereine.html/168"
     },
     {
-     "n": "KiTa Einzigartig",
-     "k": "kita",
-     "w": "https://kita-villa-pfungen.ch/",
-     "u": "https://www.pfungen.ch/kinderbetreuung",
-     "src": "https://www.pfungen.ch/kinderbetreuung"
-    },
-    {
-     "n": "(Tagesstrukturen Schule)",
-     "k": "kita",
-     "w": "https://www.schulepfungen.ch/htm/schulergaenzende-betreuung.htm",
-     "u": "https://www.pfungen.ch/kinderbetreuung",
-     "src": "https://www.pfungen.ch/kinderbetreuung"
+     "n": "Spielgruppenverein Dinhard",
+     "k": "spiel",
+     "w": "",
+     "u": "https://www.dinhard.ch/gesellschaft/vereine.html/409/association/22",
+     "src": "https://www.dinhard.ch/gesellschaft/vereine.html/168"
     }
-   ]
-  },
-  "wiesendangen": {
-   "pages": 6,
-   "items": []
-  },
-  "neftenbach": {
-   "pages": 19,
-   "items": [
-    {
-     "n": "Kinderkrippe Sternschnuppe",
-     "k": "kita",
-     "w": "https://www.kinderkrippe-sternschnuppe.ch/",
-     "u": "https://www.neftenbach.ch/integration",
-     "src": "https://www.neftenbach.ch/integration"
-    },
-    {
-     "n": "Spielgruppe im Chämi",
-     "k": "spiel",
-     "w": "",
-     "u": "http://www.neftenbach.ch/de/gesellschaft/freizeit/vereinsliste/welcome.php?action=showverein&verein_id=71275",
-     "src": "https://www.neftenbach.ch/integration",
-     "a": "Breitestrasse 10, Neftenbach Tel. 079 583 40 80 H",
-     "plz": "8413"
-    },
-    {
-     "n": "Waldspielgruppe Eichhörndli",
-     "k": "spiel",
-     "w": "https://www.waldspielgruppe-neftenbach.ch/",
-     "u": "https://www.neftenbach.ch/integration",
-     "src": "https://www.neftenbach.ch/integration"
-    },
-    {
-     "n": "Waldspielgruppe Hülibü",
-     "k": "spiel",
-     "w": "https://waldspielgruppehuelibue.jimdoweb.com/",
-     "u": "https://www.neftenbach.ch/integration",
-     "src": "https://www.neftenbach.ch/integration"
-    },
-    {
-     "n": "Baby-Sitting",
-     "k": "spiel",
-     "w": "https://www.familienverein-nefti.ch/verein22",
-     "u": "https://www.neftenbach.ch/integration",
-     "src": "https://www.neftenbach.ch/integration"
-    },
-    {
-     "n": "Bibliothek Buchstart",
-     "k": "bib",
-     "w": "",
-     "u": "https://www.neftenbach.ch/_rtr/veranstaltungen",
-     "src": "https://www.neftenbach.ch/integration"
-    },
-    {
-     "n": "Jugendtreff INpoint",
-     "k": "treff",
-     "w": "https://www.jugendtreffneftenbach.ch/",
-     "u": "https://www.neftenbach.ch/integration",
-     "src": "https://www.neftenbach.ch/integration"
-    },
-    {
-     "n": "Familienverein",
-     "k": "spiel",
-     "w": "https://www.familienverein-nefti.ch/",
-     "u": "https://www.neftenbach.ch/integration",
-     "src": "https://www.neftenbach.ch/integration"
-    },
-    {
-     "n": "Seniorinnen- und Seniorenturnen des Frauenvereins",
-     "k": "spiel",
-     "w": "https://frauenverein-neftenbach.ch/aktivitaeten/",
-     "u": "https://www.neftenbach.ch/integration",
-     "src": "https://www.neftenbach.ch/integration"
-    },
-    {
-     "n": "Die Bibliothek",
-     "k": "bib",
-     "w": "",
-     "u": "https://www.neftenbach.ch/diebibliothek",
-     "src": "https://www.neftenbach.ch/oeffnungszeitenadresse"
-    }
-   ]
-  },
-  "u": {
-   "pages": 24,
-   "items": [
-    {
-     "n": "Bibliotheken",
-     "k": "bib",
-     "w": "",
-     "u": "https://www.uster.ch/bibliotheken",
-     "src": "https://www.uster.ch/kinderfamilie"
-    },
-    {
-     "n": "Stadt- und Regionalbibliothek",
-     "k": "bib",
-     "w": "",
-     "u": "https://www.uster.ch/stadtundregionalbibliothek",
-     "src": "https://www.uster.ch/kinderfamilie"
-    },
-    {
-     "n": "Primarschule Tagesstrukturen",
-     "k": "kita",
-     "w": "",
-     "u": "https://www.uster.ch/_rte/thema2/3879",
-     "src": "https://www.uster.ch/kinderfamilie"
-    },
-    {
-     "n": "Kinderkrippe Beluga",
-     "k": "kita",
-     "w": "https://www.wagerenhof.ch/produkte-dienstleistungen/integrative-kinderkrippe",
-     "u": "https://www.uster.ch/_rtr/unternehmen_24031",
-     "src": "https://www.uster.ch/kinderfamilie/3876",
-     "a": "Asylstrasse 24, Uster Tel. 044 905 17 02 daniel",
-     "plz": "8610"
-    },
-    {
-     "n": "Chinderhuus im Werk",
-     "k": "kita",
-     "w": "http://www.chinderhuusimwerk.ch/",
-     "u": "https://www.uster.ch/_rtr/unternehmen_24025",
-     "src": "https://www.uster.ch/kinderfamilie/3876"
-    },
-    {
-     "n": "KiTa Chinderchram",
-     "k": "kita",
-     "w": "https://kita-chinderkram.ch/",
-     "u": "https://www.uster.ch/_rtr/unternehmen_116053",
-     "src": "https://www.uster.ch/kinderfamilie/3876",
-     "a": "Apothekerstrasse 18, Uster Tel. 044 940 33 11 info",
-     "plz": "8610"
-    },
-    {
-     "n": "Kinderkrippe Fugu",
-     "k": "kita",
-     "w": "https://www.kitafugu.ch/uster/",
-     "u": "https://www.uster.ch/_rtr/unternehmen_161566",
-     "src": "https://www.uster.ch/kinderfamilie/3876",
-     "a": "Braschlergasse 8, Uster Postadresse",
-     "plz": "8610",
-     "lat": 47.34853,
-     "lon": 8.71991
-    },
-    {
-     "n": "Güxi Kinderkrippen",
-     "k": "kita",
-     "w": "https://www.guexi.ch/standorte/guexi-uster/",
-     "u": "https://www.uster.ch/_rtr/unternehmen_299569",
-     "src": "https://www.uster.ch/kinderfamilie/3876",
-     "a": "Ackerstrasse 45, Uster Tel. 043 266 62 62 kontak",
-     "plz": "8610"
-    },
-    {
-     "n": "Kinderkrippe Heusser Staub",
-     "k": "kita",
-     "w": "http://www.kinderkrippeheusserstaub.ch/",
-     "u": "https://www.uster.ch/_rtr/unternehmen_24026",
-     "src": "https://www.uster.ch/kinderfamilie/3876",
-     "a": "Florastrasse 26, Uster Tel. 044 940 11 62 info",
-     "plz": "8610"
-    },
-    {
-     "n": "Hort im Lot",
-     "k": "kita",
-     "w": "http://www.hortimlot.ch/",
-     "u": "https://www.uster.ch/_rtr/unternehmen_24024",
-     "src": "https://www.uster.ch/kinderfamilie/3876"
-    },
-    {
-     "n": "Kinderhaus kidin.ch",
-     "k": "kita",
-     "w": "https://kidin.ch/",
-     "u": "https://www.uster.ch/_rtr/unternehmen_65516",
-     "src": "https://www.uster.ch/kinderfamilie/3876",
-     "a": "Turicaphonstrasse 31, Riedikon bei Uster Postadresse",
-     "plz": "8616",
-     "lat": 47.33141,
-     "lon": 8.71252
-    },
-    {
-     "n": "Kinderkrippe Muulwurf",
-     "k": "kita",
-     "w": "http://www.muulwurf.ch/",
-     "u": "https://www.uster.ch/_rtr/unternehmen_24028",
-     "src": "https://www.uster.ch/kinderfamilie/3876",
-     "a": "Industriestrasse 23, Uster Tel. 044 940 14 01 info",
-     "plz": "8610"
-    },
-    {
-     "n": "Kinderkrippe und Hort Ramba Zamba",
-     "k": "kita",
-     "w": "http://www.ramba-zamba.ch/",
-     "u": "https://www.uster.ch/_rtr/unternehmen_24027",
-     "src": "https://www.uster.ch/kinderfamilie/3876",
-     "a": "Weiherallee 3, Uster Tel. 044 542 43 08 info",
-     "plz": "8610"
-    },
-    {
-     "n": "KiTa Seegarten",
-     "k": "kita",
-     "w": "http://www.kitaseegarten.ch/",
-     "u": "https://www.uster.ch/_rtr/unternehmen_56291",
-     "src": "https://www.uster.ch/kinderfamilie/3876",
-     "a": "Freiestrasse 3, Uster Tel. 044 442 08 80 info",
-     "plz": "8610"
-    },
-    {
-     "n": "Tagesfamilienverein Zürichsee Oberland",
-     "k": "kita",
-     "w": "https://www.tfzo.ch/",
-     "u": "https://www.uster.ch/_rtr/unternehmen_92330",
-     "src": "https://www.uster.ch/kinderfamilie/3876",
-     "a": "Spitalstrasse 29, Rüti Tel. 076 348 86 20 info",
-     "plz": "8630"
-    },
-    {
-     "n": "Krippe Rösligarten",
-     "k": "kita",
-     "w": "",
-     "u": "https://www.uster.ch/_rtr/unternehmen_104225",
-     "src": "https://www.uster.ch/kinderfamilie/3876"
-    },
-    {
-     "n": "Kinderkrippe Schatzkiste",
-     "k": "kita",
-     "w": "",
-     "u": "https://www.uster.ch/_rtr/suchformular?query=schatzkiste",
-     "src": "https://www.uster.ch/kinderfamilie/3876"
-    },
-    {
-     "n": "Niederuster mit Tagesschule",
-     "k": "kita",
-     "w": "https://www.primarschule-uster.ch/niederuster",
-     "u": "https://www.primarschule-uster.ch/tagesstrukturen",
-     "src": "https://www.primarschule-uster.ch/tagesstrukturen"
-    },
-    {
-     "n": "Abteilung Tagesschule",
-     "k": "kita",
-     "w": "https://www.primarschule-uster.ch/nutagesschule",
-     "u": "https://www.primarschule-uster.ch/tagesstrukturen",
-     "src": "https://www.primarschule-uster.ch/tagesstrukturen"
-    }
-   ]
+   ],
+   "alt": 1
   },
   "m": {
    "pages": 24,
@@ -4425,8 +4112,431 @@
     }
    ]
   },
+  "daegerlen": {
+   "pages": 8,
+   "items": [
+    {
+     "n": "KITA-Beiträge",
+     "k": "kita",
+     "w": "http://kitarechner.ch/Daegerlen/",
+     "u": "https://www.daegerlen.ch/kitabeitraege",
+     "src": "https://www.daegerlen.ch/familie",
+     "a": "Dorfstrasse 8, Rutschwil",
+     "plz": "8471",
+     "lat": 47.55778,
+     "lon": 8.72935
+    }
+   ]
+  },
+  "elgg": {
+   "pages": 1,
+   "items": []
+  },
+  "ellikonanderthur": {
+   "pages": 3,
+   "items": [
+    {
+     "n": "Familienzentrum Winterthur",
+     "k": "treff",
+     "w": "http://www.familienzentrum-winterthur.ch/",
+     "u": "https://www.ellikonanderthur.ch/gesellschaft/familie.html/138",
+     "src": "https://www.ellikonanderthur.ch/gesellschaft/familie.html/138"
+    },
+    {
+     "n": "Verein Tagesfamilien Winterthur Weinland",
+     "k": "kita",
+     "w": "http://www.tfww.ch/",
+     "u": "https://www.ellikonanderthur.ch/gesellschaft/familie.html/138",
+     "src": "https://www.ellikonanderthur.ch/gesellschaft/familie.html/138"
+    },
+    {
+     "n": "spielgruppedrachenhoehle.ch",
+     "k": "spiel",
+     "w": "https://www.spielgruppedrachenhoehle.ch/",
+     "u": "https://www.ellikonanderthur.ch/gesellschaft/kinder-und-jugend.html/137",
+     "src": "https://www.ellikonanderthur.ch/gesellschaft/kinder-und-jugend.html/137"
+    }
+   ],
+   "alt": 1
+  },
+  "u": {
+   "pages": 24,
+   "items": [
+    {
+     "n": "Bibliotheken",
+     "k": "bib",
+     "w": "",
+     "u": "https://www.uster.ch/bibliotheken",
+     "src": "https://www.uster.ch/kinderfamilie"
+    },
+    {
+     "n": "Stadt- und Regionalbibliothek",
+     "k": "bib",
+     "w": "",
+     "u": "https://www.uster.ch/stadtundregionalbibliothek",
+     "src": "https://www.uster.ch/kinderfamilie"
+    },
+    {
+     "n": "Primarschule Tagesstrukturen",
+     "k": "kita",
+     "w": "",
+     "u": "https://www.uster.ch/_rte/thema2/3879",
+     "src": "https://www.uster.ch/kinderfamilie"
+    },
+    {
+     "n": "Kinderkrippe Beluga",
+     "k": "kita",
+     "w": "https://www.wagerenhof.ch/produkte-dienstleistungen/integrative-kinderkrippe",
+     "u": "https://www.uster.ch/_rtr/unternehmen_24031",
+     "src": "https://www.uster.ch/kinderfamilie/3876",
+     "a": "Asylstrasse 24, Uster Tel. 044 905 17 02 daniel",
+     "plz": "8610"
+    },
+    {
+     "n": "Chinderhuus im Werk",
+     "k": "kita",
+     "w": "http://www.chinderhuusimwerk.ch/",
+     "u": "https://www.uster.ch/_rtr/unternehmen_24025",
+     "src": "https://www.uster.ch/kinderfamilie/3876"
+    },
+    {
+     "n": "KiTa Chinderchram",
+     "k": "kita",
+     "w": "https://kita-chinderkram.ch/",
+     "u": "https://www.uster.ch/_rtr/unternehmen_116053",
+     "src": "https://www.uster.ch/kinderfamilie/3876",
+     "a": "Apothekerstrasse 18, Uster Tel. 044 940 33 11 info",
+     "plz": "8610"
+    },
+    {
+     "n": "Kinderkrippe Fugu",
+     "k": "kita",
+     "w": "https://www.kitafugu.ch/uster/",
+     "u": "https://www.uster.ch/_rtr/unternehmen_161566",
+     "src": "https://www.uster.ch/kinderfamilie/3876",
+     "a": "Braschlergasse 8, Uster Postadresse",
+     "plz": "8610",
+     "lat": 47.34853,
+     "lon": 8.71991
+    },
+    {
+     "n": "Güxi Kinderkrippen",
+     "k": "kita",
+     "w": "https://www.guexi.ch/standorte/guexi-uster/",
+     "u": "https://www.uster.ch/_rtr/unternehmen_299569",
+     "src": "https://www.uster.ch/kinderfamilie/3876",
+     "a": "Ackerstrasse 45, Uster Tel. 043 266 62 62 kontak",
+     "plz": "8610"
+    },
+    {
+     "n": "Kinderkrippe Heusser Staub",
+     "k": "kita",
+     "w": "http://www.kinderkrippeheusserstaub.ch/",
+     "u": "https://www.uster.ch/_rtr/unternehmen_24026",
+     "src": "https://www.uster.ch/kinderfamilie/3876",
+     "a": "Florastrasse 26, Uster Tel. 044 940 11 62 info",
+     "plz": "8610"
+    },
+    {
+     "n": "Hort im Lot",
+     "k": "kita",
+     "w": "http://www.hortimlot.ch/",
+     "u": "https://www.uster.ch/_rtr/unternehmen_24024",
+     "src": "https://www.uster.ch/kinderfamilie/3876"
+    },
+    {
+     "n": "Kinderhaus kidin.ch",
+     "k": "kita",
+     "w": "https://kidin.ch/",
+     "u": "https://www.uster.ch/_rtr/unternehmen_65516",
+     "src": "https://www.uster.ch/kinderfamilie/3876",
+     "a": "Turicaphonstrasse 31, Riedikon bei Uster Postadresse",
+     "plz": "8616",
+     "lat": 47.33141,
+     "lon": 8.71252
+    },
+    {
+     "n": "Kinderkrippe Muulwurf",
+     "k": "kita",
+     "w": "http://www.muulwurf.ch/",
+     "u": "https://www.uster.ch/_rtr/unternehmen_24028",
+     "src": "https://www.uster.ch/kinderfamilie/3876",
+     "a": "Industriestrasse 23, Uster Tel. 044 940 14 01 info",
+     "plz": "8610"
+    },
+    {
+     "n": "Kinderkrippe und Hort Ramba Zamba",
+     "k": "kita",
+     "w": "http://www.ramba-zamba.ch/",
+     "u": "https://www.uster.ch/_rtr/unternehmen_24027",
+     "src": "https://www.uster.ch/kinderfamilie/3876",
+     "a": "Weiherallee 3, Uster Tel. 044 542 43 08 info",
+     "plz": "8610"
+    },
+    {
+     "n": "KiTa Seegarten",
+     "k": "kita",
+     "w": "http://www.kitaseegarten.ch/",
+     "u": "https://www.uster.ch/_rtr/unternehmen_56291",
+     "src": "https://www.uster.ch/kinderfamilie/3876",
+     "a": "Freiestrasse 3, Uster Tel. 044 442 08 80 info",
+     "plz": "8610"
+    },
+    {
+     "n": "Tagesfamilienverein Zürichsee Oberland",
+     "k": "kita",
+     "w": "https://www.tfzo.ch/",
+     "u": "https://www.uster.ch/_rtr/unternehmen_92330",
+     "src": "https://www.uster.ch/kinderfamilie/3876",
+     "a": "Spitalstrasse 29, Rüti Tel. 076 348 86 20 info",
+     "plz": "8630"
+    },
+    {
+     "n": "Krippe Rösligarten",
+     "k": "kita",
+     "w": "",
+     "u": "https://www.uster.ch/_rtr/unternehmen_104225",
+     "src": "https://www.uster.ch/kinderfamilie/3876"
+    },
+    {
+     "n": "Kinderkrippe Schatzkiste",
+     "k": "kita",
+     "w": "",
+     "u": "https://www.uster.ch/_rtr/suchformular?query=schatzkiste",
+     "src": "https://www.uster.ch/kinderfamilie/3876"
+    },
+    {
+     "n": "Niederuster mit Tagesschule",
+     "k": "kita",
+     "w": "https://www.primarschule-uster.ch/niederuster",
+     "u": "https://www.primarschule-uster.ch/heilpaedagogischeschuleuster/207",
+     "src": "https://www.primarschule-uster.ch/heilpaedagogischeschuleuster/207"
+    },
+    {
+     "n": "Abteilung Tagesschule",
+     "k": "kita",
+     "w": "https://www.primarschule-uster.ch/nutagesschule",
+     "u": "https://www.primarschule-uster.ch/heilpaedagogischeschuleuster/207",
+     "src": "https://www.primarschule-uster.ch/heilpaedagogischeschuleuster/207"
+    },
+    {
+     "n": "Infos zur Stadtbibliothek &gt;",
+     "k": "bib",
+     "w": "http://www.stadtbibliothek-uster.ch/",
+     "u": "https://www.uster.ch/_rte/thema2/3823",
+     "src": "https://www.uster.ch/stadtundregionalbibliothek"
+    },
+    {
+     "n": "Digitale Bibliothek &gt;",
+     "k": "bib",
+     "w": "",
+     "u": "https://www.uster.ch/_rte/thema2/3821",
+     "src": "https://www.uster.ch/stadtundregionalbibliothek"
+    }
+   ]
+  },
+  "hagenbuch": {
+   "pages": 3,
+   "items": [
+    {
+     "n": "Frauenverein Hagenbuch",
+     "k": "spiel",
+     "w": "",
+     "u": "https://www.hagenbuch-zh.ch/freizeit/vereine.html/118/association/2",
+     "src": "https://www.hagenbuch-zh.ch/freizeit/vereine.html/105"
+    }
+   ],
+   "alt": 1
+  },
+  "daettlikon": {
+   "pages": 4,
+   "items": [
+    {
+     "n": "Pädagogisches Konzept der Schule und der freiwilligen Tagesschule Dättlikon",
+     "k": "kita",
+     "w": "",
+     "u": "https://www.daettlikon.ch/_rte/information/659695",
+     "src": "https://www.daettlikon.ch/schule/kapitel/292"
+    }
+   ]
+  },
+  "elsau": {
+   "pages": 11,
+   "items": [
+    {
+     "n": "Jugendtreff",
+     "k": "treff",
+     "w": "",
+     "u": "https://www.elsau.ch/jugendtreff",
+     "src": "https://www.elsau.ch/familiejugend",
+     "a": "Auwiesenstrasse 1, Elsau Telefon 052 368 78 00 E-M",
+     "plz": "8352"
+    },
+    {
+     "n": "ludothek-elsau.ch",
+     "k": "ludo",
+     "w": "http://www.ludothek-elsau.ch/",
+     "u": "https://www.elsau.ch/ludothek",
+     "src": "https://www.elsau.ch/ludothek"
+    },
+    {
+     "n": "bibliotheken-zh.ch",
+     "k": "bib",
+     "w": "https://www.bibliotheken-zh.ch/Elsau/",
+     "u": "https://www.elsau.ch/kontaktbibliothek",
+     "src": "https://www.elsau.ch/kontaktbibliothek"
+    }
+   ]
+  },
+  "hettlingen": {
+   "pages": 12,
+   "items": []
+  },
+  "pfungen": {
+   "pages": 17,
+   "items": [
+    {
+     "n": "Kindergarten Dorfstrasse",
+     "k": "kita",
+     "w": "",
+     "u": "https://www.pfungen.ch/kindergarten-dorfstrasse",
+     "src": "https://www.pfungen.ch/kinderbetreuung",
+     "a": "Dorfstrasse 25, Pfungen Tel. 052 305 07 70",
+     "plz": "8422"
+    },
+    {
+     "n": "KiTa Einzigartig",
+     "k": "kita",
+     "w": "https://kita-villa-pfungen.ch/",
+     "u": "https://www.pfungen.ch/kinderbetreuung",
+     "src": "https://www.pfungen.ch/kinderbetreuung"
+    },
+    {
+     "n": "(Tagesstrukturen Schule)",
+     "k": "kita",
+     "w": "https://www.schulepfungen.ch/htm/schulergaenzende-betreuung.htm",
+     "u": "https://www.pfungen.ch/kinderbetreuung",
+     "src": "https://www.pfungen.ch/kinderbetreuung"
+    }
+   ]
+  },
+  "rickenbach": {
+   "pages": 11,
+   "items": [
+    {
+     "n": "Familienverein Rickenbach ZH",
+     "k": "spiel",
+     "w": "http://www.familienverein.ch/",
+     "u": "https://www.rickenbach-zh.ch/de/vereinsverzeichnis/129_familienverein-rickenbach-zh",
+     "src": "https://www.rickenbach-zh.ch/de/vereinsverzeichnis/"
+    },
+    {
+     "n": "Indoorspielgruppe «Bärehüsli»",
+     "k": "spiel",
+     "w": "http://www.xn--brehsli-5wa3t.ch/",
+     "u": "https://www.rickenbach-zh.ch/de/vereinsverzeichnis/96_indoorspielgruppe-%C2%ABb%C3%A4reh%C3%BCsli%C2%BB",
+     "src": "https://www.rickenbach-zh.ch/de/vereinsverzeichnis/"
+    },
+    {
+     "n": "20.01.2027 | 14:00 Uhr - 16:00 Uhr Basteln für Kindergarten Kinder und 1. Klasse",
+     "k": "kita",
+     "w": "",
+     "u": "https://www.rickenbach-zh.ch/de/veranstaltungen/1863_basteln-f%C3%BCr-kindergarten-kinder-und-1.-klasse",
+     "src": "https://www.rickenbach-zh.ch/de/vereinsverzeichnis/129_familienverein-rickenbach-zh"
+    }
+   ]
+  },
+  "neftenbach": {
+   "pages": 19,
+   "items": [
+    {
+     "n": "Kinderkrippe Sternschnuppe",
+     "k": "kita",
+     "w": "https://www.kinderkrippe-sternschnuppe.ch/",
+     "u": "https://www.neftenbach.ch/integration",
+     "src": "https://www.neftenbach.ch/integration"
+    },
+    {
+     "n": "Spielgruppe im Chämi",
+     "k": "spiel",
+     "w": "",
+     "u": "http://www.neftenbach.ch/de/gesellschaft/freizeit/vereinsliste/welcome.php?action=showverein&verein_id=71275",
+     "src": "https://www.neftenbach.ch/integration",
+     "a": "Breitestrasse 10, Neftenbach Tel. 079 583 40 80 H",
+     "plz": "8413"
+    },
+    {
+     "n": "Waldspielgruppe Eichhörndli",
+     "k": "spiel",
+     "w": "https://www.waldspielgruppe-neftenbach.ch/",
+     "u": "https://www.neftenbach.ch/integration",
+     "src": "https://www.neftenbach.ch/integration"
+    },
+    {
+     "n": "Waldspielgruppe Hülibü",
+     "k": "spiel",
+     "w": "https://waldspielgruppehuelibue.jimdoweb.com/",
+     "u": "https://www.neftenbach.ch/integration",
+     "src": "https://www.neftenbach.ch/integration"
+    },
+    {
+     "n": "Baby-Sitting",
+     "k": "spiel",
+     "w": "https://www.familienverein-nefti.ch/verein22",
+     "u": "https://www.neftenbach.ch/integration",
+     "src": "https://www.neftenbach.ch/integration"
+    },
+    {
+     "n": "Bibliothek Buchstart",
+     "k": "bib",
+     "w": "",
+     "u": "https://www.neftenbach.ch/_rtr/veranstaltungen",
+     "src": "https://www.neftenbach.ch/integration"
+    },
+    {
+     "n": "Jugendtreff INpoint",
+     "k": "treff",
+     "w": "https://www.jugendtreffneftenbach.ch/",
+     "u": "https://www.neftenbach.ch/integration",
+     "src": "https://www.neftenbach.ch/integration"
+    },
+    {
+     "n": "Familienverein",
+     "k": "spiel",
+     "w": "https://www.familienverein-nefti.ch/",
+     "u": "https://www.neftenbach.ch/integration",
+     "src": "https://www.neftenbach.ch/integration"
+    },
+    {
+     "n": "Seniorinnen- und Seniorenturnen des Frauenvereins",
+     "k": "spiel",
+     "w": "https://frauenverein-neftenbach.ch/aktivitaeten/",
+     "u": "https://www.neftenbach.ch/integration",
+     "src": "https://www.neftenbach.ch/integration"
+    },
+    {
+     "n": "Die Bibliothek",
+     "k": "bib",
+     "w": "",
+     "u": "https://www.neftenbach.ch/diebibliothek",
+     "src": "https://www.neftenbach.ch/oeffnungszeitenadresse"
+    }
+   ]
+  },
+  "turbenthal": {
+   "pages": 1,
+   "items": []
+  },
+  "wiesendangen": {
+   "pages": 6,
+   "items": []
+  },
+  "seuzach": {
+   "pages": 11,
+   "items": []
+  },
   "zell": {
-   "pages": 5,
+   "pages": 4,
    "items": [
     {
      "n": "Bestätigung Kindertagesstätte",
@@ -4437,44 +4547,33 @@
     }
    ]
   },
-  "boppelsen": {
-   "pages": 2,
-   "items": [
-    {
-     "n": "spielgruppe-boppelsen.ch",
-     "k": "spiel",
-     "w": "http://www.spielgruppe-boppelsen.ch/",
-     "u": "https://www.boppelsen.ch/vereine-gruppen/",
-     "src": "https://www.boppelsen.ch/vereine-gruppen/"
-    }
-   ]
-  },
-  "bergamirchel": {
-   "pages": 8,
-   "items": [
-    {
-     "n": "Bibliothek: Donnerstag ab 18.00 h Anlass offenes Adventsfenster mit Apéro, Glühwein usw.",
-     "k": "bib",
-     "w": "",
-     "u": "https://www.bergamirchel.ch/agenda/2026/bibliothek-donnerstag-ab-18.00-h-anlass-offenes-adventsfenster-mit-apero-gluhwein-usw/",
-     "src": "https://www.bergamirchel.ch/soziales-und-gesundheit/"
-    }
-   ]
-  },
-  "bachs": {
-   "pages": 8,
-   "items": [
-    {
-     "n": "ELKI-Turnen",
-     "k": "spiel",
-     "w": "https://www.stvbachs.ch/jugend/muki-turnen/",
-     "u": "https://www.bachs.ch/portfolio-items/muki-turnen/?portfolioCats=31%2C32%2C57%2C58%2C36",
-     "src": "https://www.bachs.ch/kultur-freizeit/"
-    }
-   ]
-  },
   "dorf": {
    "pages": 1,
+   "items": []
+  },
+  "nuerensdorf": {
+   "pages": 3,
+   "items": [
+    {
+     "n": "Jugendtreff / Skateranlage",
+     "k": "treff",
+     "w": "",
+     "u": "https://www.nuerensdorf.ch/leben-und-wohnen/kultur-und-freizeit.html/43",
+     "src": "https://www.nuerensdorf.ch/leben-und-wohnen/kultur-und-freizeit.html/43"
+    }
+   ],
+   "alt": 1
+  },
+  "oberglatt": {
+   "pages": 1,
+   "items": []
+  },
+  "wettswilamalbis": {
+   "pages": 1,
+   "items": []
+  },
+  "zuerich": {
+   "pages": 24,
    "items": []
   },
   "glattfelden": {
@@ -4504,8 +4603,8 @@
    ],
    "alt": 1
   },
-  "zuerich": {
-   "pages": 24,
+  "schlatt": {
+   "pages": 1,
    "items": []
   },
   "winterthur": {
@@ -4800,75 +4899,290 @@
     }
    ]
   },
-  "eglisau": {
-   "pages": 10,
+  "ottenbach": {
+   "pages": 14,
    "items": [
     {
-     "n": "kinderkrippe-sunneschii.ch",
-     "k": "kita",
-     "w": "https://www.kinderkrippe-sunneschii.ch/",
-     "u": "https://www.eglisau.ch/de/bildung-familie/familien-und-schulergaenzende-betreuung/",
-     "src": "https://www.eglisau.ch/de/bildung-familie/familien-und-schulergaenzende-betreuung/"
+     "n": "Spielplatz Bibliothek",
+     "k": "bib",
+     "w": "",
+     "u": "https://www.ottenbach.ch/topics/kultur-und-freizeit/anlagen-plaetze-kulturstaetten/spielplatz-bibliothek",
+     "src": "https://www.ottenbach.ch/topics/kultur-und-freizeit/anlagen-plaetze-kulturstaetten/spielplatz-bibliothek"
     },
     {
-     "n": "kinderkrippe-elisa.ch",
+     "n": "Gemeinde- und Schulbibliothek",
+     "k": "bib",
+     "w": "",
+     "u": "https://www.ottenbach.ch/topics/kultur-und-freizeit/gemeinde-und-schulbibliothek",
+     "src": "https://www.ottenbach.ch/topics/kultur-und-freizeit/gemeinde-und-schulbibliothek"
+    },
+    {
+     "n": "Familienzentrum Bezirk Affoltern",
+     "k": "treff",
+     "w": "https://familienzentrum-bezirk-affoltern.ch/",
+     "u": "https://www.ottenbach.ch/topics/politik-verwaltung/verwaltung/abteilungen/bevoelkerungsdienste/abteilung-soziales/jugend-und-familie",
+     "src": "https://www.ottenbach.ch/topics/politik-verwaltung/verwaltung/abteilungen/bevoelkerungsdienste/abteilung-soziales/jugend-und-familie"
+    },
+    {
+     "n": "Kinderkrippe + Mittagstisch",
      "k": "kita",
-     "w": "https://www.kinderkrippe-elisa.ch/",
-     "u": "https://www.eglisau.ch/de/bildung-familie/familien-und-schulergaenzende-betreuung/",
-     "src": "https://www.eglisau.ch/de/bildung-familie/familien-und-schulergaenzende-betreuung/"
+     "w": "https://ps-ottenbach.ch/kindertagesstaette/",
+     "u": "https://www.ottenbach.ch/topics/politik-verwaltung/verwaltung/abteilungen/bevoelkerungsdienste/abteilung-soziales/jugend-und-familie",
+     "src": "https://www.ottenbach.ch/topics/politik-verwaltung/verwaltung/abteilungen/bevoelkerungsdienste/abteilung-soziales/jugend-und-familie"
+    },
+    {
+     "n": "Tagesfamilien Bezirk Affoltern",
+     "k": "kita",
+     "w": "https://www.tagesfamilien-aaa.ch/",
+     "u": "https://www.ottenbach.ch/topics/politik-verwaltung/verwaltung/abteilungen/bevoelkerungsdienste/abteilung-soziales/jugend-und-familie",
+     "src": "https://www.ottenbach.ch/topics/politik-verwaltung/verwaltung/abteilungen/bevoelkerungsdienste/abteilung-soziales/jugend-und-familie"
     }
    ]
   },
-  "hochfelden": {
-   "pages": 7,
+  "ossingen": {
+   "pages": 6,
    "items": [
     {
-     "n": "Zur Webseite",
-     "k": "spiel",
-     "w": "https://www.spielgruppe-hochfelden.ch/",
-     "u": "https://hochfelden.ch/gesellschaft/familien-kinder",
-     "src": "https://hochfelden.ch/gesellschaft/familien-kinder"
+     "n": "kimikrippen.ch",
+     "k": "kita",
+     "w": "https://kimikrippen.ch/de/standorte/stammertal.html",
+     "u": "https://www.ossingen.ch/leben/soziales",
+     "src": "https://www.ossingen.ch/leben/soziales"
     },
     {
-     "n": "Digitalen Bibliothek Ostschweiz",
+     "n": "spielgruppen-ossingen.ch",
+     "k": "spiel",
+     "w": "https://spielgruppen-ossingen.ch/",
+     "u": "https://www.ossingen.ch/leben/soziales",
+     "src": "https://www.ossingen.ch/leben/soziales"
+    }
+   ]
+  },
+  "bergamirchel": {
+   "pages": 8,
+   "items": [
+    {
+     "n": "Bibliothek: Donnerstag ab 18.00 h Anlass offenes Adventsfenster mit Apéro, Glühwein usw.",
+     "k": "bib",
+     "w": "",
+     "u": "https://www.bergamirchel.ch/agenda/2026/bibliothek-donnerstag-ab-18.00-h-anlass-offenes-adventsfenster-mit-apero-gluhwein-usw/",
+     "src": "https://www.bergamirchel.ch/soziales-und-gesundheit/"
+    }
+   ]
+  },
+  "schlieren": {
+   "pages": 17,
+   "items": [
+    {
+     "n": "Kinderkrippenverein Dietikon",
+     "k": "kita",
+     "w": "https://kkvd.ch/",
+     "u": "https://www.schlieren.ch/familientb/1995",
+     "src": "https://www.schlieren.ch/familientb/1995"
+    },
+    {
+     "n": "tagesfamilien@kkvd.ch",
+     "k": "kita",
+     "w": "http://tagesfamilien@kkvd.ch/",
+     "u": "https://www.schlieren.ch/familientb/1995",
+     "src": "https://www.schlieren.ch/familientb/1995"
+    },
+    {
+     "n": "Spielgruppenverein",
+     "k": "spiel",
+     "w": "https://www.spielgruppen-schlieren.ch/",
+     "u": "https://www.schlieren.ch/familientb/1995",
+     "src": "https://www.schlieren.ch/familientb/1995"
+    },
+    {
+     "n": "Spielgruppe Zelgli",
+     "k": "spiel",
+     "w": "https://www.mopage.ch/index.php?brandid=11423&apid=346739908&jsr=1",
+     "u": "https://www.schlieren.ch/familientb/1995",
+     "src": "https://www.schlieren.ch/familientb/1995"
+    },
+    {
+     "n": "Eltern-Kind-Deutschkurs",
+     "k": "spiel",
+     "w": "https://wunderfitzundredeblitz.ch/kursorte/kanton-zuerich/schlieren/",
+     "u": "https://www.schlieren.ch/familientb/1995",
+     "src": "https://www.schlieren.ch/familientb/1995"
+    },
+    {
+     "n": "Liste der Kinderkrippen",
+     "k": "kita",
+     "w": "https://schule.schlieren.ch/",
+     "u": "https://www.schlieren.ch/_rtr/publikation_78318",
+     "src": "https://www.schlieren.ch/familientb/1995"
+    },
+    {
+     "n": "kibesuisse, Verband Kinderbetreuung Schweiz",
+     "k": "kita",
+     "w": "https://www.kibesuisse.ch/",
+     "u": "https://www.schlieren.ch/familientb/1995",
+     "src": "https://www.schlieren.ch/familientb/1995"
+    },
+    {
+     "n": "Interessengruppe Spielgruppen Schweiz",
+     "k": "spiel",
+     "w": "http://www.spielgruppe.ch/",
+     "u": "https://www.schlieren.ch/familientb/1995",
+     "src": "https://www.schlieren.ch/familientb/1995"
+    },
+    {
+     "n": "Eltern-Kind Deutschkurse 27, Flyer A5, Ansicht",
+     "k": "spiel",
+     "w": "",
+     "u": "https://www.schlieren.ch/_doc/7392823",
+     "src": "https://www.schlieren.ch/familientb/1995"
+    },
+    {
+     "n": "Standortförderung, Kinderkrippen in Schlieren, Liste April 2025",
+     "k": "kita",
+     "w": "",
+     "u": "https://www.schlieren.ch/_doc/5617555",
+     "src": "https://www.schlieren.ch/publikationen/78318"
+    },
+    {
+     "n": "Kinderkrippen ausserhalb Schlieren, Juni 2024",
+     "k": "kita",
+     "w": "",
+     "u": "https://www.schlieren.ch/_doc/5138422",
+     "src": "https://www.schlieren.ch/publikationen/441190"
+    },
+    {
+     "n": "online",
+     "k": "bib",
+     "w": "http://www.bibliotheken-zh.ch/schlieren",
+     "u": "https://www.schlieren.ch/bibliothek/573",
+     "src": "https://www.schlieren.ch/bibliothek/573"
+    },
+    {
+     "n": "Bibliothek (aktiv)",
+     "k": "bib",
+     "w": "http://www.dibiost.ch/",
+     "u": "https://www.schlieren.ch/bibliothek",
+     "src": "https://www.schlieren.ch/bibliothek/573",
+     "a": "Bahnhofstrasse 4, Schlieren Tel. 044 730 77 77 bi",
+     "plz": "8952"
+    }
+   ]
+  },
+  "hausenamalbis": {
+   "pages": 13,
+   "items": [
+    {
+     "n": "Betriebskonzept Tagesstrukturen",
+     "k": "kita",
+     "w": "",
+     "u": "https://www.hausen.ch/_rte/information/1426022",
+     "src": "https://www.hausen.ch/gk-schulefreizeit/kapitel/2686"
+    }
+   ]
+  },
+  "kilchberg": {
+   "pages": 14,
+   "items": [
+    {
+     "n": "Elternverein Kilchberg",
+     "k": "spiel",
+     "w": "http://elternvereinkilchberg.ch/",
+     "u": "https://www.kilchberg.ch/themen/familie-partnerschaft-kinder-todesfall/geburt",
+     "src": "https://www.kilchberg.ch/themen/familie-partnerschaft-kinder-todesfall/geburt"
+    },
+    {
+     "n": "Kinderkrippe Kilchberg (Schule Kilchberg)",
+     "k": "kita",
+     "w": "https://www.schule-kilchberg.ch/betreuung-/-tagesstruktur",
+     "u": "https://www.kilchberg.ch/themen/familie-partnerschaft-kinder-todesfall/betreuungs-und-begleitungsangebot-fuer-familien",
+     "src": "https://www.kilchberg.ch/themen/familie-partnerschaft-kinder-todesfall/betreuungs-und-begleitungsangebot-fuer-familien"
+    },
+    {
+     "n": "Gemeindebibliothek",
      "k": "bib",
      "w": "https://dibiost.onleihe.com/dibiost/frontend/welcome,51-0-0-100-0-0-1-0-0-0-0.html",
-     "u": "https://hochfelden.ch/freizeit/bibliothek",
-     "src": "https://hochfelden.ch/freizeit/bibliothek"
-    }
-   ]
-  },
-  "huentwangen": {
-   "pages": 9,
-   "items": [
-    {
-     "n": "bibliotheken-zh.ch",
-     "k": "bib",
-     "w": "http://www.bibliotheken-zh.ch/",
-     "u": "https://www.huentwangen.ch/freizeit/bibliothek/",
-     "src": "https://www.huentwangen.ch/freizeit/bibliothek/"
+     "u": "https://www.kilchberg.ch/themen/sport-kultur-freizeit/bibliothek",
+     "src": "https://www.kilchberg.ch/themen/sport-kultur-freizeit",
+     "a": "Landstrasse 110, Kilchberg 044 716 32 90 gemeind",
+     "plz": "8802"
     },
     {
-     "n": "Familienverein Spielball Wasterkingen-Hüntwangen-Wil",
+     "n": "Frauenverein Kilchberg",
      "k": "spiel",
-     "w": "https://www.familienvereinspielball.ch/",
-     "u": "https://www.huentwangen.ch/freizeit/vereine/",
-     "src": "https://www.huentwangen.ch/freizeit/vereine/"
+     "w": "https://frauenvereinkilchberg.ch/",
+     "u": "https://www.kilchberg.ch/adresse/janina-studer",
+     "src": "https://www.kilchberg.ch/themen/vereine",
+     "a": "Landstrasse 17, Kilchberg Kontaktperson Janina",
+     "plz": "8802",
+     "lat": 47.33291,
+     "lon": 8.54169
+    },
+    {
+     "n": "Online-Katalaog der Bibliothek Kilchberg",
+     "k": "bib",
+     "w": "https://www.bibliotheken-zh.ch/VerbundZH/",
+     "u": "https://www.kilchberg.ch/themen/sport-kultur-freizeit/bibliothek",
+     "src": "https://www.kilchberg.ch/themen/sport-kultur-freizeit/bibliothek"
     }
    ]
   },
-  "nuerensdorf": {
-   "pages": 3,
+  "gossau": {
+   "pages": 8,
    "items": [
     {
-     "n": "Jugendtreff / Skateranlage",
-     "k": "treff",
+     "n": "Gemeinde­bibliothek",
+     "k": "bib",
      "w": "",
-     "u": "https://www.nuerensdorf.ch/leben-und-wohnen/kultur-und-freizeit.html/43",
-     "src": "https://www.nuerensdorf.ch/leben-und-wohnen/kultur-und-freizeit.html/43"
+     "u": "https://www.gossau-zh.ch/ueber-uns/verwaltung/praesidialabteilung/gemeindebibliothek/",
+     "src": "https://www.gossau-zh.ch/spielgruppen-in-gossau-jetzt-anmelden/",
+     "a": "Berghofstrasse 4, Gossau ZH Tel. 044 936 55 60",
+     "plz": "8625"
+    },
+    {
+     "n": "Digitale Bibliothek Ostschweiz",
+     "k": "bib",
+     "w": "https://dibiost.onleihe.com/dibiost/frontend/welcome,51-0-0-100-0-0-1-0-0-0-0.html",
+     "u": "https://www.gossau-zh.ch/ueber-uns/verwaltung/praesidialabteilung/gemeindebibliothek/",
+     "src": "https://www.gossau-zh.ch/ueber-uns/verwaltung/praesidialabteilung/gemeindebibliothek/"
+    },
+    {
+     "n": "Bärehöhli",
+     "k": "spiel",
+     "w": "https://www.xn--spielgruppe-brehhli-swb59a.ch/",
+     "u": "https://www.gossau-zh.ch/ueber-uns/verwaltung/sozialabteilung/kinder/",
+     "src": "https://www.gossau-zh.ch/ueber-uns/verwaltung/sozialabteilung/kinder/"
+    },
+    {
+     "n": "Kindertagesstätte KiMi",
+     "k": "kita",
+     "w": "https://www.kimikrippen.ch/kimi_standort/kita-kimi-gossau/",
+     "u": "https://www.gossau-zh.ch/ueber-uns/verwaltung/sozialabteilung/kinder/",
+     "src": "https://www.gossau-zh.ch/ueber-uns/verwaltung/sozialabteilung/kinder/"
+    },
+    {
+     "n": "Verein Tagesfamilien Zürcher Oberland",
+     "k": "kita",
+     "w": "https://www.tfzo.ch/",
+     "u": "https://www.gossau-zh.ch/ueber-uns/verwaltung/sozialabteilung/kinder/",
+     "src": "https://www.gossau-zh.ch/ueber-uns/verwaltung/sozialabteilung/kinder/"
     }
-   ],
-   "alt": 1
+   ]
+  },
+  "q-museen": {
+   "pages": 3,
+   "items": []
+  },
+  "oberrieden": {
+   "pages": 24,
+   "items": [
+    {
+     "n": "Schweizerische Bibliothek für Blinde, Seh- und Lesebehinderte",
+     "k": "bib",
+     "w": "https://www.sbs.ch/buecher-medien/",
+     "u": "https://www.oberrieden.ch/adressen/268",
+     "src": "https://www.oberrieden.ch/adressen/268"
+    }
+   ]
   },
   "fischenthal": {
    "pages": 11,
@@ -4966,91 +5280,165 @@
     }
    ]
   },
-  "gossau": {
-   "pages": 8,
+  "q-purpur": {
+   "pages": 3,
    "items": [
     {
-     "n": "Gemeinde­bibliothek",
-     "k": "bib",
+     "n": "Für Schulen, Kindergärten, Horte und KITAs",
+     "k": "kita",
      "w": "",
-     "u": "https://www.gossau-zh.ch/ueber-uns/verwaltung/praesidialabteilung/gemeindebibliothek/",
-     "src": "https://www.gossau-zh.ch/spielgruppen-in-gossau-jetzt-anmelden/",
-     "a": "Berghofstrasse 4, Gossau ZH Tel. 044 936 55 60",
-     "plz": "8625"
-    },
-    {
-     "n": "Digitale Bibliothek Ostschweiz",
-     "k": "bib",
-     "w": "https://dibiost.onleihe.com/dibiost/frontend/welcome,51-0-0-100-0-0-1-0-0-0-0.html",
-     "u": "https://www.gossau-zh.ch/ueber-uns/verwaltung/praesidialabteilung/gemeindebibliothek/",
-     "src": "https://www.gossau-zh.ch/ueber-uns/verwaltung/praesidialabteilung/gemeindebibliothek/"
-    },
-    {
-     "n": "Bärehöhli",
-     "k": "spiel",
-     "w": "https://www.xn--spielgruppe-brehhli-swb59a.ch/",
-     "u": "https://www.gossau-zh.ch/ueber-uns/verwaltung/sozialabteilung/kinder/",
-     "src": "https://www.gossau-zh.ch/ueber-uns/verwaltung/sozialabteilung/kinder/"
-    },
-    {
-     "n": "Kindertagesstätte KiMi",
-     "k": "kita",
-     "w": "https://www.kimikrippen.ch/kimi_standort/kita-kimi-gossau/",
-     "u": "https://www.gossau-zh.ch/ueber-uns/verwaltung/sozialabteilung/kinder/",
-     "src": "https://www.gossau-zh.ch/ueber-uns/verwaltung/sozialabteilung/kinder/"
-    },
-    {
-     "n": "Verein Tagesfamilien Zürcher Oberland",
-     "k": "kita",
-     "w": "https://www.tfzo.ch/",
-     "u": "https://www.gossau-zh.ch/ueber-uns/verwaltung/sozialabteilung/kinder/",
-     "src": "https://www.gossau-zh.ch/ueber-uns/verwaltung/sozialabteilung/kinder/"
+     "u": "https://theater-purpur.ch/schulen",
+     "src": "https://theater-purpur.ch/schulen"
     }
    ]
   },
-  "kilchberg": {
-   "pages": 14,
+  "q-schauspielhaus": {
+   "pages": 2,
+   "items": []
+  },
+  "q-zauberlaterne": {
+   "pages": 1,
+   "items": []
+  },
+  "q-kath": {
+   "pages": 19,
+   "items": []
+  },
+  "q-tonhalle": {
+   "pages": 24,
+   "items": []
+  },
+  "q-oper": {
+   "pages": 24,
+   "items": []
+  },
+  "q-hofnarr": {
+   "pages": 1,
+   "items": []
+  },
+  "q-localcities": {
+   "pages": 1,
+   "items": []
+  },
+  "q-guldenen": {
+   "pages": 0,
+   "items": []
+  },
+  "q-kinderregion": {
+   "pages": 24,
+   "items": []
+  },
+  "q-weinland": {
+   "pages": 4,
+   "items": []
+  },
+  "q-wynegg": {
+   "pages": 0,
+   "items": []
+  },
+  "q-gz": {
+   "pages": 7,
+   "items": []
+  },
+  "q-kindaling": {
+   "pages": 24,
    "items": [
     {
-     "n": "Elternverein Kilchberg",
+     "n": "Krabbelgruppe",
      "k": "spiel",
-     "w": "http://elternvereinkilchberg.ch/",
-     "u": "https://www.kilchberg.ch/themen/familie-partnerschaft-kinder-todesfall/geburt",
-     "src": "https://www.kilchberg.ch/themen/familie-partnerschaft-kinder-todesfall/geburt"
+     "w": "",
+     "u": "https://www.kindaling.de/krabbelgruppe/berlin",
+     "src": "https://www.kindaling.de/fuer-kitagruppen-und-schulklassen/berlin"
     },
     {
-     "n": "Kinderkrippe Kilchberg (Schule Kilchberg)",
+     "n": "Eltern-Kind-Kurse",
+     "k": "spiel",
+     "w": "",
+     "u": "https://www.kindaling.de/eltern-kind-kurse/berlin",
+     "src": "https://www.kindaling.de/fuer-kitagruppen-und-schulklassen/berlin"
+    },
+    {
+     "n": "Eltern-Kind-Reisen",
+     "k": "spiel",
+     "w": "",
+     "u": "https://www.kindaling.de/eltern-kind-reisen/berlin",
+     "src": "https://www.kindaling.de/fuer-kitagruppen-und-schulklassen/berlin"
+    },
+    {
+     "n": "Bibliotheken",
+     "k": "bib",
+     "w": "",
+     "u": "https://www.kindaling.de/bibliotheken/berlin",
+     "src": "https://www.kindaling.de/fuer-kitagruppen-und-schulklassen/berlin"
+    },
+    {
+     "n": "Eltern-Kind-Kurs",
+     "k": "spiel",
+     "w": "",
+     "u": "https://www.kindaling.de/eltern-kind-kurse/berlin",
+     "src": "https://www.kindaling.de/schwangere-eltern/berlin"
+    }
+   ]
+  },
+  "q-kinderthur": {
+   "pages": 24,
+   "items": [
+    {
+     "n": "Roboter, Experimente und Kreatives in den Bibliotheken",
+     "k": "bib",
+     "w": "",
+     "u": "https://www.kinderthur.ch/2026/11/03/roboter-experimente-und-kreatives-in-den-bibliotheken/",
+     "src": "https://www.kinderthur.ch/2018/09/14/natur-pur-in-winterthur-erlebnisbericht-von-kinderthur-auf-familienregion-ch/"
+    },
+    {
+     "n": "Familienzentrum Winterthur",
+     "k": "treff",
+     "w": "http://www.familienzentrum-winterthur.ch/",
+     "u": "https://www.kinderthur.ch/2023/02/03/vorgestellt-familienzentrum-winterthur/",
+     "src": "https://www.kinderthur.ch/2023/02/03/vorgestellt-familienzentrum-winterthur/"
+    }
+   ]
+  },
+  "bachs": {
+   "pages": 8,
+   "items": [
+    {
+     "n": "ELKI-Turnen",
+     "k": "spiel",
+     "w": "https://www.stvbachs.ch/jugend/muki-turnen/",
+     "u": "https://www.bachs.ch/portfolio-items/muki-turnen/?portfolioCats=31%2C32%2C57%2C58%2C36",
+     "src": "https://www.bachs.ch/kultur-freizeit/"
+    }
+   ]
+  },
+  "boppelsen": {
+   "pages": 2,
+   "items": [
+    {
+     "n": "spielgruppe-boppelsen.ch",
+     "k": "spiel",
+     "w": "http://www.spielgruppe-boppelsen.ch/",
+     "u": "https://www.boppelsen.ch/vereine-gruppen/",
+     "src": "https://www.boppelsen.ch/vereine-gruppen/"
+    }
+   ]
+  },
+  "eglisau": {
+   "pages": 10,
+   "items": [
+    {
+     "n": "kinderkrippe-sunneschii.ch",
      "k": "kita",
-     "w": "https://www.schule-kilchberg.ch/betreuung-/-tagesstruktur",
-     "u": "https://www.kilchberg.ch/themen/familie-partnerschaft-kinder-todesfall/betreuungs-und-begleitungsangebot-fuer-familien",
-     "src": "https://www.kilchberg.ch/themen/familie-partnerschaft-kinder-todesfall/betreuungs-und-begleitungsangebot-fuer-familien"
+     "w": "https://www.kinderkrippe-sunneschii.ch/",
+     "u": "https://www.eglisau.ch/de/bildung-familie/familien-und-schulergaenzende-betreuung/",
+     "src": "https://www.eglisau.ch/de/bildung-familie/familien-und-schulergaenzende-betreuung/"
     },
     {
-     "n": "Gemeindebibliothek",
-     "k": "bib",
-     "w": "https://dibiost.onleihe.com/dibiost/frontend/welcome,51-0-0-100-0-0-1-0-0-0-0.html",
-     "u": "https://www.kilchberg.ch/themen/sport-kultur-freizeit/bibliothek",
-     "src": "https://www.kilchberg.ch/themen/sport-kultur-freizeit",
-     "a": "Landstrasse 110, Kilchberg 044 716 32 90 gemeind",
-     "plz": "8802"
-    },
-    {
-     "n": "Frauenverein Kilchberg",
-     "k": "spiel",
-     "w": "https://frauenvereinkilchberg.ch/",
-     "u": "https://www.kilchberg.ch/adresse/janina-studer",
-     "src": "https://www.kilchberg.ch/themen/vereine",
-     "a": "Landstrasse 17, Kilchberg Kontaktperson Janina",
-     "plz": "8802",
-     "lat": 47.33291,
-     "lon": 8.54169
-    },
-    {
-     "n": "Online-Katalaog der Bibliothek Kilchberg",
-     "k": "bib",
-     "w": "https://www.bibliotheken-zh.ch/VerbundZH/",
-     "u": "https://www.kilchberg.ch/themen/sport-kultur-freizeit/bibliothek",
-     "src": "https://www.kilchberg.ch/themen/sport-kultur-freizeit/bibliothek"
+     "n": "kinderkrippe-elisa.ch",
+     "k": "kita",
+     "w": "https://www.kinderkrippe-elisa.ch/",
+     "u": "https://www.eglisau.ch/de/bildung-familie/familien-und-schulergaenzende-betreuung/",
+     "src": "https://www.eglisau.ch/de/bildung-familie/familien-und-schulergaenzende-betreuung/"
     }
    ]
   },
@@ -5058,30 +5446,41 @@
    "pages": 0,
    "items": []
   },
-  "oberglatt": {
-   "pages": 1,
-   "items": []
-  },
-  "schlatt": {
-   "pages": 1,
-   "items": []
-  },
-  "ossingen": {
-   "pages": 6,
+  "huentwangen": {
+   "pages": 9,
    "items": [
     {
-     "n": "kimikrippen.ch",
-     "k": "kita",
-     "w": "https://kimikrippen.ch/de/standorte/stammertal.html",
-     "u": "https://www.ossingen.ch/leben/soziales",
-     "src": "https://www.ossingen.ch/leben/soziales"
+     "n": "bibliotheken-zh.ch",
+     "k": "bib",
+     "w": "http://www.bibliotheken-zh.ch/",
+     "u": "https://www.huentwangen.ch/freizeit/bibliothek/",
+     "src": "https://www.huentwangen.ch/freizeit/bibliothek/"
     },
     {
-     "n": "spielgruppen-ossingen.ch",
+     "n": "Familienverein Spielball Wasterkingen-Hüntwangen-Wil",
      "k": "spiel",
-     "w": "https://spielgruppen-ossingen.ch/",
-     "u": "https://www.ossingen.ch/leben/soziales",
-     "src": "https://www.ossingen.ch/leben/soziales"
+     "w": "https://www.familienvereinspielball.ch/",
+     "u": "https://www.huentwangen.ch/freizeit/vereine/",
+     "src": "https://www.huentwangen.ch/freizeit/vereine/"
+    }
+   ]
+  },
+  "hochfelden": {
+   "pages": 7,
+   "items": [
+    {
+     "n": "Zur Webseite",
+     "k": "spiel",
+     "w": "https://www.spielgruppe-hochfelden.ch/",
+     "u": "https://hochfelden.ch/gesellschaft/familien-kinder",
+     "src": "https://hochfelden.ch/gesellschaft/familien-kinder"
+    },
+    {
+     "n": "Digitalen Bibliothek Ostschweiz",
+     "k": "bib",
+     "w": "https://dibiost.onleihe.com/dibiost/frontend/welcome,51-0-0-100-0-0-1-0-0-0-0.html",
+     "u": "https://hochfelden.ch/freizeit/bibliothek",
+     "src": "https://hochfelden.ch/freizeit/bibliothek"
     }
    ]
   },
@@ -5097,77 +5496,9 @@
     }
    ]
   },
-  "ottenbach": {
-   "pages": 13,
-   "items": [
-    {
-     "n": "Spielplatz Bibliothek",
-     "k": "bib",
-     "w": "",
-     "u": "https://www.ottenbach.ch/topics/kultur-und-freizeit/anlagen-plaetze-kulturstaetten/spielplatz-bibliothek",
-     "src": "https://www.ottenbach.ch/topics/kultur-und-freizeit/anlagen-plaetze-kulturstaetten/spielplatz-bibliothek"
-    },
-    {
-     "n": "Gemeinde- und Schulbibliothek",
-     "k": "bib",
-     "w": "",
-     "u": "https://www.ottenbach.ch/topics/kultur-und-freizeit/gemeinde-und-schulbibliothek",
-     "src": "https://www.ottenbach.ch/topics/kultur-und-freizeit/gemeinde-und-schulbibliothek"
-    },
-    {
-     "n": "Familienzentrum Bezirk Affoltern",
-     "k": "treff",
-     "w": "https://familienzentrum-bezirk-affoltern.ch/",
-     "u": "https://www.ottenbach.ch/topics/politik-verwaltung/verwaltung/abteilungen/bevoelkerungsdienste/abteilung-soziales/jugend-und-familie",
-     "src": "https://www.ottenbach.ch/topics/politik-verwaltung/verwaltung/abteilungen/bevoelkerungsdienste/abteilung-soziales/jugend-und-familie"
-    },
-    {
-     "n": "Kinderkrippe + Mittagstisch",
-     "k": "kita",
-     "w": "https://ps-ottenbach.ch/kindertagesstaette/",
-     "u": "https://www.ottenbach.ch/topics/politik-verwaltung/verwaltung/abteilungen/bevoelkerungsdienste/abteilung-soziales/jugend-und-familie",
-     "src": "https://www.ottenbach.ch/topics/politik-verwaltung/verwaltung/abteilungen/bevoelkerungsdienste/abteilung-soziales/jugend-und-familie"
-    },
-    {
-     "n": "Tagesfamilien Bezirk Affoltern",
-     "k": "kita",
-     "w": "https://www.tagesfamilien-aaa.ch/",
-     "u": "https://www.ottenbach.ch/topics/politik-verwaltung/verwaltung/abteilungen/bevoelkerungsdienste/abteilung-soziales/jugend-und-familie",
-     "src": "https://www.ottenbach.ch/topics/politik-verwaltung/verwaltung/abteilungen/bevoelkerungsdienste/abteilung-soziales/jugend-und-familie"
-    }
-   ]
-  },
-  "hausenamalbis": {
-   "pages": 14,
-   "items": [
-    {
-     "n": "Betriebskonzept Tagesstrukturen",
-     "k": "kita",
-     "w": "",
-     "u": "https://www.hausen.ch/_rte/information/1426022",
-     "src": "https://www.hausen.ch/gk-schulefreizeit/kapitel/2686"
-    }
-   ]
-  },
-  "wettswilamalbis": {
-   "pages": 1,
-   "items": []
-  },
   "thalheimanderthur": {
    "pages": 10,
    "items": []
-  },
-  "oberrieden": {
-   "pages": 24,
-   "items": [
-    {
-     "n": "Schweizerische Bibliothek für Blinde, Seh- und Lesebehinderte",
-     "k": "bib",
-     "w": "https://www.sbs.ch/buecher-medien/",
-     "u": "https://www.oberrieden.ch/adressen/268",
-     "src": "https://www.oberrieden.ch/adressen/268"
-    }
-   ]
   },
   "staefa": {
    "pages": 11,
@@ -5229,97 +5560,6 @@
      "w": "https://www.elki-staefa.ch/309/web2016/kontakt",
      "u": "https://www.staefa.ch/verwaltung/gemeindeverwaltung/dienstleistungen-a-z.html/339/egov_service/635",
      "src": "https://www.staefa.ch/verwaltung/gemeindeverwaltung/dienstleistungen-a-z.html/339/egov_service/635"
-    }
-   ]
-  },
-  "schlieren": {
-   "pages": 17,
-   "items": [
-    {
-     "n": "Kinderkrippenverein Dietikon",
-     "k": "kita",
-     "w": "https://kkvd.ch/",
-     "u": "https://www.schlieren.ch/familientb/1995",
-     "src": "https://www.schlieren.ch/familientb/1995"
-    },
-    {
-     "n": "tagesfamilien@kkvd.ch",
-     "k": "kita",
-     "w": "http://tagesfamilien@kkvd.ch/",
-     "u": "https://www.schlieren.ch/familientb/1995",
-     "src": "https://www.schlieren.ch/familientb/1995"
-    },
-    {
-     "n": "Spielgruppenverein",
-     "k": "spiel",
-     "w": "https://www.spielgruppen-schlieren.ch/",
-     "u": "https://www.schlieren.ch/familientb/1995",
-     "src": "https://www.schlieren.ch/familientb/1995"
-    },
-    {
-     "n": "Spielgruppe Zelgli",
-     "k": "spiel",
-     "w": "https://www.mopage.ch/index.php?brandid=11423&apid=346739908&jsr=1",
-     "u": "https://www.schlieren.ch/familientb/1995",
-     "src": "https://www.schlieren.ch/familientb/1995"
-    },
-    {
-     "n": "Eltern-Kind-Deutschkurs",
-     "k": "spiel",
-     "w": "https://wunderfitzundredeblitz.ch/kursorte/kanton-zuerich/schlieren/",
-     "u": "https://www.schlieren.ch/familientb/1995",
-     "src": "https://www.schlieren.ch/familientb/1995"
-    },
-    {
-     "n": "Liste der Kinderkrippen",
-     "k": "kita",
-     "w": "https://schule.schlieren.ch/",
-     "u": "https://www.schlieren.ch/_rtr/publikation_78318",
-     "src": "https://www.schlieren.ch/familientb/1995"
-    },
-    {
-     "n": "kibesuisse, Verband Kinderbetreuung Schweiz",
-     "k": "kita",
-     "w": "https://www.kibesuisse.ch/",
-     "u": "https://www.schlieren.ch/familientb/1995",
-     "src": "https://www.schlieren.ch/familientb/1995"
-    },
-    {
-     "n": "Interessengruppe Spielgruppen Schweiz",
-     "k": "spiel",
-     "w": "http://www.spielgruppe.ch/",
-     "u": "https://www.schlieren.ch/familientb/1995",
-     "src": "https://www.schlieren.ch/familientb/1995"
-    },
-    {
-     "n": "Standortförderung, Kinderkrippen in Schlieren, Liste April 2025",
-     "k": "kita",
-     "w": "",
-     "u": "https://www.schlieren.ch/_doc/5617555",
-     "src": "https://www.schlieren.ch/publikationen/78318"
-    },
-    {
-     "n": "Kinderkrippen ausserhalb Schlieren, Juni 2024",
-     "k": "kita",
-     "w": "",
-     "u": "https://www.schlieren.ch/_doc/5138422",
-     "src": "https://www.schlieren.ch/publikationen/441190"
-    },
-    {
-     "n": "online",
-     "k": "bib",
-     "w": "http://www.bibliotheken-zh.ch/schlieren",
-     "u": "https://www.schlieren.ch/bibliothek/573",
-     "src": "https://www.schlieren.ch/bibliothek/573"
-    },
-    {
-     "n": "Bibliothek (aktiv)",
-     "k": "bib",
-     "w": "http://www.dibiost.ch/",
-     "u": "https://www.schlieren.ch/bibliothek",
-     "src": "https://www.schlieren.ch/bibliothek/573",
-     "a": "Bahnhofstrasse 4, Schlieren Tel. 044 730 77 77 bi",
-     "plz": "8952"
     }
    ]
   }
