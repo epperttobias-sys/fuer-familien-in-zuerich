@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-20",
+ "stand": "2026-12-04",
  "g": {
   "adliswil": {
    "items": [
@@ -165,8 +165,8 @@
      "n": "globegarden Uhlandstrasse",
      "w": "https://www.globegarden.ch/locations/uhlandstrasse",
      "a": "Uhlandstrasse 6, Zürich",
-     "lat": 47.39447,
-     "lon": 8.52893,
+     "lat": 47.39451,
+     "lon": 8.52896,
      "src": "https://www.globegarden.ch/locations/uhlandstrasse"
     },
     {
@@ -474,19 +474,6 @@
     }
    ]
   },
-  "gossau": {
-   "items": [
-    {
-     "k": "kita",
-     "n": "Kita in Gossau, Zürich KiMi Gossau",
-     "w": "https://www.kimikrippen.ch/kimi_standort/kita-kimi-gossau",
-     "a": "Bergstrasse 37, Gossau",
-     "lat": 47.30061,
-     "lon": 8.76458,
-     "src": "https://www.kimikrippen.ch/kimi_standort/kita-kimi-gossau"
-    }
-   ]
-  },
   "v": {
    "items": [
     {
@@ -548,19 +535,6 @@
     }
    ]
   },
-  "o": {
-   "items": [
-    {
-     "k": "kita",
-     "n": "Kita in Oetwil am See, Zürich KiMi Oetwil am See",
-     "w": "https://www.kimikrippen.ch/kimi_standort/kita-kimi-oetwil-am-see",
-     "a": "Schlösslistrasse 23, Oetwil am See",
-     "lat": 47.26832,
-     "lon": 8.7214,
-     "src": "https://www.kimikrippen.ch/kimi_standort/kita-kimi-oetwil-am-see"
-    }
-   ]
-  },
   "ruemlang": {
    "items": [
     {
@@ -571,6 +545,32 @@
      "lat": 47.44831,
      "lon": 8.52472,
      "src": "https://www.kimikrippen.ch/kimi_standort/kimi-ruemlang"
+    }
+   ]
+  },
+  "gossau": {
+   "items": [
+    {
+     "k": "kita",
+     "n": "Kita in Gossau, Zürich KiMi Gossau",
+     "w": "https://www.kimikrippen.ch/kimi_standort/kita-kimi-gossau",
+     "a": "Bergstrasse 37, Gossau",
+     "lat": 47.30061,
+     "lon": 8.76458,
+     "src": "https://www.kimikrippen.ch/kimi_standort/kita-kimi-gossau"
+    }
+   ]
+  },
+  "o": {
+   "items": [
+    {
+     "k": "kita",
+     "n": "Kita in Oetwil am See, Zürich KiMi Oetwil am See",
+     "w": "https://www.kimikrippen.ch/kimi_standort/kita-kimi-oetwil-am-see",
+     "a": "Schlösslistrasse 23, Oetwil am See",
+     "lat": 47.26832,
+     "lon": 8.7214,
+     "src": "https://www.kimikrippen.ch/kimi_standort/kita-kimi-oetwil-am-see"
     }
    ]
   },
