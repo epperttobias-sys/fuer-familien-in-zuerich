@@ -911,6 +911,10 @@
 "e": "Bruno Hächler reads and sings",
 "p": "Bruno Hächler liest und singt"
 },
+"Bruno, der Sandkastenmann von Jörg Bohn": {
+"e": "Bruno, the Sandkastenmann by Jörg Bohn",
+"p": "Bruno, der Sandkastenmann von Jörg Bohn"
+},
 "Brändi Dog Plausch Turnier": {
 "e": "Brändi Dog Pleasure Tournament",
 "p": "Brändi Dog Plausch Turnier"
@@ -1767,6 +1771,10 @@
 "e": "A large playground with beautiful views over Uster and the lake. With a swing, balancing tree trunks, a large meadow and a play fountain, the playground offers plenty of variety and fun. It has benches in the shade and a barbecue area.",
 "p": "Ein grosser Spielplatz mit schöner Aussicht über Uster und den See. Mit einer Schaukel, Balancierbaumstämmen, einer grosser Wiese und einem Spielbrunnen bietet der Spielplatz viel Abwechslung und Spass. Es hat Sitzbänke im Schatten und eine Grillstelle."
 },
+"Eine Million Sterne mit Oberstufe": {
+"e": "One million stars with upper level",
+"p": "Eine Million Sterne mit Oberstufe"
+},
 "Eine Reise in die vorweihnachtliche Zeit für Gross und Klein": {
 "e": "A journey into the pre-Christmas time for young and old",
 "p": "Eine Reise in die vorweihnachtliche Zeit für Gross und Klein"
@@ -1851,6 +1859,10 @@
 "e": "Parent-child Christmas making",
 "p": "Eltern-Kind Weihnachtsbasteln"
 },
+"Eltern-Kind-Feier": {
+"e": "Parent-child celebration",
+"p": "Eltern-Kind-Feier"
+},
 "Eltern-Kind-Feier, Krypta": {
 "e": "Parent-child celebration, crypta",
 "p": "Eltern-Kind-Feier, Krypta"
@@ -1914,6 +1926,10 @@
 "Erlebe den Seifenblasen‑Automat – Werkstatt im Schaudepot Tösstal": {
 "e": "Experience the soap bubble machine – workshop in the Tösstal depot",
 "p": "Erlebe den Seifenblasen‑Automat – Werkstatt im Schaudepot Tösstal"
+},
+"Erlebnisvormittag der Erstkommunionkinder": {
+"e": "Experience morning of the first communion children",
+"p": "Erlebnisvormittag der Erstkommunionkinder"
 },
 "Erlebniswerkstatt: Frühlingsforscher": {
 "e": "Experience workshop: Spring researcher",
@@ -1987,6 +2003,10 @@
 "e": "Eucharistic celebration - Family",
 "p": "Eucharistiefeier - Familien-"
 },
+"Eucharistiefeier - Tauferneuerung": {
+"e": "Eucharistic Celebration - Renewal of Baptism",
+"p": "Eucharistiefeier - Tauferneuerung"
+},
 "Eucharistiefeier am Sonntag und Versöhnungsfeier mit Familien": {
 "e": "Eucharistic celebration on Sunday and celebration of reconciliation with families",
 "p": "Eucharistiefeier am Sonntag und Versöhnungsfeier mit Familien"
@@ -2054,6 +2074,10 @@
 "Experimentelles Bauen und Gestalten": {
 "e": "Experimental construction and design",
 "p": "Experimentelles Bauen und Gestalten"
+},
+"Experimenteparcours": {
+"e": "Experiment course",
+"p": "Experimenteparcours"
 },
 "FEEL GOOD EXPO 2027": {
 "e": "Feel good expo 2027",
@@ -2355,6 +2379,10 @@
 "e": "Family service to Three Kings with Apero",
 "p": "Familiengottesdienst zu Dreikönige mit Apero"
 },
+"Familiengottesdienst zu Maria Lichtmess": {
+"e": "Family service to Maria Lichtmess",
+"p": "Familiengottesdienst zu Maria Lichtmess"
+},
 "Familiengottesdienst zu Ostern": {
 "e": "Family service at Easter",
 "p": "Familiengottesdienst zu Ostern"
@@ -2402,6 +2430,10 @@
 "Familienkafi und Mütter-/Väterberatung": {
 "e": "Family Kafi and Mothers'/Father Counselling",
 "p": "Familienkafi und Mütter-/Väterberatung"
+},
+"Familienkonzert Der kleine Prinz ..": {
+"e": "Family Concert The Little Prince ..",
+"p": "Familienkonzert Der kleine Prinz .."
 },
 "Familienkonzert «Klanghotel der Gefühle»": {
 "e": "Family Concert «Klanghotel der Emotionen»",
@@ -2511,6 +2543,10 @@
 "e": "Family Christmas party with nativity play. Happy again every year",
 "p": "Familienweihnachtsfeier mit Krippenspiel. Alle Jahre wieder freuen"
 },
+"Familienweihnachtsfeier mit Schattenspiel": {
+"e": "Family Christmas party with shadow game",
+"p": "Familienweihnachtsfeier mit Schattenspiel"
+},
 "Familienweihnachtsgottesdienst mit Krippenspiel": {
 "e": "Family Christmas service with nativity play",
 "p": "Familienweihnachtsgottesdienst mit Krippenspiel"
@@ -2582,6 +2618,10 @@
 "Fasnachtsbar Chliriethalle Damenriege Oberglatt ab 19 Uhr": {
 "e": "Carnival bar Chliriethalle Damenriege Oberglatt from 7 pm",
 "p": "Fasnachtsbar Chliriethalle Damenriege Oberglatt ab 19 Uhr"
+},
+"Fasnachtsparty": {
+"e": "Carnival party",
+"p": "Fasnachtsparty"
 },
 "Fasnachtsplaketten - Malen": {
 "e": "Fasnachtsplaketten - Painting",
@@ -2686,6 +2726,10 @@
 "Filmabend «The Chosen-die Auserwählten» 6. Staffel": {
 "e": "Film evening «The Chosen-the Chosen» 6th season",
 "p": "Filmabend «The Chosen-die Auserwählten» 6. Staffel"
+},
+"Filmpostermarkt im Arthouse Le Paris": {
+"e": "Film poster market at Arthouse Le Paris",
+"p": "Filmpostermarkt im Arthouse Le Paris"
 },
 "Fingerspiele und Kinderverse": {
 "e": "Finger games and children's verses",
@@ -3959,6 +4003,10 @@
 "e": "Children's hairdresser in the Elki-Treff",
 "p": "Kindercoiffeur im Elki-Treff"
 },
+"Kindercoiffeuse": {
+"e": "Children's Coiffeuse",
+"p": "Kindercoiffeuse"
+},
 "Kinderdisco Special Edition": {
 "e": "Children's Disco Special Edition",
 "p": "Kinderdisco Special Edition"
@@ -3994,6 +4042,10 @@
 "Kinderfilm: » De Rägebogefisch» – Der Fisch mit den schillernden Schuppen wagt den Sprung – beziehungsweise den Schwumm – auf die grosse Leinwand!": {
 "e": "Kinderfilm: » De Rägebogefisch« – The fish with the dazzling scales dares to jump – or the swum – onto the big screen!",
 "p": "Kinderfilm: » De Rägebogefisch» – Der Fisch mit den schillernden Schuppen wagt den Sprung – beziehungsweise den Schwumm – auf die grosse Leinwand!"
+},
+"Kinderflohmarkt - GZ Affoltern": {
+"e": "Kinderflohmarkt - GZ Affoltern",
+"p": "Kinderflohmarkt - GZ Affoltern"
 },
 "Kinderfreundliches Restaurant mit einem erneuerten Spielplatz und Sitzplätzen direkt am Rheinufer. Laut Eintrag täglich ab 9 Uhr geöffnet.": {
 "e": "Child-friendly restaurant with a renewed playground and seating directly on the banks of the Rhine. According to entry open daily from 9 o'clock.",
@@ -4402,6 +4454,10 @@
 "Konzert mit Peter Schindler & Peter Lehel": {
 "e": "Concert with Peter Schindler & Peter Lehel",
 "p": "Konzert mit Peter Schindler & Peter Lehel"
+},
+"Konzert mit dem Cantalino Chor der ökumenischen Singschule Stäfa": {
+"e": "Concert with the Cantalino Choir of the Ecumenical Singing School Stäfa",
+"p": "Konzert mit dem Cantalino Chor der ökumenischen Singschule Stäfa"
 },
 "Konzert – Blooming Rhythms": {
 "e": "Concert – Blooming Rhythms",
@@ -4871,9 +4927,17 @@
 "e": "Mimis Christmas Market 2026",
 "p": "Mimis Weihnachtsmarkt 2026"
 },
+"Mini Rave Kinderdisco - GZ Oerlikon": {
+"e": "Mini Rave Kinderdisco - GZ Oerlikon",
+"p": "Mini Rave Kinderdisco - GZ Oerlikon"
+},
 "Mini Treff Kinonachmittag": {
 "e": "Mini meeting cinema afternoon",
 "p": "Mini Treff Kinonachmittag"
+},
+"Mini-Treff Guetzle": {
+"e": "Mini-Treff Guetzle",
+"p": "Mini-Treff Guetzle"
 },
 "Mini-Treff Guetzle-Nachmittag": {
 "e": "Mini-Treff Guetzle afternoon",
@@ -5143,6 +5207,10 @@
 "e": "NONAMini – Canoe through the forest land",
 "p": "NONAMini – Mit dem Kanu durchs Waldland"
 },
+"NONAMini – Was plätschert da?": {
+"e": "NONAMini – What's going on?",
+"p": "NONAMini – Was plätschert da?"
+},
 "NONAMini – Wir reisen in die Arktis": {
 "e": "NONAMini – We travel to the Arctic",
 "p": "NONAMini – Wir reisen in die Arktis"
@@ -5182,6 +5250,10 @@
 "Neuer Kurs – Singe mit de Chliinschte – jetzt anmelden": {
 "e": "New course – singing with the smallest ones – register now",
 "p": "Neuer Kurs – Singen mit den Kleinsten – jetzt anmelden"
+},
+"Neujahrsbrunch": {
+"e": "New Year's brunch",
+"p": "Neujahrsbrunch"
 },
 "Nice climbing space, parental supervision is advised, but children love it": {
 "e": "Nice climbing space, parental supervision is advertised, but children love it",
@@ -5655,6 +5727,14 @@
 "e": "Rorate (Blockunti)",
 "p": "Rorate (Blockunti)"
 },
+"Rorate (Oberstufe/Firmkurs)": {
+"e": "Rorate (upper level/firm course)",
+"p": "Rorate (Oberstufe/Firmkurs)"
+},
+"Rorate (Pfarrei)": {
+"e": "Rorates (parry)",
+"p": "Rorate (Pfarrei)"
+},
 "Rorate - Feier": {
 "e": "Rorate - celebration",
 "p": "Rorate - Feier"
@@ -5694,6 +5774,10 @@
 "Rorate-Gottesdienst": {
 "e": "Rorate Service",
 "p": "Rorate-Gottesdienst"
+},
+"Rorate-Wortgottesdienst für Schülerinnen und Schüler mit": {
+"e": "Rorate Word Service for pupils with",
+"p": "Rorate-Wortgottesdienst für Schülerinnen und Schüler mit"
 },
 "Rorate-Zmorge für Alle": {
 "e": "Rorate breakfast for all",
@@ -6443,6 +6527,10 @@
 "e": "Sternsinger sample",
 "p": "Sternsinger Probe"
 },
+"Sternsinger unterwegs": {
+"e": "Sternsinger on the way",
+"p": "Sternsinger unterwegs"
+},
 "Sternsinger-Aktion": {
 "e": "Sternsinger Action",
 "p": "Sternsinger-Aktion"
@@ -6899,6 +6987,10 @@
 "e": "Christmas & Cribs - Winter light in glass",
 "p": "Weihnachten & Krippen - Winterlicht im Glas"
 },
+"Weihnachten für Alleinstehende": {
+"e": "Christmas for single people",
+"p": "Weihnachten für Alleinstehende"
+},
 "Weihnachten für alle": {
 "e": "Christmas for all",
 "p": "Weihnachten für alle"
@@ -6926,6 +7018,10 @@
 "Weihnachts-BackZauber für Gross & Klein": {
 "e": "Christmas BackMagic for Big & Small",
 "p": "Weihnachts-BackZauber für Gross & Klein"
+},
+"Weihnachts-Familien-Wortgottesdienst mit Aufführung": {
+"e": "Christmas Family Word Service with performance",
+"p": "Weihnachts-Familien-Wortgottesdienst mit Aufführung"
 },
 "Weihnachts-Krippenspiel": {
 "e": "Christmas Crib Game",
@@ -7018,6 +7114,10 @@
 "Weihnachtsführung am Pfäffikersee – Exkursion": {
 "e": "Christmas Guided Tour at Lake Pfäffikersee – Excursion",
 "p": "Weihnachtsführung am Pfäffikersee – Exkursion"
+},
+"Weihnachtsgebastel im Atelier - GZ Hottingen": {
+"e": "Christmas made in the studio - GZ Hottingen",
+"p": "Weihnachtsgebastel im Atelier - GZ Hottingen"
 },
 "Weihnachtsgeschenke Bastelwerkstatt": {
 "e": "Christmas gifts craft workshop",
@@ -7219,6 +7319,10 @@
 "e": "When the drum calls...",
 "p": "Wenn die Trommel ruft..."
 },
+"Werkoase: Päckli basteln - GZ Grünau": {
+"e": "Werkoase: Päckli tinkering - GZ Grünau",
+"p": "Werkoase: Päckli basteln - GZ Grünau"
+},
 "Westlich über Gräslikon unterhalb Pkt. 659. Kleine Wallanlage mit 65 m langem und 1 m hohem Wall an der SW-Seite. (Quelle: Burgenverein.ch)": {
 "e": "West via Gräslikon below Pkt. 659. Small wall with 65 m long and 1 m high wall on the SW side. (Source: Burgenverein.ch)",
 "p": "Westlich über Gräslikon unterhalb Pkt. 659. Kleine Wallanlage mit 65 m langem und 1 m hohem Wall an der SW-Seite. (Quelle: Burgenverein.ch)"
@@ -7258,6 +7362,10 @@
 "Wildtiergehege mit Damhirschen": {
 "e": "Wild animal enclosures with dam deer",
 "p": "Wildtiergehege mit Damhirschen"
+},
+"Willkommensanlass Kindergarten": {
+"e": "Welcome Appearance Kindergarten",
+"p": "Willkommensanlass Kindergarten"
 },
 "Winds and Ice": {
 "e": "Winds and Ice",
@@ -7386,6 +7494,10 @@
 "Yoga für Mama & Kind": {
 "e": "Yoga for Mom & Child",
 "p": "Yoga für Mama & Kind"
+},
+"Youth around the Hardwald": {
+"e": "Youth around the Hardwald",
+"p": "Youth around the Hardwald"
 },
 "Z'mittag Träff": {
 "e": "T'mittag Träff",
