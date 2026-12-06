@@ -1199,6 +1199,10 @@
 "e": "Chaschperli in Advent",
 "p": "Chaschperli im Advent"
 },
+"Chasperellas zeigen ein Kasperlitheater": {
+"e": "Chasperellas show a Kasperlitheater",
+"p": "Chasperellas zeigen ein Kasperlitheater"
+},
 "Chasperlitheater": {
 "e": "Chasperlitheater",
 "p": "Chasperlitheater"
@@ -2583,6 +2587,10 @@
 "e": "Family Workshop: The Holy Family",
 "p": "Familienworkshop: Die heilige Familie"
 },
+"Familienworkshop: Weihnachtsbilder": {
+"e": "Family workshop: Christmas pictures",
+"p": "Familienworkshop: Weihnachtsbilder"
+},
 "Familienwortgottesdienst mit Weihnachtsmusical, Kirche St. Anton": {
 "e": "Family Word Service with Christmas Musical, Church of St. Anton",
 "p": "Familienwortgottesdienst mit Weihnachtsmusical, Kirche St. Anton"
@@ -2815,9 +2823,17 @@
 "e": "Research Workshop - Christmas Special",
 "p": "Forscherwerkstatt - Weihnachts-Special"
 },
+"Forumtheater \"Gwalts-Überraschig\" - GZ Oerlikon": {
+"e": "Forumtheater \"Gwalts-Surprise\" - GZ Oerlikon",
+"p": "Forumtheater \"Gwalts-Überraschig\" - GZ Oerlikon"
+},
 "Fotihöck Pfarreilager": {
 "e": "Fotihöck parish camp",
 "p": "Fotihöck Pfarreilager"
+},
+"Fotograf und Naturfilmer Christian Oeler zeigt \"Traumhaftes Skandinavien\"": {
+"e": "Photographer and nature filmmaker Christian Oeler shows \"Dreamy Scandinavia\"",
+"p": "Fotograf und Naturfilmer Christian Oeler zeigt \"Traumhaftes Skandinavien\""
 },
 "Friedenslichfeier": {
 "e": "Peace celebration",
