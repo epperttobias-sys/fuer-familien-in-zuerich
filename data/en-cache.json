@@ -815,6 +815,10 @@
 "e": "Visits to Saint Nicholas on 6 December",
 "p": "Besuche den Sankt Nikolaus am 06.Dezember"
 },
+"Besuchsmorgen Primarschule": {
+"e": "Primary school attendance morning",
+"p": "Besuchsmorgen Primarschule"
+},
 "Betreuter Spielraum, während die Eltern essen": {
 "e": "Carefree travel while parents eat",
 "p": "Betreuter Spielraum, während die Eltern essen"
@@ -906,6 +910,10 @@
 "Bilingual Kamishibai - Deutsch/English": {
 "e": "Bilingual Kamishibai - English/German",
 "p": "Bilingual Kamishibai - Deutsch/English"
+},
+"Blockfeld ist heute offen": {
+"e": "Blockfield is open today",
+"p": "Blockfeld ist heute offen"
 },
 "Brauerei Museeum": {
 "e": "Museeum Brewery",
@@ -1747,6 +1755,10 @@
 "e": "EKW 2027: Theme block 5",
 "p": "EKW 2027: Themenblock 5"
 },
+"EKW 2027: Themenblock 6": {
+"e": "EKW 2027: Theme block 6",
+"p": "EKW 2027: Themenblock 6"
+},
 "ELKI Treffen/Cheminéeraum": {
 "e": "ELKI meeting/chemical room",
 "p": "ELKI Treffen/Cheminéeraum"
@@ -1822,6 +1834,10 @@
 "Einstimmen in den Advent": {
 "e": "Tune in the Advent",
 "p": "Einstimmen in den Advent"
+},
+"Einweihungsfeier": {
+"e": "Inauguration Ceremony",
+"p": "Einweihungsfeier"
 },
 "EinzigArt - Für Jugendliche zwischen 14-17 Jahren": {
 "e": "Unique species - for young people between 14-17 years",
@@ -2491,6 +2507,10 @@
 "e": "Family concert: Silberbüx – with bang and tätsch",
 "p": "Familienkonzert: Silberbüx – Mit Knall und Tätsch"
 },
+"Familiennachmittag 3. Klasse": {
+"e": "Family afternoon 3rd grade",
+"p": "Familiennachmittag 3. Klasse"
+},
 "Familiennachmittag des Handharmonikaclub Illnau-Effretikon": {
 "e": "Family afternoon of the Illnau-Effretikon accordion club",
 "p": "Familiennachmittag des Handharmonikaclub Illnau-Effretikon"
@@ -2614,6 +2634,10 @@
 "FamilySunday - Palmsonntag": {
 "e": "FamilySunday - Palm Sunday",
 "p": "FamilySunday - Palmsonntag"
+},
+"Fantasy Golf ist heute offen": {
+"e": "Fantasy Golf is open today",
+"p": "Fantasy Golf ist heute offen"
 },
 "Farsi/Dari: Informationen zum Zürcher Schulsystem": {
 "e": "Farsi/Dari: Information on the Zurich school system",
@@ -2758,6 +2782,10 @@
 "Fiire mit de Chline": {
 "e": "Celebrating with the Chline",
 "p": "Feiern mit den Chline"
+},
+"Fiire mit dä Chliine": {
+"e": "Celebrations with the little ones",
+"p": "Feiern mit dä Kleinen"
 },
 "Fiire mit dä Chline": {
 "e": "Celebrations with the Chline",
@@ -3395,6 +3423,10 @@
 "e": "Warm invitation to the Christmas musical, performed by the children and teenagers of the Glattalchurch",
 "p": "Herzliche Einladung zum Weihnachtsmusical, aufgeführt von den Kindern und Teenagern der Glattalchurch"
 },
+"Heute offen: Windwerk": {
+"e": "Open today: Windmill",
+"p": "Heute offen: Windwerk"
+},
 "Hey, hey, hey Taxi": {
 "e": "Hey, hey, hey Taxi",
 "p": "Hey, hey, hey Taxi"
@@ -3879,6 +3911,10 @@
 "e": "Candle-drawing in the Baumgärtlihof",
 "p": "Kerzenziehen im Baumgärtlihof"
 },
+"Kerzenziehen im Galaxy": {
+"e": "Candle-drawing in the Galaxy",
+"p": "Kerzenziehen im Galaxy"
+},
 "Kerzenziehen in Seen": {
 "e": "Candle-drawing in lakes",
 "p": "Kerzenziehen in Seen"
@@ -4307,6 +4343,10 @@
 "e": "Kindermette and Eucharistic celebration with nativity play",
 "p": "Kindermette und Eucharistiefeier mit Krippenspiel"
 },
+"Kindermuseum Kerala offen": {
+"e": "Children's Museum Kerala open",
+"p": "Kindermuseum Kerala offen"
+},
 "Kindermusical Schellenursli": {
 "e": "Children's musical bell ursli",
 "p": "Kindermusical Schellenursli"
@@ -4318,6 +4358,10 @@
 "Kinderopernorcherster": {
 "e": "Children's opera nostrils",
 "p": "Kinderopernorcherster"
+},
+"Kinderparadies Piratolino ist heute offen": {
+"e": "Piratolino children's paradise is open today",
+"p": "Kinderparadies Piratolino ist heute offen"
 },
 "Kinderrestaurant mit Betreuung an bestimmten Daten (Reservation nötig)": {
 "e": "Children's restaurant with support at certain dates (reservation required)",
@@ -4503,6 +4547,18 @@
 "e": "Monastery Days Christmas",
 "p": "Klostertage Weihnachten"
 },
+"Klotener Flohmarkt April 2027": {
+"e": "Kloten flea market April 2027",
+"p": "Klotener Flohmarkt April 2027"
+},
+"Klotener Flohmarkt September 2027 & VFK Kinderflohmarkt": {
+"e": "Kloten flea market September 2027 & VFK Kinderflohmarkt",
+"p": "Klotener Flohmarkt September 2027 & VFK Kinderflohmarkt"
+},
+"Klotener Night-Flohmarkt Juli 2027": {
+"e": "Klotener Night-Flohmarkt July 2027",
+"p": "Klotener Night-Flohmarkt Juli 2027"
+},
 "Klotener Weihnachtsmarkt 2026": {
 "e": "Kloten Christmas Market 2026",
 "p": "Klotener Weihnachtsmarkt 2026"
@@ -4594,6 +4650,10 @@
 "Krabbelturnen": {
 "e": "Gymnasiums",
 "p": "Krabbelturnen"
+},
+"Krabblgruppe": {
+"e": "Crab group",
+"p": "Krabblgruppe"
 },
 "Kraftwerk-Museum mit betriebsfähiger Jonval-Turbine (1898) und Francis-Turbine": {
 "e": "Power plant museum with operational Jonval turbine (1898) and Francis turbine",
@@ -5435,6 +5495,10 @@
 "e": "Open gym Playgrounds",
 "p": "Offene Turnhalle Playgrounds"
 },
+"Offene Weihnachten Seen (für Angemeldete)": {
+"e": "Open Christmas Lakes (for registered persons)",
+"p": "Offene Weihnachten Seen (für Angemeldete)"
+},
 "Offener Quartierraum Bäckeranlage": {
 "e": "Open quarter area bakery plant",
 "p": "Offener Quartierraum Bäckeranlage"
@@ -5478,6 +5542,10 @@
 "Offenes Singen zu Samichlaus, Advent und Weihnachten": {
 "e": "Open singing to Saint Nicholas, Advent and Christmas",
 "p": "Offenes Singen zu Sankt Nikolaus, Advent und Weihnachten"
+},
+"Offenes Weihnachtsessen Ref. Kirche Mattenbach": {
+"e": "Open Christmas dinner Ref. Church Mattenbach",
+"p": "Offenes Weihnachtsessen Ref. Kirche Mattenbach"
 },
 "Oh Tannenbaum": {
 "e": "Oh fir tree",
@@ -5674,6 +5742,10 @@
 "Polysportcamp Hinwil": {
 "e": "Polysportcamp Hinwil",
 "p": "Polysportcamp Hinwil"
+},
+"Ponynachmittage für Kinder": {
+"e": "Pony afternoons for children",
+"p": "Ponynachmittage für Kinder"
 },
 "Popcorn Kino": {
 "e": "Popcorn Cinema",
@@ -6303,6 +6375,10 @@
 "e": "Thick shit and two wolves",
 "p": "Siebe Geisse und zwei Wölf"
 },
+"Silvester im Casinotheater «Forever Young»": {
+"e": "New Year's Eve at the Casino Theater «Forever Young»",
+"p": "Silvester im Casinotheater «Forever Young»"
+},
 "Silvesterzauber": {
 "e": "New Year's Spell",
 "p": "Silvesterzauber"
@@ -6599,6 +6675,10 @@
 "e": "Strong Parents – Strong Children®: Communication",
 "p": "Starke Eltern – Starke Kinder®: Kommunikation"
 },
+"Starke Eltern – Starke Kinder®: Resilienz": {
+"e": "Strong Parents – Strong Children®: Resilience",
+"p": "Starke Eltern – Starke Kinder®: Resilienz"
+},
 "Starke Eltern-Starke Kinder - GZ Oerlikon": {
 "e": "Strong Parents Strong Children - GZ Oerlikon",
 "p": "Starke Eltern-Starke Kinder - GZ Oerlikon"
@@ -6707,6 +6787,10 @@
 "e": "Sunntigsfiir",
 "p": "Sunntigsfiir"
 },
+"Swiss Allstar Basketball Camp: Tagescamp Affoltern am Albis": {
+"e": "Swiss Allstar Basketball Camp: Day Camp Affoltern at the Albis",
+"p": "Swiss Allstar Basketball Camp: Tagescamp Affoltern am Albis"
+},
 "Südöstlich des Bäntales auf steilem, bewaldetem Burghügel spärliche Mauerreste erkennbar. Sitz der Schad, einem Zweig der Familie von Liebenberg (12. Jh.). (Quelle: Burgenverein.ch)": {
 "e": "South-east of the Bäntal on steep, wooded castle hills sparse remains of the wall. Seat of the Schad, a branch of the Liebenberg family (12th century). (Source: Burgenverein.ch)",
 "p": "Südöstlich des Bäntales auf steilem, bewaldetem Burghügel spärliche Mauerreste erkennbar. Sitz der Schad, einem Zweig der Familie von Liebenberg (12. Jh.). (Quelle: Burgenverein.ch)"
@@ -6771,6 +6855,10 @@
 "e": "Technorama is the only science centre in Switzerland and allows visitors to experience hundreds of phenomena from nature and technology. Visitors can experience and manipulate natural phenomena with a",
 "p": "Technorama is the only science centre in Switzerland and allows visitors to experience hundreds of phenomena from nature and technology. Visitors can experience and manipulate natural phenomena with a"
 },
+"Technorama ist heute offen": {
+"e": "Technorama is open today",
+"p": "Technorama ist heute offen"
+},
 "Teen-Treff": {
 "e": "Teen-Treff",
 "p": "Teen-Treff"
@@ -6794,6 +6882,10 @@
 "The Singing Christmas Tree und «Wiehnachtsmärt»": {
 "e": "The Singing Christmas Tree and «Wiehnachtsmärt»",
 "p": "The Singing Christmas Tree und «Wiehnachtsmärt»"
+},
+"Theater im Casinotheater «Forever Young»": {
+"e": "Theatre in the Casino Theatre «Forever Young»",
+"p": "Theater im Casinotheater «Forever Young»"
 },
 "Theater mit dem Kater": {
 "e": "Theatre with the hangover",
@@ -7219,6 +7311,10 @@
 "e": "Christmas celebration 65+",
 "p": "Weihnachtsfeier 65+"
 },
+"Weihnachtsfeier für KLEIN und gross am Heiligabend": {
+"e": "Christmas party for young and old on Christmas Eve",
+"p": "Weihnachtsfeier für Klein und gross am Heiligabend"
+},
 "Weihnachtsfeier für Klein und Gross": {
 "e": "Christmas party for young and old",
 "p": "Weihnachtsfeier für Klein und Gross"
@@ -7354,6 +7450,10 @@
 "Weihnachtsmenü im Zunfthaus zur Zimmerleuten": {
 "e": "Christmas menu in the guild house for carpenters",
 "p": "Weihnachtsmenü im Zunfthaus zur Zimmerleuten"
+},
+"Weihnachtsmusical": {
+"e": "Christmas musical",
+"p": "Weihnachtsmusical"
 },
 "Weihnachtsmusical der Memory-Kinder": {
 "e": "Christmas musical of memory children",
@@ -7534,6 +7634,10 @@
 "Winterzauber": {
 "e": "Winter magic",
 "p": "Winterzauber"
+},
+"Winterzauber (verschoben) - GZ Grünau": {
+"e": "Winter magic (distinct) - GZ Grünau",
+"p": "Winterzauber (verschoben) - GZ Grünau"
 },
 "Winterzauber - GZ Grünau": {
 "e": "Winter magic - GZ Grünau",
@@ -7871,6 +7975,10 @@
 "e": "miam concerts for children between 0 and 6 years",
 "p": "miam-Konzerte für Kinder zwischen 0 und 6 Jahren"
 },
+"mitenand sunntig in Uetikon": {
+"e": "Mitenand sunny in Uetikon",
+"p": "mitenand sunntig in Uetikon"
+},
 "nach Vereinbarung": {
 "e": "by agreement",
 "p": "nach Vereinbarung"
@@ -7890,6 +7998,10 @@
 "offenes Adventssingen für alle": {
 "e": "open Advent singing for all",
 "p": "offenes Adventssingen für alle"
+},
+"offizieller Schnuppertag Babyschwimmen mit AquaKidz": {
+"e": "official taster day baby swimming with AquaKidz",
+"p": "offizieller Schnuppertag Babyschwimmen mit AquaKidz"
 },
 "regulär geschlossen, zweimal pro Jahr Tag der offenen Tür": {
 "e": "regular closed, twice a year open door day",
@@ -8034,6 +8146,10 @@
 "Ökum. Suppentag mit Martin Burkart und Tobias Günter": {
 "e": "Ecum. Soup Day with Martin Burkart and Tobias Günter",
 "p": "Ökum. Suppentag mit Martin Burkart und Tobias Günter"
+},
+"Ökum. Suppentag mit Martin Burkart und Tobias Günter unter": {
+"e": "Ecum. Soup Day with Martin Burkart and Tobias Günter under",
+"p": "Ökum. Suppentag mit Martin Burkart und Tobias Günter unter"
 },
 "Ökumenische Weihnachtsfeier für alle": {
 "e": "Ecumenical Christmas celebration for all",
