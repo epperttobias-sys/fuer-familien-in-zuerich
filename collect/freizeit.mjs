@@ -50,7 +50,7 @@ for (const e of data.elements) {
   const key = (n || k[0]).toLowerCase().replace(/\W+/g, "") + b.name; if (seen.has(key)) continue; seen.add(key);
   // gleiche Anlage zweimal eingetragen (z. B. Halle und Aussenfeld, Bad mit zwei Namen): zusammenlegen
   const M = 111320, near = out.find(o => o.g === codeOf[b.name] && (o.k.includes(k[0]) || (k[0] !== "schlitteln" && o.k[0] !== "schlitteln" && o.k[0] !== "rollsport" && k[0] !== "rollsport" && (k[0] === "eis") === (o.k[0] === "eis"))) && Math.hypot((o.lat - c.lat) * M, (o.lon - c.lon) * M * 0.68) < 250);
-  if (near) { near.k = [...new Set([...near.k, ...k])].sort((a, b) => a === "hallenbad" ? -1 : b === "hallenbad" ? 1 : 0); if (n.length > near.n.length && !/^(aussenfeld|hirslen)$/i.test(n)) near.n = n; for (const f of ["w", "oh"]) if (!near[f]) near[f] = t[f === "w" ? "website" : "opening_hours"] || t["contact:website"] || ""; continue; }
+  if (near) { near.k = [...new Set([...near.k, ...k])].sort((a, b) => a === "hallenbad" ? -1 : b === "hallenbad" ? 1 : 0); if (n.length > near.n.length && !/^(aussenfeld|hirslen)$/i.test(n)) near.n = n; if (!near.w) near.w = t.website || t["contact:website"] || ""; if (!near.oh) near.oh = t.opening_hours || ""; continue; }
   out.push({ n: n || "Schlittelweg", k, g: codeOf[b.name], gn: b.name, lat: +c.lat.toFixed(5), lon: +c.lon.toFixed(5),
     w: t.website || t["contact:website"] || t.url || "", oh: t.opening_hours || "", in: t.indoor === "yes" || HALLE.test(n) ? 1 : 0,
     op: t.operator || "", sp: t.sport || "", le: t.leisure || t.amenity || (t["piste:type"] ? "sled" : ""), sea: t.seasonal || "", len: t["piste:difficulty"] || "" });
