@@ -6,7 +6,7 @@ const names = Object.values(G).map(g => g.name);
 const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\\\$&");
 const re = `^(${names.map(esc).join("|")})( \\\\(ZH\\\\))?$`;
 const BB = "(47.15,8.35,47.70,9.00)";
-const q = `[out:json][timeout:180];(nwr["leisure"="playground"]${BB};);out center tags;` +
+const q = `[out:json][timeout:240];(nwr["leisure"="playground"]${BB};);out geom tags;node["playground"]${BB};out;` +
   `rel["boundary"="administrative"]["admin_level"="8"]["name"~"${re}"]${BB};out geom;`;
 const hosts = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter", "https://overpass.kumi.systems/api/interpreter"];
 async function ask(q) {
@@ -30,16 +30,30 @@ for (const e of data.elements) if (e.type === "relation" && e.tags && e.tags.bou
 // Punkt-in-Polygon über einzelne Wege (Strahl-Methode, Segmente müssen nicht verbunden sein)
 const cross = (x, y, lines) => { let c = 0; for (const L of lines) for (let i = 1; i < L.length; i++) { const [x1, y1] = L[i - 1], [x2, y2] = L[i]; if ((y1 > y) !== (y2 > y) && x < (x2 - x1) * (y - y1) / (y2 - y1) + x1) c++; } return c; };
 const out = {}; names.forEach(n => out[n] = []);
+// Fläche (m²) und Spielgeräte (eigene Punkte in OpenStreetMap) je Spielplatz
+const Mq = 111320, mxq = la => Mq * Math.cos(la * Math.PI / 180);
+const areaOf = r => { if (r.length < 3) return 0; let s = 0; const la = r[0][1]; for (let i = 0; i < r.length; i++) { const [x1, y1] = r[i], [x2, y2] = r[(i + 1) % r.length]; s += (x1 * mxq(la)) * (y2 * Mq) - (x2 * mxq(la)) * (y1 * Mq); } return Math.abs(s / 2); };
+const insideR = (x, y, r) => { let c = 0; for (let i = 0, k = r.length - 1; i < r.length; k = i++) { const [x1, y1] = r[i], [x2, y2] = r[k]; if ((y1 > y) !== (y2 > y) && x < (x2 - x1) * (y - y1) / (y2 - y1) + x1) c++; } return c % 2 === 1; };
+const EQ = data.elements.filter(e => e.type === "node" && e.tags && e.tags.playground && e.tags.leisure !== "playground");
+const eqGrid = {}; for (const q of EQ) { const k = Math.floor(q.lat * 200) + ":" + Math.floor(q.lon * 200); (eqGrid[k] = eqGrid[k] || []).push(q); }
+const eqNear = (la, lo) => { const a = Math.floor(la * 200), b = Math.floor(lo * 200), r = []; for (let i = -1; i <= 1; i++) for (let j = -1; j <= 1; j++) r.push(...(eqGrid[(a + i) + ":" + (b + j)] || [])); return r; };
+console.log("spielgeräte-punkte:", EQ.length);
 for (const e of data.elements) {
   if (e.tags && e.tags.boundary === "administrative") continue;
-  const t = e.tags || {}, c = e.center || e; if (c.lat == null) continue;
+  const t = e.tags || {}; if (t.leisure !== "playground") continue;
+  const rings = e.type === "way" && e.geometry ? [e.geometry.map(p => [p.lon, p.lat])] : e.type === "relation" ? (e.members || []).filter(m => m.role !== "inner" && m.geometry).map(m => m.geometry.map(p => [p.lon, p.lat])) : [];
+  const pts = rings.flat(), c = e.type === "node" ? e : pts.length ? { lat: pts.reduce((s, p) => s + p[1], 0) / pts.length, lon: pts.reduce((s, p) => s + p[0], 0) / pts.length } : {}; if (c.lat == null) continue;
   if (["private", "no", "customers"].includes(t.access)) continue;
   const g = bounds.find(b => (cross(c.lon, c.lat, b.segs) + cross(c.lon, c.lat, b.inner)) % 2 === 1); if (!g || !out[g.name]) continue;
   const feat = Object.keys(t).filter(k => k.startsWith("playground:") && t[k] !== "no").map(k => k.slice(11));
   if (t.playground) feat.push(...t.playground.split(";"));
+  const area = rings.reduce((s, r) => s + areaOf(r), 0), inEq = rings.length ? eqNear(c.lat, c.lon).filter(q => rings.some(r => insideR(q.lon, q.lat, r))) : [];
+  for (const q of inEq) feat.push(...q.tags.playground.split(";"));
   out[g.name].push({ id: e.type[0] + e.id, n: t.name || "", lat: +c.lat.toFixed(5), lon: +c.lon.toFixed(5),
     min: t.min_age || "", max: t.max_age || "", rs: t.wheelchair === "yes" ? 1 : 0, f: feat, desc: t.description || "",
-    sh: t.shade === "yes" || t.covered === "yes" ? 1 : 0, dw: t.drinking_water === "yes" ? 1 : 0, oh: t.opening_hours || "", op: t.operator || "" });
+    sh: t.shade === "yes" || t.covered === "yes" ? 1 : 0, dw: t.drinking_water === "yes" ? 1 : 0, oh: t.opening_hours || "", op: t.operator || "",
+    ...(area ? { a: Math.round(area / 10) * 10 } : {}), ...(inEq.length ? { ng: inEq.length } : {}) });
+  const last = out[g.name][out[g.name].length - 1]; last.f = [...new Set(last.f)];
 }
 // Umgebung aus OpenStreetMap: nächste Strasse, Trinkbrunnen, Bäume, Schulgelände (echte Einträge, keine Schätzung)
 const all = Object.values(out).flat(), byId = Object.fromEntries(all.map(p => [p.id, p]));
