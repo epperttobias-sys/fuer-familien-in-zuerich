@@ -25,8 +25,9 @@ for (const e of data.elements) if (e.type === "relation" && e.tags && e.tags.bou
 }
 const cross = (x, y, lines) => { let c = 0; for (const L of lines) for (let i = 1; i < L.length; i++) { const [x1, y1] = L[i - 1], [x2, y2] = L[i]; if ((y1 > y) !== (y2 > y) && x < (x2 - x1) * (y - y1) / (y2 - y1) + x1) c++; } return c; };
 const codeOf = Object.fromEntries(Object.entries(G).map(([c, g]) => [g.name, c]));
-const HALLE = /hallenbad|hallen-|hallenschwimm|indoor|wellness|therme/i, FREI = /freibad|strandbad|seebad|flussbad|badi\b|badeanstalt|sommerbad|schwimmbad|gartenbad|weiherbad|badeplatz|frauenbad|männerbad|seeanlage/i;
-const SKIP = /lehrschwimm|schulschwimm|therapie|hotel|fitness|physio|reha|spital|klinik|privat/i;
+const HALLE = /hallenbad|hallen-|hallenschwimm|indoor|wärmebad/i, FREI = /freibad|strandbad|seebad|flussbad|badi\b|badeanstalt|sommerbad|schwimmbad|gartenbad|weiherbad|badeplatz|badestelle|badesee|seeanlage|naturbad|weiher|strand|see\b|bad\b/i;
+const SKIP = /lehrschwimm|schulschwimm|therapie|hotel|fitness|physio|reha|spital|klinik|privat|hammam|\bspa\b|thermal|sauna|wellness|frauenbad|männerbad|turnhalle|^keen$/i;
+const ROLL = /bmx|skateboard|roller_skating|kick_scooter|cycling/;
 const out = [], seen = new Set();
 for (const e of data.elements) {
   const t = e.tags || {}; if (t.boundary === "administrative") continue;
@@ -36,16 +37,21 @@ for (const e of data.elements) {
   let k = [];
   if (t["piste:type"] === "sled") k = ["schlitteln"];
   else if (t.leisure === "ice_rink" || /ice_skating/.test(t.sport || "")) k = ["eis"];
+  else if (ROLL.test(t.sport || "") || /pumptrack|skatepark|rollsport/i.test(n)) k = ["rollsport"];
+  else if (!/swimming/.test(t.sport || "") && !["water_park", "swimming_area", "public_bath", "beach_resort"].includes(t.leisure || t.amenity)) continue;
   else {
     const indoor = t.indoor === "yes" || t.covered === "yes" || HALLE.test(n), outdoor = t.leisure === "swimming_area" || t.amenity === "public_bath" || FREI.test(n);
     if (indoor) k.push("hallenbad"); if (outdoor && !HALLE.test(n)) k.push("freibad"); if (/hallen.*frei|frei.*hallen/i.test(n)) k = ["hallenbad", "freibad"];
-    if (!k.length) { if (!n) continue; k = [t.leisure === "water_park" ? "freibad" : "hallenbad"]; }
+    if (!k.length) { if (!n) continue; k = ["hallenbad"]; }
   }
   if (!n && k[0] !== "schlitteln") continue;
   if (k[0] === "eis" && !n && !t.website) continue;
   const b = bounds.find(b => (cross(c.lon, c.lat, b.segs) + cross(c.lon, c.lat, b.inner)) % 2 === 1); if (!b || !codeOf[b.name]) continue;
   const key = (n || k[0]).toLowerCase().replace(/\W+/g, "") + b.name; if (seen.has(key)) continue; seen.add(key);
-  out.push({ n: n || "Schlittelweg", k, g: codeOf[b.name], lat: +c.lat.toFixed(5), lon: +c.lon.toFixed(5),
+  // gleiche Anlage zweimal eingetragen (z. B. Halle und Aussenfeld, Bad mit zwei Namen): zusammenlegen
+  const M = 111320, near = out.find(o => o.g === codeOf[b.name] && (o.k.includes(k[0]) || (k[0] !== "schlitteln" && o.k[0] !== "schlitteln" && o.k[0] !== "rollsport" && k[0] !== "rollsport" && (k[0] === "eis") === (o.k[0] === "eis"))) && Math.hypot((o.lat - c.lat) * M, (o.lon - c.lon) * M * 0.68) < 250);
+  if (near) { near.k = [...new Set([...near.k, ...k])].sort((a, b) => a === "hallenbad" ? -1 : b === "hallenbad" ? 1 : 0); if (n.length > near.n.length && !/^(aussenfeld|hirslen)$/i.test(n)) near.n = n; for (const f of ["w", "oh"]) if (!near[f]) near[f] = t[f === "w" ? "website" : "opening_hours"] || t["contact:website"] || ""; continue; }
+  out.push({ n: n || "Schlittelweg", k, g: codeOf[b.name], gn: b.name, lat: +c.lat.toFixed(5), lon: +c.lon.toFixed(5),
     w: t.website || t["contact:website"] || t.url || "", oh: t.opening_hours || "", in: t.indoor === "yes" || HALLE.test(n) ? 1 : 0,
     op: t.operator || "", sp: t.sport || "", le: t.leisure || t.amenity || (t["piste:type"] ? "sled" : ""), sea: t.seasonal || "", len: t["piste:difficulty"] || "" });
 }
