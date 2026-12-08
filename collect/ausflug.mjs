@@ -16,7 +16,7 @@ const q = `[out:json][timeout:240];(` +
   `nwr["animal_keeping"]["name"]["access"!="private"]${BB};nwr["farm"="petting_zoo"]${BB};` +
   `nwr["leisure"="firepit"]["name"]${BB};nwr["amenity"="bbq"]["name"]${BB};` +
   `nwr["leisure"~"^(bowling_alley|indoor_play)$"]["name"]${BB};nwr["leisure"="playground"]["indoor"="yes"]["name"]${BB};` +
-  `rel["route"~"^(hiking|foot)$"]["name"~"märli|märchen|erlebnis|barfuss|themenweg|lehrpfad|sagen|zwerg|wichtel|planeten|naturpfad|waldpfad|kinderweg|familienweg|hörpfad|rätsel|entdecker",i]${BB};` +
+  `rel["route"~"^(hiking|foot)$"]["name"~"märli|märchen|erlebnis|barfuss|themenweg|lehrpfad|sagen|zwergenweg|wichtel|planeten|naturpfad|waldpfad|kinderweg|familienweg|hörpfad|rätsel|entdecker",i]${BB};` +
   `nwr["highway"~"^(path|footway|track)$"]["name"~"barfuss|erlebnispfad|märliweg|walderlebnis",i]${BB};` +
   `);out center tags;rel["boundary"="administrative"]["admin_level"="8"]["name"~"${re}"]${BB};out geom;`;
 const hosts = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter", "https://overpass.kumi.systems/api/interpreter"];
@@ -32,9 +32,9 @@ for (const e of data.elements) if (e.type === "relation" && e.tags && e.tags.bou
   bounds.push({ name: e.tags.name.replace(/ \(ZH\)$/, ""), segs: (e.members || []).filter(m => m.type === "way" && m.geometry).map(m => m.geometry.map(p => [p.lon, p.lat])) });
 const cross = (x, y, lines) => { let c = 0; for (const L of lines) for (let i = 1; i < L.length; i++) { const [x1, y1] = L[i - 1], [x2, y2] = L[i]; if ((y1 > y) !== (y2 > y) && x < (x2 - x1) * (y - y1) / (y2 - y1) + x1) c++; } return c; };
 const SKIP = /^(ente|gans|huhn|hahn|pfau|ziege|esel|schaf|kuh|pferd)$|triebwagen|güterwagen|personenwagen|lokomotive|friedhof|denkmal|gedenk|grab|wegkreuz|bildstock|brunnen$|kapelle|kirche|parkplatz|bushaltestelle|haltestelle|hotel|restaurant|tankstelle|swisscom|antenne|funkturm|sendeturm|wasserturm|hochspannung|stall\b|schützenhaus/i;
-const WEG = /märli|märchen|erlebnis(weg|pfad)|barfuss|themenweg|lehrpfad|sagenweg|zwerg|wichtel|planetenweg|naturpfad|waldpfad|kinderweg|familienweg|hörpfad|rätselweg|entdeckerweg/i;
+const WEG = /märli|märchen|erlebnis(weg|pfad)|barfuss|themenweg|lehrpfad|sagenweg|zwergenweg|wichtel|planetenweg|naturpfad|waldpfad|kinderweg|familienweg|hörpfad|rätselweg|entdeckerweg/i;
 function kind(t) {
-  if (t.route || t.highway) return "weg";
+  if (t.route || t.highway) return /bahn|zug|velo|bike/i.test(t.name || "") ? null : "weg";
   if (t.leisure === "bowling_alley" || t.leisure === "indoor_play" || t.leisure === "trampoline_park" || (t.leisure === "playground" && t.indoor === "yes")) return "indoor";
   if (t.tourism === "attraction" && WEG.test(t.name || "")) return "weg";
   if (t.man_made === "tower") return "aussicht";
@@ -68,7 +68,7 @@ const nz = s => s.toLowerCase().replace(/[^a-z0-9äöü]/g, "");
 for (const m of extra) {
   const g = code[m.gn]; if (!g) { console.log("extra: Gemeinde unbekannt", m.gn); continue; }
   const hit = m.merge ? out.find(z => z.g === g && (nz(z.n) === nz(m.merge) || nz(z.n).includes(nz(m.merge)))) : null;
-  if (hit) { Object.assign(hit, { t: m.t, q: m.q || "", ok: 1 }); if (m.k) hit.k = m.k; if (m.w) hit.w = m.w; if (m.fee != null) hit.fee = m.fee; if (m.gk) hit.gk = 1; if (m.in != null) hit.in = m.in; console.log("extra ergänzt:", hit.n); continue; }
+  if (hit) { Object.assign(hit, { n: m.n, t: m.t, q: m.q || "", ok: 1 }); if (m.k) hit.k = m.k; if (m.w) hit.w = m.w; if (m.fee != null) hit.fee = m.fee; if (m.gk) hit.gk = 1; if (m.in != null) hit.in = m.in; console.log("extra ergänzt:", hit.n); continue; }
   if (m.merge) { console.log("extra: nicht gefunden zum Ergänzen", m.merge, m.gn); }
   if (m.lat == null && m.ort) { try { const r = await fetch("https://api3.geo.admin.ch/rest/services/api/SearchServer?type=locations&sr=4326&limit=1&searchText=" + encodeURIComponent(m.ort), { headers: { "User-Agent": "Familienagenda/1.0" } });
     const j = await r.json(); const a = j.results && j.results[0] && j.results[0].attrs; if (a) { m.lat = +a.lat.toFixed(5); m.lon = +a.lon.toFixed(5); } console.log("geo", m.n, "->", a ? a.label.replace(/<[^>]+>/g, "") : "nicht gefunden"); } catch (e) { console.log("geo fehler", m.n); } }
