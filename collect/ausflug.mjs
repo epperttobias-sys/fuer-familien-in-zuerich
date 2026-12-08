@@ -15,6 +15,9 @@ const q = `[out:json][timeout:240];(` +
   `nwr["leisure"="sports_centre"]["sport"~"climbing|bouldering"]["name"]${BB};` +
   `nwr["animal_keeping"]["name"]["access"!="private"]${BB};nwr["farm"="petting_zoo"]${BB};` +
   `nwr["leisure"="firepit"]["name"]${BB};nwr["amenity"="bbq"]["name"]${BB};` +
+  `nwr["leisure"~"^(bowling_alley|indoor_play)$"]["name"]${BB};nwr["leisure"="playground"]["indoor"="yes"]["name"]${BB};` +
+  `rel["route"~"^(hiking|foot)$"]["name"~"märli|märchen|erlebnis|barfuss|themenweg|lehrpfad|sagen|zwerg|wichtel|planeten|naturpfad|waldpfad|kinderweg|familienweg|hörpfad|rätsel|entdecker",i]${BB};` +
+  `nwr["highway"~"^(path|footway|track)$"]["name"~"barfuss|erlebnispfad|märliweg|walderlebnis",i]${BB};` +
   `);out center tags;rel["boundary"="administrative"]["admin_level"="8"]["name"~"${re}"]${BB};out geom;`;
 const hosts = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter", "https://overpass.kumi.systems/api/interpreter"];
 let data;
@@ -29,7 +32,11 @@ for (const e of data.elements) if (e.type === "relation" && e.tags && e.tags.bou
   bounds.push({ name: e.tags.name.replace(/ \(ZH\)$/, ""), segs: (e.members || []).filter(m => m.type === "way" && m.geometry).map(m => m.geometry.map(p => [p.lon, p.lat])) });
 const cross = (x, y, lines) => { let c = 0; for (const L of lines) for (let i = 1; i < L.length; i++) { const [x1, y1] = L[i - 1], [x2, y2] = L[i]; if ((y1 > y) !== (y2 > y) && x < (x2 - x1) * (y - y1) / (y2 - y1) + x1) c++; } return c; };
 const SKIP = /^(ente|gans|huhn|hahn|pfau|ziege|esel|schaf|kuh|pferd)$|triebwagen|güterwagen|personenwagen|lokomotive|friedhof|denkmal|gedenk|grab|wegkreuz|bildstock|brunnen$|kapelle|kirche|parkplatz|bushaltestelle|haltestelle|hotel|restaurant|tankstelle|swisscom|antenne|funkturm|sendeturm|wasserturm|hochspannung|stall\b|schützenhaus/i;
+const WEG = /märli|märchen|erlebnis(weg|pfad)|barfuss|themenweg|lehrpfad|sagenweg|zwerg|wichtel|planetenweg|naturpfad|waldpfad|kinderweg|familienweg|hörpfad|rätselweg|entdeckerweg/i;
 function kind(t) {
+  if (t.route || t.highway) return "weg";
+  if (t.leisure === "bowling_alley" || t.leisure === "indoor_play" || t.leisure === "trampoline_park" || (t.leisure === "playground" && t.indoor === "yes")) return "indoor";
+  if (t.tourism === "attraction" && WEG.test(t.name || "")) return "weg";
   if (t.man_made === "tower") return "aussicht";
   if (t.tourism === "zoo" || t.tourism === "aquarium" || t.farm === "petting_zoo" || (t.animal_keeping && /tier|zoo|alpaka|lama|esel|ponny|pony|streichel|wildpark|vogel/i.test(t.name || ""))) return "tiere";
   if (t.tourism === "museum") return "museum";
@@ -40,7 +47,7 @@ function kind(t) {
   if (t.tourism === "attraction") return "sehens";
   return null;
 }
-const INDOOR = new Set(["museum"]);
+const INDOOR = new Set(["museum", "indoor"]);
 const out = []; const seen = new Set();
 for (const e of data.elements) {
   if (e.type === "relation" && e.tags && e.tags.boundary === "administrative") continue;
@@ -49,11 +56,24 @@ for (const e of data.elements) {
   if (["private", "no"].includes(t.access)) continue;
   const k = kind(t); if (!k) continue;
   const b = bounds.find(b => cross(c.lon, c.lat, b.segs) % 2 === 1); if (!b || !code[b.name]) continue;
-  const key = name + b.name; if (seen.has(key)) continue; seen.add(key);
+  const key = name.toLowerCase().replace(/\W+/g, "") + b.name; if (seen.has(key)) continue; seen.add(key);
   const wp = t.wikipedia && /^de:/.test(t.wikipedia) ? "https://de.wikipedia.org/wiki/" + encodeURIComponent(t.wikipedia.slice(3).replace(/ /g, "_")) : "";
   const indoor = INDOOR.has(k) || t.indoor === "yes" || t.leisure === "trampoline_park" || t.leisure === "amusement_arcade" || t.leisure === "sports_centre" || t.leisure === "ice_rink" ? 1 : 0;
   out.push({ g: code[b.name], k, n: name, lat: +c.lat.toFixed(5), lon: +c.lon.toFixed(5), d: (t.description || "").slice(0, 200),
     w: t.website || t["contact:website"] || t.url || "", _wd: wdTags(t), wp, oh: t.opening_hours || "", in: indoor, fee: t.fee === "no" ? 0 : t.fee === "yes" ? 1 : null });
+}
+// Von Hand recherchierte Ziele mit Quelle (collect/ausflug-extra.json): ergänzen einen gleichnamigen Eintrag oder kommen neu dazu
+let extra = []; try { extra = JSON.parse(readFileSync("collect/ausflug-extra.json", "utf8")); } catch (e) {}
+const nz = s => s.toLowerCase().replace(/[^a-z0-9äöü]/g, "");
+for (const m of extra) {
+  const g = code[m.gn]; if (!g) { console.log("extra: Gemeinde unbekannt", m.gn); continue; }
+  const hit = m.merge ? out.find(z => z.g === g && (nz(z.n) === nz(m.merge) || nz(z.n).includes(nz(m.merge)))) : null;
+  if (hit) { Object.assign(hit, { t: m.t, q: m.q || "", ok: 1 }); if (m.k) hit.k = m.k; if (m.w) hit.w = m.w; if (m.fee != null) hit.fee = m.fee; if (m.gk) hit.gk = 1; if (m.in != null) hit.in = m.in; console.log("extra ergänzt:", hit.n); continue; }
+  if (m.merge) { console.log("extra: nicht gefunden zum Ergänzen", m.merge, m.gn); }
+  if (m.lat == null && m.ort) { try { const r = await fetch("https://api3.geo.admin.ch/rest/services/api/SearchServer?type=locations&sr=4326&limit=1&searchText=" + encodeURIComponent(m.ort), { headers: { "User-Agent": "Familienagenda/1.0" } });
+    const j = await r.json(); const a = j.results && j.results[0] && j.results[0].attrs; if (a) { m.lat = +a.lat.toFixed(5); m.lon = +a.lon.toFixed(5); } console.log("geo", m.n, "->", a ? a.label.replace(/<[^>]+>/g, "") : "nicht gefunden"); } catch (e) { console.log("geo fehler", m.n); } }
+  if (m.lat == null) continue;
+  out.push({ g, k: m.k, n: m.n, lat: m.lat, lon: m.lon, d: "", w: m.w || "", wp: "", oh: "", in: m.in || 0, fee: m.fee ?? null, t: m.t, q: m.q || "", ok: 1, ...(m.gk ? { gk: 1 } : {}), ...(m.sz ? { sz: m.sz } : {}) });
 }
 out.sort((a, b) => a.k.localeCompare(b.k) || a.n.localeCompare(b.n, "de"));
 const cnt = {}; out.forEach(x => cnt[x.k] = (cnt[x.k] || 0) + 1);
