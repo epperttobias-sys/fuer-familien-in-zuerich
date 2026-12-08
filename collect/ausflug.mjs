@@ -34,7 +34,7 @@ const cross = (x, y, lines) => { let c = 0; for (const L of lines) for (let i = 
 const SKIP = /^(ente|gans|huhn|hahn|pfau|ziege|esel|schaf|kuh|pferd)$|triebwagen|güterwagen|personenwagen|lokomotive|friedhof|denkmal|gedenk|grab|wegkreuz|bildstock|brunnen$|kapelle|kirche|parkplatz|bushaltestelle|haltestelle|hotel|restaurant|tankstelle|swisscom|antenne|funkturm|sendeturm|wasserturm|hochspannung|stall\b|schützenhaus/i;
 const WEG = /märli|märchen|erlebnis(weg|pfad)|barfuss|themenweg|lehrpfad|sagenweg|zwergenweg|wichtel|planetenweg|naturpfad|waldpfad|kinderweg|familienweg|hörpfad|rätselweg|entdeckerweg/i;
 function kind(t) {
-  if (t.route || t.highway) return /bahn|zug|velo|bike/i.test(t.name || "") ? null : "weg";
+  if (t.route || t.highway) return /bahn|zug|velo|bike|dvzo|=>/i.test(t.name || "") ? null : "weg";
   if (t.leisure === "bowling_alley" || t.leisure === "indoor_play" || t.leisure === "trampoline_park" || (t.leisure === "playground" && t.indoor === "yes")) return "indoor";
   if (t.tourism === "attraction" && WEG.test(t.name || "")) return "weg";
   if (t.man_made === "tower") return "aussicht";

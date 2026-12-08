@@ -433,6 +433,11 @@ footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padd
 .ha-mk .l svg{width:20px;height:20px;fill:#e0245e;stroke:#e0245e}
 .ha-mk b{font:800 2rem/1 var(--display);margin-top:auto}.ha-mk .s{font-size:.8rem;font-weight:700;color:var(--muted)}
 .ha-mk:hover,.ha-we:hover{transform:translateY(-1px)}.ha-mk,.ha-we{transition:transform .15s}
+.ha-quick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.ha-q{display:flex;align-items:center;gap:10px;background:var(--surface);color:var(--ink);border-radius:18px;padding:12px;text-decoration:none;box-shadow:0 1px 6px rgba(13,35,64,.07);min-height:56px}
+.ha-q .i{flex:none;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-size:1.25rem;background:var(--soft)}
+.ha-q .t{display:flex;flex-direction:column;min-width:0}.ha-q b{font-size:.95rem;font-weight:800}.ha-q small{font-size:.76rem;color:var(--muted)}
+.ha-q.hot{background:var(--accent);color:var(--accent-ink);box-shadow:0 6px 16px rgba(10,92,184,.25)}.ha-q.hot small{color:inherit;opacity:.85}.ha-q.hot .i{background:rgba(255,255,255,.2)}
 .ha-we{display:flex;align-items:center;gap:14px;background:var(--sun);color:var(--sun-ink);border-radius:20px;padding:14px 16px;text-decoration:none}
 .ha-we .i{flex:none;width:44px;height:44px;border-radius:14px;background:rgba(255,255,255,.55);display:grid;place-items:center}
 .ha-we svg{width:22px;height:22px}.ha-we .t{flex:1;display:flex;flex-direction:column}.ha-we .t b{font-size:1rem;font-weight:800}.ha-we .t small{font-size:.82rem;font-weight:600}
@@ -632,7 +637,7 @@ footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padd
   <section class="filters" aria-label="Filter Ausflugsziele">
     <div class="row"><b>Gemeinde</b><details class="dd" id="ag-dd"><summary id="ag-sum">Alle Gemeinden</summary><div class="dd-panel" id="ag-panel"><input type="search" class="dd-search" id="ag-search" placeholder="Gemeinde suchen" aria-label="Gemeinde suchen"><div class="dd-actions"><button type="button" id="ag-all">Alle</button><button type="button" id="ag-none">Keine</button></div></div></details></div>
     <div class="row"><b>Thema</b><details class="dd" id="ak-dd"><summary id="ak-sum">Alle Themen</summary><div class="dd-panel" id="ak-panel"><div class="dd-actions"><button type="button" id="ak-all">Alle Themen</button></div></div></details></div>
-    <div class="row"><b>Wetter</b><details class="dd" id="aw-dd"><summary id="aw-sum">Bei jedem Wetter</summary><div class="dd-panel" id="aw-panel"></div></details></div>
+    <div class="row"><b>Wetter und Preis</b><details class="dd" id="aw-dd"><summary id="aw-sum">Bei jedem Wetter</summary><div class="dd-panel" id="aw-panel"></div></details></div>
     <div class="row"><b>Sortieren</b><details class="dd" id="as-dd"><summary id="as-sum">Nach Thema</summary><div class="dd-panel" id="as-panel"></div></details></div>
   </section>
   <div class="near"><button type="button" id="au-near" class="nearbtn">📍 Nach Entfernung sortieren</button><p class="note" id="au-near-msg">Dein Standort bleibt auf deinem Gerät und wird nirgends gespeichert.</p></div>
@@ -1243,6 +1248,7 @@ const SPF={swing:"Schaukel",basketswing:"Nestschaukel",slide:"Rutschbahn",sandpi
     if(L.length){if(Fz.length)box.append(node("h2","bez","🛝 Spielplätze"));L.slice(0,200).forEach(p=>box.append(card(p)));if(L.length>200)box.append(node("p","note","Es werden die ersten 200 Spielplätze gezeigt."))}}
   render();
   GO.spiel=c=>{const F=x=>(window.GEMEINDEN||{})[x]||(window.FAMILIENAGENDA.gemeinden||{})[x];const L=[].concat(c).map(F).filter(g=>g&&D.gemeinden[g.name]).map(g=>g.name);selG=L.length?new Set(L):null;render()};
+  window.spielArt=k=>{art=k;render()};
   RESET.spiel=()=>{selG=null;selF=null;age="all";me=null;msg.parentNode.classList.remove("on");render()};
 })();
 function facts(p){const f=[];
@@ -1401,7 +1407,7 @@ famView("f",FAK.filter(([k])=>k!=="kita"),true,"familie","familie","facount","fa
   (V[c]||[]).filter(v=>v.k==="familie").forEach(v=>L.push({k:/ludothek/i.test(v.n)?"ludo":"spiel",n:v.n,w:v.w||"",u:v.u,a:v.o&&v.o!==(GM[c]||{}).name?v.o:""}));return L});
 famView("bt",[["kita","🧸 Kitas und Krippen"],["hort","🍽️ Horte, Mittagstische und Tagesstrukturen"],["kiga","🎒 Kindergärten"]],false,"betreuung","betreuung","bacount","bastand",
   (c,F)=>(F.gemeinden[c]||[]).filter(x=>x.k==="kita").map(x=>Object.assign({},x,{k:BKIND(x.n)})));
-const AKS=[["hof","🐄 Bauernhöfe und Hoftiere"],["beiz","🥨 Ausflugsbeizen mit Spielplatz"],["pflueck","🍓 Selber pflücken und Maislabyrinth"],["tiere","🦙 Tiere und Tierparks"],["museum","🏛️ Museen"],["erlebnis","🎢 Erlebnis, Klettern, Minigolf"],["burg","🏰 Burgen, Schlösser, Ruinen"],["aussicht","🌄 Aussichtspunkte und Türme"],["sehens","⭐ Sehenswürdigkeiten"],["feuer","🔥 Feuerstellen und Grillplätze"]];
+const AKS=[["hof","🐄 Bauernhöfe und Hoftiere"],["beiz","🥨 Ausflugsbeizen mit Spielplatz"],["pflueck","🍓 Selber pflücken und Maislabyrinth"],["tiere","🦙 Tiere und Tierparks"],["museum","🏛️ Museen"],["indoor","🤸 Indoor-Spielplätze, Trampolin, Bowling"],["erlebnis","🎢 Erlebnis, Klettern, Minigolf"],["weg","🥾 Erlebniswege und Märliwege"],["bahn","🚂 Bahn, Schiff und Seilbahn"],["burg","🏰 Burgen, Schlösser, Ruinen"],["aussicht","🌄 Aussichtspunkte und Türme"],["sehens","⭐ Sehenswürdigkeiten"],["feuer","🔥 Feuerstellen und Grillplätze"]];
 (function setupAusflug(){
   const A=window.AUSFLUG,box=document.getElementById("ausflug"),GM=Object.assign({},window.GEMEINDEN||{},(window.FAMILIENAGENDA&&window.FAMILIENAGENDA.gemeinden)||{});
   if(!A){box.append(node("p","empty","Die Ausflugsziele werden gerade gesammelt. Schau bald wieder vorbei."));return}
@@ -1413,6 +1419,8 @@ const AKS=[["hof","🐄 Bauernhöfe und Hoftiere"],["beiz","🥨 Ausflugsbeizen 
   const AW=window.AUSFLUG_WEB||{};A.ziele.forEach(z=>{if(!z.w){const u=AW[z.n+"|"+((GM[z.g]||{}).name||"")];if(u)z.w=u}});
   document.getElementById("tile-ausflug").textContent=A.ziele.length+" Ziele: Bauernhöfe, Ausflugsbeizen, Selberpflücken, Tierparks, Museen und mehr";
   const codes=Object.keys(GM).filter(c=>A.ziele.some(z=>z.g===c));let selG=null,selK=null,rain=false,me=null;
+  // Gratis: Eintritt frei laut Quelle oder OpenStreetMap, dazu Aussichtspunkte, Feuerstellen und Erlebniswege (ohne Eintritt), Gratis-Angebote (z. B. Kinder gratis)
+  const FREEK=new Set(["aussicht","feuer","weg"]);window.isFree=z=>z.fee===0||z.gk===1||(FREEK.has(z.k)&&z.fee!==1);
   const KL=Object.fromEntries(AKS);const lk=(t,u)=>{const a=node("a","",t);a.href=u;a.target="_blank";a.rel="noopener";return a};
   const gp=document.getElementById("ag-panel"),groups={};codes.forEach(c=>{const b=GM[c].bezirk||"Weitere";(groups[b]=groups[b]||[]).push(c)});
   const curG=()=>new Set(selG||codes),setG=set=>{selG=set.size===codes.length?null:set;render()};
@@ -1431,10 +1439,11 @@ const AKS=[["hof","🐄 Bauernhöfe und Hoftiere"],["beiz","🥨 Ausflugsbeizen 
     i.addEventListener("change",()=>{const s=new Set(selK||[]);i.checked?s.add(k):s.delete(k);selK=s.size&&s.size<AKS.length?s:null;render()});l.append(i,node("span","",t+" ("+A.ziele.filter(z=>z.k===k).length+")"));kp.append(l)});
   document.getElementById("ak-all").addEventListener("click",()=>{selK=null;render()});
   GO.ausflug=c=>{selG=new Set([].concat(c));selK=null;render()};
+  window.ausflugMode=(mode,g)=>{rain=mode==="rain"?true:mode==="free"?"free":false;selK=null;selG=g&&g.length?new Set(g):null;me=null;render()};
   RESET.ausflug=()=>{selG=null;selK=null;rain=false;me=null;document.querySelector("#view-ausflug .near").classList.remove("on");document.getElementById("au-near-msg").textContent="Dein Standort bleibt auf deinem Gerät und wird nirgends gespeichert.";render()};
   const wp=document.getElementById("aw-panel");
-  [["all","Bei jedem Wetter"],["rain","Auch bei Regen (drinnen)"]].forEach(([v,t])=>{const l=node("label"),i=document.createElement("input");i.type="radio";i.name="aw";i.id="aw-"+v;
-    i.addEventListener("change",()=>{rain=v==="rain";render();document.getElementById("aw-dd").open=false});l.append(i,node("span","",t));wp.append(l)});
+  [["all","Bei jedem Wetter"],["rain","Auch bei Regen (drinnen)"],["free","💸 Nur gratis"]].forEach(([v,t])=>{const l=node("label"),i=document.createElement("input");i.type="radio";i.name="aw";i.id="aw-"+v;
+    i.addEventListener("change",()=>{rain=v==="rain"?true:v==="free"?"free":false;render();document.getElementById("aw-dd").open=false});l.append(i,node("span","",t));wp.append(l)});
   const km=(a,b,c,d)=>{const r=Math.PI/180,x=(d-b)*r*Math.cos((a+c)/2*r),y=(c-a)*r;return 6371*Math.hypot(x,y)};
   const syncS=sortDD("as-panel","as-dd",[["thema","Nach Thema"],["near","Nächste zuerst"]],()=>me?"near":"thema",v=>{if(v==="near")document.getElementById("au-near").click();else{me=null;document.querySelector("#view-ausflug .near").classList.remove("on");render()}});
   document.getElementById("au-near").addEventListener("click",()=>{const msg=document.getElementById("au-near-msg");msg.parentNode.classList.add("on");
@@ -1445,14 +1454,16 @@ const AKS=[["hof","🐄 Bauernhöfe und Hoftiere"],["beiz","🥨 Ausflugsbeizen 
     const names=(selG?[...selG]:codes).map(c=>GM[c].name);document.getElementById("ag-sum").textContent=!selG?"Alle Gemeinden":!names.length?"Keine Gemeinde":names.length<=2?names.join(", "):names.length+" Gemeinden";
     AKS.forEach(([k])=>document.getElementById("ak-"+k).checked=!!selK&&selK.has(k));
     const ks=selK?AKS.filter(([k])=>selK.has(k)).map(([,t])=>t.replace(/^\S+\s/,"")):[];document.getElementById("ak-sum").textContent=!selK?"Alle Themen":ks.length===1?ks[0]:ks.length+" Themen";
-    document.getElementById("aw-all").checked=!rain;document.getElementById("aw-rain").checked=rain;document.getElementById("aw-sum").textContent=rain?"Auch bei Regen":"Bei jedem Wetter";syncS()}
-  function li(z){const tags=[];if(z.fee===0)tags.push("gratis");if(z.oh)tags.push("🕒 "+ohDe(z.oh));if(z.in)tags.push("🏠 Auch bei Regen");
+    document.getElementById("aw-all").checked=!rain;document.getElementById("aw-rain").checked=rain===true;document.getElementById("aw-free").checked=rain==="free";document.getElementById("aw-sum").textContent=rain==="free"?"Nur gratis":rain?"Auch bei Regen":"Bei jedem Wetter";syncS()}
+  function li(z){const tags=[];if(isFree(z))tags.push(z.fee===0||FREEK.has(z.k)?"💸 Gratis":"💸 Gratis-Angebot");if(z.sz==="sommer")tags.push("☀️ Saison Frühling bis Herbst");if(z.oh)tags.push("🕒 "+ohDe(z.oh));if(z.in)tags.push("🏠 Auch bei Regen");
     const links=[];if(z.w)links.push(["Website",z.w]);else if(!["feuer","aussicht"].includes(z.k))links.push(wsearch(z.n,(GM[z.g]||{}).name));if(z.wp)links.push(["Wikipedia",z.wp]);if(z.q&&z.q!==z.w)links.push(["Quelle",z.q]);const aq=encodeURIComponent(z.n+" "+((GM[z.g]||{}).name||""));links.push(["Karte",z.ap?"https://www.google.com/maps/search/?api=1&query="+aq:gmaps(z.lat,z.lon)],["Route",z.ap?"https://www.google.com/maps/dir/?api=1&destination="+aq:groute(z.lat,z.lon)]);
     return withFav(mkCard({em:(KL[z.k]||"📍").split(" ")[0],title:z.n,meta:[(GM[z.g]||{}).name,z.d||(KL[z.k]||"").replace(/^\S+\s/,"")].filter(Boolean).join(" · "),desc:z.t?"✅ "+z.t:"",tags,links,km:z._d}),"@a:"+hk(z.n+"|"+z.g))}
   MERK.a=A.ziele;MERK.ac=li;
   function render(){sync();box.replaceChildren();
-    let L=A.ziele.filter(z=>(!selG||selG.has(z.g))&&(!selK||selK.has(z.k))&&(!rain||z.in)).map(z=>Object.assign({},z,{_d:me?km(me[0],me[1],z.lat,z.lon):null}));
+    let L=A.ziele.filter(z=>(!selG||selG.has(z.g))&&(!selK||selK.has(z.k))&&(rain!==true||z.in)&&(rain!=="free"||isFree(z))).map(z=>Object.assign({},z,{_d:me?km(me[0],me[1],z.lat,z.lon):null}));
     document.getElementById("aucount").textContent=(L.length===1?"1 Ziel":L.length+" Ziele")+" gefunden";
+    if(rain){const n=node("div","sp-season");n.append(node("b","",rain===true?"Auch gut bei Regen":"Auch immer gratis"));const bt=node("button","",rain===true?"🏊 Hallenbäder":"🛝 Spielplätze und Feuerstellen");bt.type="button";
+      bt.addEventListener("click",()=>{const g=selG?[...selG]:[];location.hash="#spielplaetze";setTimeout(()=>{if(g.length&&GO.spiel)GO.spiel(g);window.spielArt&&spielArt(rain===true?"hallenbad":"spiel")},40)});n.append(bt);box.append(n)}
     if(!L.length){box.append(node("p","empty","Für diese Auswahl gibt es keine Ausflugsziele."));return}
     if(me){L.sort((a,b)=>a._d-b._d);L.slice(0,80).forEach(z=>box.append(li(z)));return}
     AKS.forEach(([k,t])=>{const S=L.filter(z=>z.k===k);if(!S.length)return;box.append(node("h2","bez",t+" ("+S.length+")"));S.forEach(z=>box.append(li(z)))})}
@@ -1950,7 +1961,7 @@ const EAS=[["all","Alle"],["restaurant","Restaurants"],["cafe","Cafés"],["bierg
     document.getElementById("home-chip-t").textContent="🗺 "+(names.length===1?"Bezirk "+names[0]:names.length<=3?"Bezirke "+names.join(", "):names.length+" Bezirke");
     todayBand(null);if(window.paintHomeMap)paintHomeMap()}
   const togBez=n=>{const cur=homeB?homeB.names.slice():[];const i=cur.indexOf(n);i>=0?cur.splice(i,1):cur.push(n);setBez(cur)};
-  window.setHomeBez=setBez;window.togHomeBez=togBez;window.getHomeBez=()=>homeB?homeB.names:[];
+  window.setHomeBez=setBez;window.togHomeBez=togBez;window.getHomeCodes=()=>homeB?homeB.codes.slice():homeG?[homeG]:[];window.getHomeBez=()=>homeB?homeB.names:[];
   function setHome(c){homeG=c;homeB=null;try{c?localStorage.setItem("fa-home-g",c):localStorage.removeItem("fa-home-g");localStorage.removeItem("fa-home-b")}catch(e){}if(window.paintHomeMap)setTimeout(paintHomeMap,0);
     const r=c?counts(c):null;
     for(const k in TILE){const t=document.getElementById(TILE[k]);if(!t)continue;const tx=t.querySelector(".tile-text");if(!(k in orig))orig[k]=tx.textContent;
@@ -2125,6 +2136,13 @@ start();
   if(today)duo.append(today);duo.append(mk);
   // Wochenend-Tipps
   const wd=n.getDay(),fri=new Date(n.getFullYear(),n.getMonth(),n.getDate()+(wd===0?-2:wd===6?-1:5-wd)),sun=new Date(fri.getFullYear(),fri.getMonth(),fri.getDate()+2);
+  // Schnellzugänge: Regentag (hervorgehoben, wenn heute Regen angesagt ist) und Gratis
+  const quick=node("div","ha-quick");
+  const qb=(ic,t,s,mode,hot)=>{const a=node("a","ha-q"+(hot?" hot":""));a.href="#ausflug";const i=node("span","i",ic),tt=node("span","t");tt.append(node("b","",t),node("small","",s));a.append(i,tt);
+    a.addEventListener("click",()=>{const g=window.getHomeCodes?getHomeCodes():[];setTimeout(()=>window.ausflugMode&&ausflugMode(mode,g),30)});return a};
+  const W=window.WETTER,wc=(()=>{try{const cs=window.getHomeCodes?getHomeCodes():[];const k=cs.find(c=>W.g[c])||(W.g.d?"d":"u");return W.g[k].c[0]}catch(e){return null}})();
+  const wet=wc!=null&&((wc>=51&&wc<=67)||(wc>=80&&wc<=82)||wc>=95);
+  quick.append(qb("🌧️",wet?"Heute Regen?":"Regentag","Ideen für drinnen","rain",wet),qb("💸","Gratis","Ausflüge ohne Eintritt","free",false));
   const we=node("a","ha-we");we.href="#tipps";
   const wi=node("span","i");wi.innerHTML=SV('<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>');
   const wt=node("span","t");wt.append(node("b","","Wochenend-Tipps"),node("small","",fri.getDate()+"."+(fri.getMonth()===sun.getMonth()?"":(fri.getMonth()+1)+".")+"–"+sun.getDate()+"."+(sun.getMonth()+1)+". · Jeden Donnerstag neu"));
@@ -2137,7 +2155,7 @@ start();
   const g1=grid(["go-events","go-ausflug","go-essen","go-spiel","go-saison","go-kurse"]),g2=grid(["go-betreuung","go-familie","go-vereine","go-ferien","go-geburtstag","go-raeume"]);
   const sos=node("div","ha-sos"),nf=$("go-notfall");if(nf)sos.append(nf);
   const nav=home.querySelector("nav.tiles");
-  (nav||top).after(duo);duo.after(we);we.after(node("h2","ha-sec","Unternehmen"));home.querySelector(".ha-sec").after(g1);
+  (nav||top).after(duo);duo.after(quick);quick.after(we);we.after(node("h2","ha-sec","Unternehmen"));home.querySelector(".ha-sec").after(g1);
   const h2=node("h2","ha-sec","Organisieren");g1.after(h2);h2.after(g2);g2.after(sos);
 })();
 
