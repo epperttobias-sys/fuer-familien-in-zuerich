@@ -1,9 +1,98 @@
 [
- {"n":"Schloss-Eisbahn Grüningen","k":["eis"],"gn":"Grüningen","ort":"Schloss Grüningen","von":"2026-11-21","bis":"2027-02-11","w":"https://www.freizeit.ch/freizeit/26007/schloss-eisbahn-gruningen","t":"Kleine Eisbahn beim Schloss mit Feuerschalen, Eisstockschiessen und Schloss-Bar.","q":"https://www.rapperswil-zuerichsee.ch/de/eislaufen-in-der-region-zuerichsee"},
- {"n":"Winterzauber Adliswil","k":["eis"],"gn":"Adliswil","ort":"Tüfistrasse 16 Adliswil","von":"2026-11-01","bis":"2027-01-31","w":"https://www.winterzauber-adliswil.ch","t":"Eisfeld zwischen Sihl und Sportanlage Tüfi, mit Eisstockschiessen und Fondue-Chalet. Von November bis Januar, genaue Daten auf der Website.","q":"https://www.zvv.ch/de/freizeit-und-events/freizeittipps/weihnachten/winterzauber-adliswil.html"},
- {"n":"Eiswelt im Rosenhof (Weihnachtsmarkt Dörfli)","k":["eis","winter"],"gn":"Zürich","ort":"Rosenhof Zürich","von":"2026-11-19","bis":"2026-12-23","w":"https://www.weihnachtsmarkt-doerfli.ch","t":"Kleine Eisbahn für Kinder, gratis; Schlittschuhe kann man vor Ort mieten.","q":"https://www.zuerich.com/de/besuchen/shopping/weihnachtsmarkt-altstadt"},
- {"n":"Uetliberg Winter Wonderland","k":["winter"],"gn":"Stallikon","ort":"Uto Kulm Uetliberg","von":"2026-11-06","bis":"2027-01-31","w":"https://www.utokulm.ch","t":"Lichter, Essen und Aktivitäten auf dem Uetliberg mit Blick über die Stadt.","q":"https://www.zuerich.com/en/uetliberg-winter-wonderland"},
- {"n":"Illuminarium im Landesmuseum","k":["winter"],"gn":"Zürich","ort":"Museumstrasse 2 Zürich","von":"2026-11-05","bis":"2026-12-30","w":"https://illuminarium.ch","t":"Lichterwelt im Innenhof des Landesmuseums mit Installationen, Musik und Essen.","q":"https://www.zuerich.com/en/visit/illuminarium"},
- {"n":"Polarzauber im Hauptbahnhof","k":["winter"],"gn":"Zürich","ort":"Bahnhofplatz Zürich","von":"2026-11-19","bis":"2026-12-24","w":"https://www.polarzauber.ch","t":"Weihnachtsmarkt in der Haupthalle des Hauptbahnhofs.","q":"https://www.freizeit.ch/dossier/die-schonsten-weihnachtsmarkte-der-schweiz-2025/"},
- {"n":"Weihnachtsmarkt Winterthur mit Märliwald","k":["winter"],"gn":"Winterthur","ort":"Neumarkt Winterthur","von":"2026-11-26","bis":"2026-12-23","w":"https://www.weihnachtsmarkt-winterthur.ch","t":"Weihnachtsmarkt in der Altstadt mit Märliwald für Kinder.","q":"https://www.freizeit.ch/dossier/die-schonsten-weihnachtsmarkte-der-schweiz-2025/"}
+ {
+  "n": "Schloss-Eisbahn Grüningen",
+  "k": [
+   "eis"
+  ],
+  "gn": "Grüningen",
+  "ort": "Schloss Grüningen",
+  "von": "2026-11-21",
+  "bis": "2027-02-11",
+  "w": "https://www.freizeit.ch/freizeit/26007/schloss-eisbahn-gruningen",
+  "t": "Kleine Eisbahn beim Schloss mit Feuerschalen, Eisstockschiessen und Schloss-Bar.",
+  "q": "https://www.rapperswil-zuerichsee.ch/de/eislaufen-in-der-region-zuerichsee"
+ },
+ {
+  "n": "Winterzauber Adliswil",
+  "k": [
+   "eis"
+  ],
+  "gn": "Adliswil",
+  "ort": "Tüfistrasse 16 Adliswil",
+  "von": "2026-11-01",
+  "bis": "2027-01-31",
+  "w": "https://www.winterzauber-adliswil.ch",
+  "t": "Eisfeld zwischen Sihl und Sportanlage Tüfi, mit Eisstockschiessen und Fondue-Chalet. Von November bis Januar, genaue Daten auf der Website.",
+  "q": "https://www.zvv.ch/de/freizeit-und-events/freizeittipps/weihnachten/winterzauber-adliswil.html"
+ },
+ {
+  "n": "Eiswelt im Rosenhof (Weihnachtsmarkt Dörfli)",
+  "k": [
+   "eis",
+   "winter"
+  ],
+  "gn": "Zürich",
+  "ort": "Rosenhof Zürich",
+  "von": "2026-11-19",
+  "bis": "2026-12-23",
+  "w": "https://www.weihnachtsmarkt-doerfli.ch",
+  "t": "Kleine Eisbahn für Kinder, gratis; Schlittschuhe kann man vor Ort mieten.",
+  "q": "https://www.zuerich.com/de/besuchen/shopping/weihnachtsmarkt-altstadt",
+  "lat": 47.37305,
+  "lon": 8.54381
+ },
+ {
+  "n": "Uetliberg Winter Wonderland",
+  "k": [
+   "winter"
+  ],
+  "gn": "Stallikon",
+  "ort": "Uto Kulm Uetliberg",
+  "von": "2026-11-06",
+  "bis": "2027-01-31",
+  "w": "https://www.utokulm.ch",
+  "t": "Lichter, Essen und Aktivitäten auf dem Uetliberg mit Blick über die Stadt.",
+  "q": "https://www.zuerich.com/en/uetliberg-winter-wonderland",
+  "lat": 47.34968,
+  "lon": 8.49175
+ },
+ {
+  "n": "Illuminarium im Landesmuseum",
+  "k": [
+   "winter"
+  ],
+  "gn": "Zürich",
+  "ort": "Museumstrasse 2 Zürich",
+  "von": "2026-11-05",
+  "bis": "2026-12-30",
+  "w": "https://illuminarium.ch",
+  "t": "Lichterwelt im Innenhof des Landesmuseums mit Installationen, Musik und Essen.",
+  "q": "https://www.zuerich.com/en/visit/illuminarium"
+ },
+ {
+  "n": "Polarzauber im Hauptbahnhof",
+  "k": [
+   "winter"
+  ],
+  "gn": "Zürich",
+  "ort": "Bahnhofplatz Zürich",
+  "von": "2026-11-19",
+  "bis": "2026-12-24",
+  "w": "https://www.polarzauber.ch",
+  "t": "Weihnachtsmarkt in der Haupthalle des Hauptbahnhofs.",
+  "q": "https://www.freizeit.ch/dossier/die-schonsten-weihnachtsmarkte-der-schweiz-2025/"
+ },
+ {
+  "n": "Weihnachtsmarkt Winterthur mit Märliwald",
+  "k": [
+   "winter"
+  ],
+  "gn": "Winterthur",
+  "ort": "Neumarkt Winterthur",
+  "von": "2026-11-26",
+  "bis": "2026-12-23",
+  "w": "https://www.weihnachtsmarkt-winterthur.ch",
+  "t": "Weihnachtsmarkt in der Altstadt mit Märliwald für Kinder.",
+  "q": "https://www.freizeit.ch/dossier/die-schonsten-weihnachtsmarkte-der-schweiz-2025/"
+ }
 ]
