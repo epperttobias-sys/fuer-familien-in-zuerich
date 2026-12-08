@@ -470,6 +470,14 @@ footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padd
 .tp-bez summary .n{margin-left:auto;font:800 .8rem var(--body);background:var(--soft);color:var(--accent);border-radius:999px;padding:3px 9px}
 .tp-bez[open]{padding:0 10px 10px}.tp-bez .evc{box-shadow:none;border:1px solid var(--line)}
 .tp-more{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0}.tp-more a{font-weight:800;color:var(--accent);background:var(--soft);padding:10px 14px;border-radius:999px;text-decoration:none}
+.sp-arts{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}
+.sp-arts button{border:0;border-radius:999px;padding:9px 13px;font:800 .88rem var(--body);background:var(--surface);color:var(--ink);box-shadow:0 1px 4px rgba(13,35,64,.08);cursor:pointer;min-height:40px}
+.sp-arts button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink)}
+.sp-arts button.seas:not([aria-pressed=true]){box-shadow:inset 0 0 0 2px var(--accent)}
+.sp-small{display:flex;align-items:center;gap:8px;font-weight:700;font-size:.88rem;padding:8px 4px;width:100%}.sp-small input{width:20px;height:20px;accent-color:var(--accent)}
+.sp-season{display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:var(--soft);border-radius:18px;padding:12px 14px;margin:0 0 14px}
+.sp-season b{width:100%;font:800 1rem var(--display)}.sp-season button{border:0;border-radius:999px;padding:9px 13px;background:var(--surface);color:var(--accent);font:800 .9rem var(--body);cursor:pointer;min-height:40px}
+.pin.fz{background:#fff}
 .mk-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 0}
 .mk-tabs button{border:0;border-radius:999px;padding:8px 13px;font:800 .85rem var(--body);background:var(--surface);color:var(--ink);box-shadow:0 1px 4px rgba(13,35,64,.08);cursor:pointer}
 .mk-tabs button span{opacity:.65;margin-left:3px}.mk-tabs button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink)}
@@ -550,8 +558,8 @@ footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padd
     </a>
     <a class="tile tile-alt" href="#spielplaetze" id="go-spiel">
       <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V8l7-5 7 5v13"/><path d="M9 21l6-10M5 13h4"/></svg></span>
-      <span class="tile-title">Spiel&shy;plätze</span>
-      <span class="tile-text">Spielplätze in deiner Gemeinde</span>
+      <span class="tile-title">Spielplätze &amp; Freizeit</span>
+      <span class="tile-text">Spielplätze und Freizeitanlagen</span>
       <span class="tile-arrow" aria-hidden="true">→</span>
     </a>
     <a class="tile tile-alt" href="#vereine" id="go-vereine">
@@ -722,9 +730,10 @@ footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padd
 <div class="wrap" id="view-spielplaetze" hidden>
   <a class="back" href="#" data-back>← Übersicht</a>
   <header>
-    <h1>Spielplätze</h1>
-    <p class="lead">Öffentliche Spielplätze mit Karte. Wähle oben deine Gemeinde.</p>
+    <h1>Spielplätze &amp; Freizeit</h1>
+    <p class="lead">Spielplätze, Eisbahnen, Bäder, Schlittelwege und Pumptracks mit Karte. Wähle oben deine Gemeinde.</p>
   </header>
+  <div class="sp-arts" id="sp-arts" role="group" aria-label="Art"></div>
   <section class="filters" aria-label="Filter Spielplätze">
     <div class="row"><b>Gemeinde</b><details class="dd" id="pg-dd"><summary id="pg-sum">Gemeinde wählen</summary><div class="dd-panel" id="pg-panel"><input type="search" class="dd-search" id="pg-search" placeholder="Gemeinde suchen" aria-label="Gemeinde suchen"><div class="dd-actions"><button type="button" id="pg-none">Keine</button></div></div></details></div>
     <div class="row"><b>Ausstattung</b><details class="dd" id="pf-dd"><summary id="pf-sum">Alle</summary><div class="dd-panel" id="pf-panel"><div class="dd-actions"><button type="button" id="pf-all">Alle</button></div></div></details></div>
@@ -734,7 +743,7 @@ footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padd
   <div class="near"><p class="note" id="sp-near-msg"></p></div>
   <p id="spcount" class="count-line"></p>
   <main id="spiel"></main>
-  <footer>Liste: © OpenStreetMap-Mitwirkende (ODbL), jede Woche aktualisiert. Bewertungen und Fotos findest du über den Link zu Google beim Pin. Brunnen, Bäume und Schulgelände stammen aus Einträgen in OpenStreetMap, ohne Schätzung. Viele Spielplätze haben dort keinen Namen, dann steht «Spielplatz» und die Lage auf der Karte. Fehlt einer, kann man ihn auf openstreetmap.org selbst eintragen. <span id="spstand"></span></footer>
+  <footer>Liste: © OpenStreetMap-Mitwirkende (ODbL), Spielplätze jede Woche, Freizeitanlagen jeden Monat aktualisiert. Grösse und Spielgeräte stammen aus OpenStreetMap; «klein» heisst unter 200 m² mit höchstens zwei eingetragenen Geräten oder ohne Angaben. Saison und Öffnungszeiten bitte auf der Website der Anlage prüfen. Bewertungen und Fotos findest du über den Link zu Google beim Pin. Brunnen, Bäume und Schulgelände stammen aus Einträgen in OpenStreetMap, ohne Schätzung. Viele Spielplätze haben dort keinen Namen, dann steht «Spielplatz» und die Lage auf der Karte. Fehlt einer, kann man ihn auf openstreetmap.org selbst eintragen. <span id="spstand"></span></footer>
 </div>
 
 <div class="wrap" id="view-notfall" hidden>
@@ -846,6 +855,7 @@ chk();document.addEventListener("visibilitychange",()=>{if(document.visibilitySt
 <script src="ausflug-web.js"></script>
 <script src="ausflug-plus.js"></script>
 <script src="spielplaetze.js"></script>
+<script src="freizeit.js"></script>
 <script src="ferien.js"></script>
 <script src="gesundheit.js"></script>
 <script src="tipps.js"></script>
@@ -1145,7 +1155,20 @@ const SPF={swing:"Schaukel",basketswing:"Nestschaukel",slide:"Rutschbahn",sandpi
   if(!D){box.append(node("p","empty","Die Spielplätze werden gerade gesammelt. Schau bald wieder vorbei."));return}
   document.getElementById("spstand").textContent="Stand: "+D.stand.split("-").reverse().join(".")+".";
   const BZ={};ROOMS.forEach(r=>BZ[r.name]=r.bezirk);Object.values(Object.assign({},window.GEMEINDEN||{},(window.FAMILIENAGENDA||{}).gemeinden||{})).forEach(g=>{if(g.bezirk)BZ[g.name]=g.bezirk});
-  const names=Object.keys(D.gemeinden).filter(g=>D.gemeinden[g].length).sort((a,b)=>a.localeCompare(b,"de"));let selG=null,selF=null,age="all",me=null;
+  // Freizeitanlagen (Eisbahn, Bäder, Schlittelwege, Pumptracks) aus freizeit.js, nach Gemeinde
+  const FZ=window.FREIZEIT,FA={};const mo=new Date().getMonth()+1,winter=mo>=10||mo<=3,summer=mo>=5&&mo<=9;
+  const ART=[["alle","Alle","✨"],["spiel","Spielplätze","🛝"],["eis","Eisbahnen","⛸️"],["schlitteln","Schlittelwege","🛷"],["hallenbad","Hallenbäder","🏊"],["freibad","Frei- und Seebäder","☀️"],["rollsport","Skate & Pumptrack","🛹"]];
+  const AIC=Object.fromEntries(ART.map(x=>[x[0],x[2]])),ALB=Object.fromEntries(ART.map(x=>[x[0],x[1]]));
+  const inSeason=k=>k==="eis"||k==="schlitteln"?winter:k==="freibad"?summer:true;
+  const SEAS={eis:"❄️ Wintersaison",schlitteln:"❄️ Bei Schnee",freibad:"☀️ Sommersaison",hallenbad:"🏊 Ganzjährig, Zeiten prüfen",rollsport:"🛹 Bei trockenem Wetter"};
+  if(FZ)FZ.anlagen.forEach(a=>{const g=a.gn;if(!g)return;(FA[g]=FA[g]||[]).push(Object.assign({fz:1,f:[],_ic:AIC[a.k[0]]},a))});
+  MERK.f=[].concat(...Object.values(FA));
+  const names=[...new Set([...Object.keys(D.gemeinden).filter(g=>D.gemeinden[g].length),...Object.keys(FA)])].sort((a,b)=>a.localeCompare(b,"de"));
+  D.gemeinden=Object.assign({},D.gemeinden);names.forEach(g=>{if(!D.gemeinden[g])D.gemeinden[g]=[]});
+  let art="alle",small=true;try{small=localStorage.getItem("fa-sp-small")!=="0"}catch(e){}
+  const hasA=Object.values(D.gemeinden).some(l=>l.some(p=>p.a));if(!hasA)small=false;
+  const isSmall=p=>!p.fz&&!p.n&&((p.a&&p.a<200&&(p.ng||0)<3)||(!p.a&&!(p.f||[]).length&&!p.sc));
+  let selG=null,selF=null,age="all",me=null;
   const has=(p,...f)=>f.some(x=>p.f.includes(x));
   const PF=[["wasser","💧 Wasser oder Brunnen",p=>p.w||p.dw||has(p,"water","water_pump")],["schatten","⛱️ Schatten oder Bäume",p=>p.sh||p.wd||p.tr],["wald","🌲 Am Waldrand",p=>p.wd],["schule","🏫 Auf dem Schulgelände",p=>p.sc],["rollstuhl","♿ Rollstuhlgängig",p=>p.rs],
     ["schaukel","Schaukel",p=>has(p,"swing","basketswing")],["rutsche","Rutschbahn",p=>has(p,"slide")],["sand","Sandkasten",p=>has(p,"sandpit")],["klettern","Klettergerüst",p=>has(p,"climbingframe","structure","tower")],["seilbahn","Seilbahn",p=>has(p,"zipwire")]];
@@ -1171,27 +1194,51 @@ const SPF={swing:"Schaukel",basketswing:"Nestschaukel",slide:"Rutschbahn",sandpi
     msg.parentNode.classList.add("on");if(!navigator.geolocation){msg.textContent="Dein Browser kann den Standort nicht bestimmen.";render();return}msg.textContent="Standort wird gesucht … Dein Standort bleibt auf deinem Gerät.";
     navigator.geolocation.getCurrentPosition(pos=>{me=[pos.coords.latitude,pos.coords.longitude];msg.textContent="Sortiert nach Entfernung (Luftlinie) ab deinem Standort. Er bleibt auf deinem Gerät.";render()},
       err=>{msg.textContent=err.code===1?"Du hast den Standort nicht freigegeben. Du kannst ihn in den Einstellungen deines Browsers erlauben.":"Der Standort konnte nicht bestimmt werden.";render()},{enableHighAccuracy:true,timeout:15000,maximumAge:60000})});
-  function sync(){gp.querySelectorAll("input[data-g]").forEach(i=>i.checked=!!selG&&selG.has(i.dataset.g));const sg=selG?[...selG]:[];
+  const artBox=document.getElementById("sp-arts");
+  function drawArts(){artBox.replaceChildren();const tot=k=>k==="spiel"?names.reduce((n,g)=>n+D.gemeinden[g].length,0):k==="alle"?0:MERK.f.filter(a=>a.k.includes(k)).length;
+    ART.forEach(([k,t,ic])=>{if(k!=="alle"&&k!=="spiel"&&!tot(k))return;const b=node("button","",ic+" ");b.append(node("span","",t));b.type="button";b.setAttribute("aria-pressed",String(art===k));
+      if(k!=="alle"&&k!=="spiel"&&inSeason(k)&&(k==="eis"||k==="schlitteln"||k==="freibad"))b.classList.add("seas");
+      b.addEventListener("click",()=>{art=k;render()});artBox.append(b)});
+    if(hasA&&(art==="alle"||art==="spiel")){const l=node("label","sp-small"),i=document.createElement("input");i.type="checkbox";i.checked=small;i.addEventListener("change",()=>{small=i.checked;try{localStorage.setItem("fa-sp-small",small?"1":"0")}catch(e){}render()});l.append(i,node("span","","Kleine Spielplätze ausblenden"));artBox.append(l)}}
+  function sync(){drawArts();gp.querySelectorAll("input[data-g]").forEach(i=>i.checked=!!selG&&selG.has(i.dataset.g));const sg=selG?[...selG]:[];
     document.getElementById("pg-sum").textContent=!sg.length?"Gemeinde wählen":sg.length<=2?sg.join(", "):sg.length+" Gemeinden";
     fp.querySelectorAll("input[data-k]").forEach(i=>i.checked=!!selF&&selF.has(i.dataset.k));const fs=selF?PF.filter(x=>selF.has(x[0])).map(x=>x[1].replace(/^[^A-Za-zÄÖÜäöü]+/,"").split(" ")[0]):[];
     document.getElementById("pf-sum").textContent=!fs.length?"Alle":fs.length<=2?fs.join(", "):fs.length+" Merkmale";syncA();syncS()}
   function card(p){const tags=[];if(p.w||p.dw)tags.push("💧 Brunnen");if(p.sh)tags.push("⛱️ Schatten");if(p.wd)tags.push("🌲 Waldrand");else if(p.tr)tags.push("🌳 "+(p.tr===1?"1 Baum":p.tr+" Bäume"));
     p.f.map(f=>SPF[f]).filter(Boolean).filter((x,i,a)=>a.indexOf(x)===i).slice(0,5).forEach(t=>tags.push(t));
     if(p.min||p.max)tags.push(p.min&&p.max?p.min+"–"+p.max+" Jahre":p.min?"ab "+p.min+" Jahren":"bis "+p.max+" Jahre");if(p.rs)tags.push("♿ Rollstuhlgängig");
+    if(p.a)tags.unshift("📐 ca. "+(p.a>=1000?(Math.round(p.a/100)/10).toLocaleString("de-CH")+" a":p.a+" m²"));if(p.ng>=2)tags.unshift("🧩 "+p.ng+" Spielgeräte");
     const meta=[p.g,p.sc?"auf dem Schulgelände":"",p.n&&p.s?"bei "+p.s:"",p.oh?"🕒 "+ohDe(p.oh):""].filter(Boolean).join(" · ");
-    return mkCard({em:p.sc?"🏫":"🛝",title:pname(p),meta,desc:p.desc||"",tags,links:[["Route",groute(p.lat,p.lon)],["Fotos und Bewertungen auf Google",gmaps(p.lat,p.lon)]],km:p._d})}
+    return withFav(mkCard({em:p.sc?"🏫":"🛝",title:pname(p),meta,desc:p.desc||"",tags,links:[["Route",groute(p.lat,p.lon)],["Fotos und Bewertungen auf Google",gmaps(p.lat,p.lon)]],km:p._d}),"@p:"+hk(p.lat+","+p.lon))}
+  function fcard(p){const tags=[];p.k.forEach(k=>tags.push(SEAS[k]));if(p.k[0]!=="hallenbad"&&p.k.length===1&&!inSeason(p.k[0]))tags.unshift("Gerade keine Saison");
+    const meta=[p.k.map(k=>ALB[k]).join(" und "),p.g||p.gn,p.oh?"🕒 "+ohDe(p.oh):""].filter(Boolean).join(" · ");
+    const links=[];if(p.w)links.push(["Website",p.w]);links.push(["Route",groute(p.lat,p.lon)]);links.push(["Fotos und Bewertungen auf Google","https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(p.n+" "+(p.g||p.gn))]);
+    return withFav(mkCard({em:p._ic||"📍",title:p.n,meta,tags:tags.filter((x,i,a)=>x&&a.indexOf(x)===i),links,km:p._d}),"@f:"+hk(p.n+"|"+(p.gn||p.g)))}
+  MERK.fc=z=>fcard(Object.assign({},z,{g:z.gn}));MERK.pc=z=>card(z);
   function render(){sync();box.replaceChildren();
-    if(!selG&&!me){document.getElementById("spcount").textContent=names.reduce((n,g)=>n+D.gemeinden[g].length,0)+" Spielplätze in "+names.length+" Gemeinden";
+    const fzOnly=art!=="alle"&&art!=="spiel";
+    {const fs=document.querySelector("#view-spielplaetze .filters");if(fs)fs.querySelectorAll(".row").forEach((r,i)=>{if(i===1||i===2)r.hidden=fzOnly})}
+    if(!selG&&!me&&!fzOnly){document.getElementById("spcount").textContent=names.reduce((n,g)=>n+D.gemeinden[g].length,0)+" Spielplätze in "+names.length+" Gemeinden";
+      const sz=MERK.f.filter(a=>a.k.some(k=>inSeason(k)&&k!=="hallenbad"&&k!=="rollsport"));
+      if(sz.length){const wbox=node("div","sp-season");const ks=winter?["eis","schlitteln","hallenbad"]:summer?["freibad","hallenbad","rollsport"]:["hallenbad","rollsport"];
+        wbox.append(node("b","",winter?"Jetzt im Winter":summer?"Jetzt im Sommer":"Jetzt offen"));ks.forEach(k=>{const n=MERK.f.filter(a=>a.k.includes(k)).length;if(!n)return;const bt=node("button","",AIC[k]+" "+n+" "+ALB[k]);bt.type="button";bt.addEventListener("click",()=>{art=k;render();scrollTo({top:0,behavior:"smooth"})});wbox.append(bt)});box.append(wbox)}
       box.append(node("p","note","Wähle oben deine Gemeinde oder «Sortieren: Nächste zuerst». Oder tippe hier auf eine Gemeinde:"));
       Object.keys(groups).sort((a,b)=>a.localeCompare(b,"de")).forEach(b=>{box.append(node("h2","bez","Bezirk "+b));const w=node("div","gpick");
         groups[b].forEach(g=>{const bt=document.createElement("button");bt.type="button";bt.append(g,node("span","",String(D.gemeinden[g].length)));bt.addEventListener("click",()=>{selG=new Set([g]);render();scrollTo({top:0,behavior:"smooth"})});w.append(bt)});box.append(w)});return}
-    let L=[];(selG?[...selG]:names).forEach(g=>D.gemeinden[g].forEach(p=>L.push(Object.assign({g},p))));
-    L=L.filter(p=>ageOk(p)&&(!selF||[...selF].every(k=>PF.find(x=>x[0]===k)[2](p))));
-    if(me){L.forEach(p=>p._d=km(me[0],me[1],p.lat,p.lon));L.sort((a,b)=>a._d-b._d);if(!selG)L=L.slice(0,30)}else L.sort((a,b)=>a.g.localeCompare(b.g,"de")||pname(a).localeCompare(pname(b),"de"));
-    const sg=selG?[...selG]:[];document.getElementById("spcount").textContent=(L.length===1?"1 Spielplatz":L.length+" Spielplätze")+(me&&!selG?" in deiner Nähe":sg.length===1?" in "+sg[0]:" in "+sg.length+" Gemeinden");
-    if(!L.length){box.append(node("p","empty","Für diese Auswahl gibt es keine Spielplätze. Wähle weniger Merkmale."));return}
-    const holder=node("div");const m=node("div","spmap");m.setAttribute("aria-label","Karte der Spielplätze");holder.append(m);box.append(holder);showMap(holder,L.slice(0,200),sg.join(", ")||"deiner Nähe",me||undefined);
-    L.slice(0,200).forEach(p=>box.append(card(p)));if(L.length>200)box.append(node("p","note","Es werden die ersten 200 Spielplätze gezeigt."))}
+    let L=[];const gl=selG?[...selG]:names;
+    if(art==="alle"||art==="spiel")gl.forEach(g=>D.gemeinden[g].forEach(p=>L.push(Object.assign({g},p))));
+    L=L.filter(p=>ageOk(p)&&(!selF||[...selF].every(k=>PF.find(x=>x[0]===k)[2](p)))&&!(small&&isSmall(p)));
+    let Fz=[];if(art!=="spiel")gl.forEach(g=>(FA[g]||[]).forEach(a=>{if(art==="alle"||a.k.includes(art))Fz.push(Object.assign({},a,{g}))}));
+    const rank=a=>a.k.some(k=>inSeason(k)&&k!=="hallenbad")?0:a.k.includes("hallenbad")?1:2;
+    Fz.sort((a,b)=>rank(a)-rank(b)||a.g.localeCompare(b.g,"de")||a.n.localeCompare(b.n,"de"));
+    if(me){[...L,...Fz].forEach(p=>p._d=km(me[0],me[1],p.lat,p.lon));L.sort((a,b)=>a._d-b._d);Fz.sort((a,b)=>rank(a)-rank(b)||a._d-b._d);if(!selG){L=L.slice(0,30);Fz=Fz.slice(0,fzOnly?40:10)}}else L.sort((a,b)=>a.g.localeCompare(b.g,"de")||pname(a).localeCompare(pname(b),"de"));
+    const sg=selG?[...selG]:[],where=me&&!selG?" in deiner Nähe":!sg.length?" im Kanton":sg.length===1?" in "+sg[0]:" in "+sg.length+" Gemeinden";
+    const parts=[];if(art==="alle"||art==="spiel")parts.push(L.length===1?"1 Spielplatz":L.length+" Spielplätze");if(art!=="spiel")parts.push(fzOnly?(Fz.length+" "+ALB[art]):(Fz.length===1?"1 Freizeitanlage":Fz.length+" Freizeitanlagen"));
+    document.getElementById("spcount").textContent=parts.join(" und ")+where;
+    if(!L.length&&!Fz.length){box.append(node("p","empty",fzOnly?"Hier gibt es dafür keinen Eintrag. Wähle mehr Gemeinden oder eine andere Art.":"Für diese Auswahl gibt es keine Spielplätze. Wähle weniger Merkmale."));return}
+    const holder=node("div");const m=node("div","spmap");m.setAttribute("aria-label","Karte der Spielplätze und Freizeitanlagen");holder.append(m);box.append(holder);showMap(holder,[...Fz,...L.slice(0,200)],sg.join(", ")||"deiner Nähe",me||undefined);
+    if(Fz.length){if(L.length)box.append(node("h2","bez",winter?"⛸️ Freizeitanlagen, jetzt im Winter zuerst":"Freizeitanlagen"));Fz.forEach(p=>box.append(fcard(p)))}
+    if(L.length){if(Fz.length)box.append(node("h2","bez","🛝 Spielplätze"));L.slice(0,200).forEach(p=>box.append(card(p)));if(L.length>200)box.append(node("p","note","Es werden die ersten 200 Spielplätze gezeigt."))}}
   render();
   GO.spiel=c=>{const F=x=>(window.GEMEINDEN||{})[x]||(window.FAMILIENAGENDA.gemeinden||{})[x];const L=[].concat(c).map(F).filter(g=>g&&D.gemeinden[g.name]).map(g=>g.name);selG=L.length?new Set(L):null;render()};
   RESET.spiel=()=>{selG=null;selF=null;age="all";me=null;msg.parentNode.classList.remove("on");render()};
@@ -1220,7 +1267,7 @@ async function showMap(d,list,g,me){const el=d.querySelector(".spmap");if(!el||e
     const ln=node("div","ln"),a1=node("a","","Bewertungen und Fotos auf Google"),a2=node("a","","Route");
     a1.href="https://www.google.com/maps/search/?api=1&query="+p.lat+","+p.lon;a2.href="https://www.google.com/maps/dir/?api=1&destination="+p.lat+","+p.lon;
     [a1,a2].forEach(a=>{a.target="_blank";a.rel="noopener";ln.append(a)});box.append(ln);
-    const icon=L.divIcon({className:"",html:'<div class="pin'+(p.sc?" sc":"")+'"><span>🛝</span></div>',iconSize:[28,28],iconAnchor:[14,30],popupAnchor:[0,-28]});
+    const icon=L.divIcon({className:"",html:'<div class="pin'+(p.sc?" sc":"")+(p._ic?" fz":"")+'"><span>'+(p._ic||"🛝")+'</span></div>',iconSize:[28,28],iconAnchor:[14,30],popupAnchor:[0,-28]});
     L.marker([p.lat,p.lon],{icon,title:pname(p)}).addTo(map).bindPopup(box,{maxWidth:260})});
   if(me){L.circleMarker(me,{radius:9,color:"#fff",weight:3,fillColor:"#1a73e8",fillOpacity:1}).addTo(map).bindPopup("Du bist hier");L.circle(me,{radius:30,color:"#1a73e8",weight:1,fillOpacity:.12}).addTo(map);pts.push(me)}
   if(pts.length===1)map.setView(pts[0],16);else map.fitBounds(pts,{padding:[24,24],maxZoom:16});
@@ -1747,7 +1794,7 @@ function gebText(c){const n=GEB.filter(x=>x.g===c).length;const R=ROOMS.find(r=>
       ss.innerHTML='<span class="sun"></span>'+sc.querySelector("svg").outerHTML;
       const bar=document.createElement("a");bar.href="#";bar.className="subbar";bar.setAttribute("data-back","");bar.setAttribute("aria-label","Zurück zur Übersicht");
       const l2=leu.cloneNode(true);l2.removeAttribute("role");l2.setAttribute("aria-hidden","true");
-      const KT={"view-events":["Events","Was läuft für Kinder in deiner Region?"],"view-saison":["Saisonale Highlights","Was gerade Saison hat"],"view-ausflug":["Ausflugsziele","Tierparks, Museen, Burgen und mehr"],"view-essen":["Restaurants","Wo Kinder spielen können"],"view-familie":["Familienangebote","Was es in deiner Gemeinde gibt"],"view-vereine":["Vereine","Sport, Musik, Pfadi und mehr"],"view-spielplaetze":["Spielplätze","Mit Karte für jede Gemeinde"],"view-raeume":["Event-Räume","Säle und Waldhütten zum Mieten"],"view-ferien":["Schulferien","Wann ist schulfrei?"],"view-notfall":["Kinderarzt & Notfall","Schnelle Hilfe für dein Kind"],"view-kurse":["Ferienkurse","Was läuft in den Schulferien?"],"view-geburtstag":["Kindergeburtstag","Orte und Ideen zum Feiern"],"view-betreuung":["Kita & Betreuung","Kitas, Horte und Kindergärten"],"view-merkliste":["Merkliste","Gemerkt und mit der Familie geteilt"],"view-tipps":["Wochenend-Tipps","Jeden Donnerstag neu"]}[w.id];
+      const KT={"view-events":["Events","Was läuft für Kinder in deiner Region?"],"view-saison":["Saisonale Highlights","Was gerade Saison hat"],"view-ausflug":["Ausflugsziele","Tierparks, Museen, Burgen und mehr"],"view-essen":["Restaurants","Wo Kinder spielen können"],"view-familie":["Familienangebote","Was es in deiner Gemeinde gibt"],"view-vereine":["Vereine","Sport, Musik, Pfadi und mehr"],"view-spielplaetze":["Spielplätze & Freizeit","Spielplätze, Eisbahnen, Bäder und mehr"],"view-raeume":["Event-Räume","Säle und Waldhütten zum Mieten"],"view-ferien":["Schulferien","Wann ist schulfrei?"],"view-notfall":["Kinderarzt & Notfall","Schnelle Hilfe für dein Kind"],"view-kurse":["Ferienkurse","Was läuft in den Schulferien?"],"view-geburtstag":["Kindergeburtstag","Orte und Ideen zum Feiern"],"view-betreuung":["Kita & Betreuung","Kitas, Horte und Kindergärten"],"view-merkliste":["Merkliste","Gemerkt und mit der Familie geteilt"],"view-tipps":["Wochenend-Tipps","Jeden Donnerstag neu"]}[w.id];
       const tb=node("b","",KT?KT[0]:"Für Familien in Zürich");if(KT){tb.append(node("small","",KT[1]));w.classList.add("hk2")}
       bar.append(node("span","backc","←"),l2,tb);ss.append(bar);w.prepend(ss)}
     const tileId={"view-events":"go-events","view-raeume":"go-raeume","view-saison":"go-saison","view-ausflug":"go-ausflug","view-familie":"go-familie","view-vereine":"go-vereine","view-spielplaetze":"go-spiel","view-essen":"go-essen","view-ferien":"go-ferien","view-notfall":"go-notfall","view-kurse":"go-kurse","view-geburtstag":"go-geburtstag","view-betreuung":"go-betreuung","view-merkliste":"go-merkliste","view-tipps":"go-newsletter"}[w.id];
@@ -1944,12 +1991,14 @@ const LIVE="https://epperttobias-sys.github.io/fuer-familien-in-zuerich/";
 function merkItems(keys){const n=new Date(),ti=iso(new Date(n.getFullYear(),n.getMonth(),n.getDate())),G=(window.FAMILIENAGENDA||{}).gemeinden||{};
   const ev=(EVENTS||[]).filter(e=>keys.has(favKey(e))&&e.bis>=ti).sort((a,b)=>(a.von>ti?a.von:ti).localeCompare(b.von>ti?b.von:ti));
   const a=MERK.a.filter(z=>keys.has("@a:"+hk(z.n+"|"+z.g))),r=MERK.r.filter(z=>keys.has("@r:"+hk(z.n+"|"+z.g)));
-  return{ev,a,r,G,ti}}
-window.MERK_COUNT=()=>{const m=merkItems(FAVS),n=m.ev.length+m.a.length+m.r.length;return n?"♥ "+n+" gemerkt · mit der Familie teilen":"Gemerkte Anlässe und Orte, mit der Familie teilen"};
+  const f=(MERK.f||[]).filter(z=>keys.has("@f:"+hk(z.n+"|"+z.gn))),p=[];
+  const SP=(window.SPIELPLAETZE||{}).gemeinden||{};for(const g in SP)SP[g].forEach(x=>{if(keys.has("@p:"+hk(x.lat+","+x.lon)))p.push(Object.assign({g},x))});
+  return{ev,a,r,f,p,G,ti}}
+window.MERK_COUNT=()=>{const m=merkItems(FAVS),n=m.ev.length+m.a.length+m.r.length+m.f.length+m.p.length;return n?"♥ "+n+" gemerkt · mit der Familie teilen":"Gemerkte Anlässe und Orte, mit der Familie teilen"};
 window.renderMerk=function(){
   const box=document.getElementById("merkliste"),act=document.getElementById("mk-actions");box.replaceChildren();act.replaceChildren();
   const hm=location.hash.match(/^#merkliste=(.+)$/),shared=hm?new Set(decodeURIComponent(hm[1]).split(",").filter(Boolean)):null;
-  const keys=shared||FAVS,m=merkItems(keys),total=m.ev.length+m.a.length+m.r.length;
+  const keys=shared||FAVS,m=merkItems(keys),total=m.ev.length+m.a.length+m.r.length+m.f.length+m.p.length;
   document.getElementById("mk-h").textContent=shared?"Geteilte Merkliste":"Meine Merkliste";
   const hero=node("div","mk-hero"+(shared?" shared":""));hero.append(node("span","mk-deco","♥"));
   const pl=(n,a,b)=>n+" "+(n===1?a:b);
@@ -1973,7 +2022,7 @@ window.renderMerk=function(){
   }
   if(shared||total)act.append(hero);
   const F=window.MKF||"all",show=k=>F==="all"||F===k;
-  if(total){const tb=node("div","mk-tabs");[["all","Alle",total],["ev","Anlässe",m.ev.length],["a","Ausflüge",m.a.length],["r","Restaurants",m.r.length]].forEach(([k,t,c])=>{if(k!=="all"&&!c)return;
+  if(total){const tb=node("div","mk-tabs");[["all","Alle",total],["ev","Anlässe",m.ev.length],["a","Ausflüge",m.a.length],["r","Restaurants",m.r.length],["f","Freizeit",m.f.length+m.p.length]].forEach(([k,t,c])=>{if(k!=="all"&&!c)return;
     const b=node("button","",t);b.type="button";b.append(node("span","",String(c)));b.setAttribute("aria-pressed",String(F===k));b.addEventListener("click",()=>{window.MKF=k;renderMerk()});tb.append(b)});act.append(tb)}
   if(!total){
     if(shared){box.append(node("p","empty","Die Einträge dieser Liste sind vorbei oder nicht mehr vorhanden."));return}
@@ -1992,6 +2041,7 @@ window.renderMerk=function(){
     const em=c.querySelector(".em");em.className="em mk-date"+(sh===m.ti?" today":"");em.replaceChildren(node("small","",sh===m.ti?"Heute":WDs[d.getDay()]),node("b","",String(d.getDate())),node("i","",MS[d.getMonth()]));box.append(c)})}
   if(m.a.length&&MERK.ac&&show("a")){sec("Ausflugsziele",m.a.length);m.a.forEach(z=>box.append(MERK.ac(z)))}
   if(m.r.length&&MERK.rc&&show("r")){sec("Restaurants",m.r.length);m.r.forEach(z=>box.append(MERK.rc(z)))}
+  if((m.f.length||m.p.length)&&MERK.fc&&show("f")){sec("Spielplätze & Freizeit",m.f.length+m.p.length);m.f.forEach(z=>box.append(MERK.fc(z)));m.p.forEach(z=>box.append(MERK.pc(z)))}
 };
 /* Wochenend-Tipps als App-Seite, Auswahl aus collect/newsletter.mjs (tipps.js) */
 window.renderTipps=function(){
@@ -2069,7 +2119,7 @@ start();
   const mk=node("a","ha-mk");mk.href="#merkliste";
   const ml=node("span","l","Merkliste ");ml.insertAdjacentHTML("beforeend",SV('<path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/>'));
   const mn=node("b","","0"),ms=node("span","s","gemerkt · teilen");mk.append(ml,mn,ms);
-  window.updMerkCard=()=>{try{const m=merkItems(FAVS),k=m.ev.length+m.a.length+m.r.length;mn.textContent=String(k);ms.textContent=k?"gemerkt · teilen":"Noch leer"}catch(e){}};updMerkCard();
+  window.updMerkCard=()=>{try{const m=merkItems(FAVS),k=m.ev.length+m.a.length+m.r.length+m.f.length+m.p.length;mn.textContent=String(k);ms.textContent=k?"gemerkt · teilen":"Noch leer"}catch(e){}};updMerkCard();
   if(today)duo.append(today);duo.append(mk);
   // Wochenend-Tipps
   const wd=n.getDay(),fri=new Date(n.getFullYear(),n.getMonth(),n.getDate()+(wd===0?-2:wd===6?-1:5-wd)),sun=new Date(fri.getFullYear(),fri.getMonth(),fri.getDate()+2);
@@ -2078,7 +2128,7 @@ start();
   const wt=node("span","t");wt.append(node("b","","Wochenend-Tipps"),node("small","",fri.getDate()+"."+(fri.getMonth()===sun.getMonth()?"":(fri.getMonth()+1)+".")+"–"+sun.getDate()+"."+(sun.getMonth()+1)+". · Jeden Donnerstag neu"));
   const wa=node("span");wa.innerHTML=SV('<path d="M5 12h14M13 6l6 6-6 6"/>',' style="width:20px;height:20px"');we.append(wi,wt,wa);
   // Bereiche
-  const SHORT={"go-ausflug":"Höfe, Zoos, Burgen und mehr","go-essen":"Mit Spielplatz oder Spielecke","go-spiel":"Mit Karte in deiner Gemeinde","go-kurse":"Was läuft in den Ferien?","go-betreuung":"Kitas, Horte, Kindergärten","go-familie":"Beratung, Spielgruppen, Ludothek","go-vereine":"Sport, Musik, Pfadi","go-ferien":"Wann ist schulfrei?","go-geburtstag":"Orte und Ideen zum Feiern","go-raeume":"Säle und Waldhütten mieten","go-notfall":"Notruf 144 · Tox Info 145"};
+  const SHORT={"go-ausflug":"Höfe, Zoos, Burgen und mehr","go-essen":"Mit Spielplatz oder Spielecke","go-spiel":(m=>m>=10||m<=3?"Jetzt auch Eisbahnen und Schlittelwege":m>=5&&m<=9?"Jetzt auch Badis und Seebäder":"Mit Karte, Bädern und Pumptracks")(new Date().getMonth()+1),"go-kurse":"Was läuft in den Ferien?","go-betreuung":"Kitas, Horte, Kindergärten","go-familie":"Beratung, Spielgruppen, Ludothek","go-vereine":"Sport, Musik, Pfadi","go-ferien":"Wann ist schulfrei?","go-geburtstag":"Orte und Ideen zum Feiern","go-raeume":"Säle und Waldhütten mieten","go-notfall":"Notruf 144 · Tox Info 145"};
   for(const id in SHORT){const t=$(id);const x=t&&t.querySelector(".tile-text");if(x)x.textContent=SHORT[id]}
   const ev=$("go-events");if(ev){const x=ev.querySelector(".tile-text");if(x&&/Anlässe für Kinder in der Region/.test(x.textContent))x.textContent="Anlässe für Kinder"}
   const grid=(ids)=>{const g=node("div","ha-grid");ids.forEach(id=>{const t=$(id);if(t)g.append(t)});return g};
