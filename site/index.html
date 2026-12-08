@@ -1157,11 +1157,12 @@ const SPF={swing:"Schaukel",basketswing:"Nestschaukel",slide:"Rutschbahn",sandpi
   const BZ={};ROOMS.forEach(r=>BZ[r.name]=r.bezirk);Object.values(Object.assign({},window.GEMEINDEN||{},(window.FAMILIENAGENDA||{}).gemeinden||{})).forEach(g=>{if(g.bezirk)BZ[g.name]=g.bezirk});
   // Freizeitanlagen (Eisbahn, Bäder, Schlittelwege, Pumptracks) aus freizeit.js, nach Gemeinde
   const FZ=window.FREIZEIT,FA={};const mo=new Date().getMonth()+1,winter=mo>=10||mo<=3,summer=mo>=5&&mo<=9;
-  const ART=[["alle","Alle","✨"],["spiel","Spielplätze","🛝"],["eis","Eisbahnen","⛸️"],["schlitteln","Schlittelwege","🛷"],["hallenbad","Hallenbäder","🏊"],["freibad","Frei- und Seebäder","☀️"],["rollsport","Skate & Pumptrack","🛹"]];
+  const ART=[["alle","Alle","✨"],["spiel","Spielplätze","🛝"],["eis","Eisbahnen","⛸️"],["schlitteln","Schlittelwege","🛷"],["winter","Winterzauber","🎄"],["hallenbad","Hallenbäder","🏊"],["freibad","Frei- und Seebäder","☀️"],["rollsport","Skate & Pumptrack","🛹"]];
   const AIC=Object.fromEntries(ART.map(x=>[x[0],x[2]])),ALB=Object.fromEntries(ART.map(x=>[x[0],x[1]]));
-  const inSeason=k=>k==="eis"||k==="schlitteln"?winter:k==="freibad"?summer:true;
-  const SEAS={eis:"❄️ Wintersaison",schlitteln:"❄️ Bei Schnee",freibad:"☀️ Sommersaison",hallenbad:"🏊 Ganzjährig, Zeiten prüfen",rollsport:"🛹 Bei trockenem Wetter"};
-  if(FZ)FZ.anlagen.forEach(a=>{const g=a.gn;if(!g)return;(FA[g]=FA[g]||[]).push(Object.assign({fz:1,f:[],_ic:AIC[a.k[0]]},a))});
+  const tdy=iso(new Date());const inSeason=k=>k==="eis"||k==="schlitteln"||k==="winter"?winter:k==="freibad"?summer:true;
+  const MSn=["Jan.","Feb.","März","Apr.","Mai","Juni","Juli","Aug.","Sept.","Okt.","Nov.","Dez."],dfmt=x=>{const d=new Date(x+"T12:00:00");return d.getDate()+". "+MSn[d.getMonth()]};
+  const SEAS={winter:"🎄 Nur im Winter",eis:"❄️ Wintersaison",schlitteln:"❄️ Bei Schnee",freibad:"☀️ Sommersaison",hallenbad:"🏊 Ganzjährig, Zeiten prüfen",rollsport:"🛹 Bei trockenem Wetter"};
+  if(FZ)FZ.anlagen.forEach(a=>{const g=a.gn;if(!g||(a.bis&&a.bis<tdy))return;(FA[g]=FA[g]||[]).push(Object.assign({fz:1,f:[],_ic:AIC[a.k[0]]},a))});
   MERK.f=[].concat(...Object.values(FA));
   const names=[...new Set([...Object.keys(D.gemeinden).filter(g=>D.gemeinden[g].length),...Object.keys(FA)])].sort((a,b)=>a.localeCompare(b,"de"));
   D.gemeinden=Object.assign({},D.gemeinden);names.forEach(g=>{if(!D.gemeinden[g])D.gemeinden[g]=[]});
@@ -1210,17 +1211,18 @@ const SPF={swing:"Schaukel",basketswing:"Nestschaukel",slide:"Rutschbahn",sandpi
     if(p.a)tags.unshift("📐 ca. "+(p.a>=1000?Math.round(p.a/100)*100:p.a)+" m²");if(p.ng>=2)tags.unshift("🧩 "+p.ng+" Spielgeräte");
     const meta=[p.g,p.sc?"auf dem Schulgelände":"",p.n&&p.s?"bei "+p.s:"",p.oh?"🕒 "+ohDe(p.oh):""].filter(Boolean).join(" · ");
     return withFav(mkCard({em:p.sc?"🏫":"🛝",title:pname(p),meta,desc:p.desc||"",tags,links:[["Route",groute(p.lat,p.lon)],["Fotos und Bewertungen auf Google",gmaps(p.lat,p.lon)]],km:p._d}),"@p:"+hk(p.lat+","+p.lon))}
-  function fcard(p){const tags=[];p.k.forEach(k=>tags.push(SEAS[k]));if(p.k[0]!=="hallenbad"&&p.k.length===1&&!inSeason(p.k[0]))tags.unshift("Gerade keine Saison");
+  function fcard(p){const tags=[];if(p.von&&p.bis)tags.push("📅 "+(p.von>tdy?dfmt(p.von)+" bis "+dfmt(p.bis):"bis "+dfmt(p.bis)));else p.k.forEach(k=>tags.push(SEAS[k]));if(p.tmp&&p.von>tdy)tags.push("Beginnt bald");if(!p.tmp&&p.k[0]!=="hallenbad"&&p.k.length===1&&!inSeason(p.k[0]))tags.unshift("Gerade keine Saison");
     const meta=[p.k.map(k=>ALB[k]).join(" und "),p.g||p.gn,p.oh?"🕒 "+ohDe(p.oh):""].filter(Boolean).join(" · ");
     const links=[];if(p.w)links.push(["Website",p.w]);links.push(["Route",groute(p.lat,p.lon)]);links.push(["Fotos und Bewertungen auf Google","https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(p.n+" "+(p.g||p.gn))]);
-    return withFav(mkCard({em:p._ic||"📍",title:p.n,meta,tags:tags.filter((x,i,a)=>x&&a.indexOf(x)===i),links,km:p._d}),"@f:"+hk(p.n+"|"+(p.gn||p.g)))}
+    if(p.q)links.push(["Quelle",p.q]);
+    return withFav(mkCard({em:p._ic||"📍",title:p.n,meta,desc:p.t||"",tags:tags.filter((x,i,a)=>x&&a.indexOf(x)===i),links,km:p._d}),"@f:"+hk(p.n+"|"+(p.gn||p.g)))}
   MERK.fc=z=>fcard(Object.assign({},z,{g:z.gn}));MERK.pc=z=>card(z);
   function render(){sync();box.replaceChildren();
     const fzOnly=art!=="alle"&&art!=="spiel";
     {const fs=document.querySelector("#view-spielplaetze .filters");if(fs)fs.querySelectorAll(".row").forEach((r,i)=>{if(i===1||i===2)r.hidden=fzOnly})}
     if(!selG&&!me&&!fzOnly){document.getElementById("spcount").textContent=names.reduce((n,g)=>n+D.gemeinden[g].length,0)+" Spielplätze in "+names.length+" Gemeinden";
       const sz=MERK.f.filter(a=>a.k.some(k=>inSeason(k)&&k!=="hallenbad"&&k!=="rollsport"));
-      if(sz.length){const wbox=node("div","sp-season");const ks=winter?["eis","schlitteln","hallenbad"]:summer?["freibad","hallenbad","rollsport"]:["hallenbad","rollsport"];
+      if(sz.length){const wbox=node("div","sp-season");const ks=winter?["eis","winter","schlitteln","hallenbad"]:summer?["freibad","hallenbad","rollsport"]:["hallenbad","rollsport"];
         wbox.append(node("b","",winter?"Jetzt im Winter":summer?"Jetzt im Sommer":"Jetzt offen"));ks.forEach(k=>{const n=MERK.f.filter(a=>a.k.includes(k)).length;if(!n)return;const bt=node("button","",AIC[k]+" "+n+" "+ALB[k]);bt.type="button";bt.addEventListener("click",()=>{art=k;render();scrollTo({top:0,behavior:"smooth"})});wbox.append(bt)});box.append(wbox)}
       box.append(node("p","note","Wähle oben deine Gemeinde oder «Sortieren: Nächste zuerst». Oder tippe hier auf eine Gemeinde:"));
       Object.keys(groups).sort((a,b)=>a.localeCompare(b,"de")).forEach(b=>{box.append(node("h2","bez","Bezirk "+b));const w=node("div","gpick");
@@ -1229,7 +1231,7 @@ const SPF={swing:"Schaukel",basketswing:"Nestschaukel",slide:"Rutschbahn",sandpi
     if(art==="alle"||art==="spiel")gl.forEach(g=>D.gemeinden[g].forEach(p=>L.push(Object.assign({g},p))));
     L=L.filter(p=>ageOk(p)&&(!selF||[...selF].every(k=>PF.find(x=>x[0]===k)[2](p)))&&!(small&&isSmall(p)));
     let Fz=[];if(art!=="spiel")gl.forEach(g=>(FA[g]||[]).forEach(a=>{if(art==="alle"||a.k.includes(art))Fz.push(Object.assign({},a,{g}))}));
-    const rank=a=>a.k.some(k=>inSeason(k)&&k!=="hallenbad")?0:a.k.includes("hallenbad")?1:2;
+    const rank=a=>a.tmp&&a.von<=tdy?0:a.k.some(k=>inSeason(k)&&k!=="hallenbad")?1:a.k.includes("hallenbad")?2:3;
     Fz.sort((a,b)=>rank(a)-rank(b)||a.g.localeCompare(b.g,"de")||a.n.localeCompare(b.n,"de"));
     if(me){[...L,...Fz].forEach(p=>p._d=km(me[0],me[1],p.lat,p.lon));L.sort((a,b)=>a._d-b._d);Fz.sort((a,b)=>rank(a)-rank(b)||a._d-b._d);if(!selG){L=L.slice(0,30);Fz=Fz.slice(0,fzOnly?40:10)}}else L.sort((a,b)=>a.g.localeCompare(b.g,"de")||pname(a).localeCompare(pname(b),"de"));
     const sg=selG?[...selG]:[],where=me&&!selG?" in deiner Nähe":!sg.length?" im Kanton":sg.length===1?" in "+sg[0]:" in "+sg.length+" Gemeinden";
