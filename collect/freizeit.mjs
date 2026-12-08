@@ -60,4 +60,13 @@ out.sort((a, b) => a.k[0].localeCompare(b.k[0]) || a.n.localeCompare(b.n, "de"))
 const cnt = {}; out.forEach(x => x.k.forEach(k => cnt[k] = (cnt[k] || 0) + 1)); console.log("anlagen:", out.length, JSON.stringify(cnt));
 for (const x of out) console.log(x.k.join("+").padEnd(18), (G[x.g] || {}).name?.padEnd(22), x.n, "|", x.le, x.sp, x.w ? "W" : "", x.oh ? "OH" : "");
 let manual = []; try { manual = JSON.parse(readFileSync("collect/freizeit-extra.json", "utf8")); } catch (e) {}
-writeFileSync("site/freizeit.js", "window.FREIZEIT=" + JSON.stringify({ stand: new Date().toISOString().slice(0, 10), anlagen: out, extra: manual }) + ";\n");
+// Von Hand ergänzte, oft temporäre Angebote: Koordinaten über die Ortssuche von swisstopo (geo.admin.ch)
+const today = new Date().toISOString().slice(0, 10);
+for (const m of manual) {
+  if (m.bis && m.bis < today) continue;
+  if (m.lat == null) { try { const r = await fetch("https://api3.geo.admin.ch/rest/services/api/SearchServer?type=locations&sr=4326&limit=1&searchText=" + encodeURIComponent(m.ort || m.n + " " + m.gn), { headers: { "User-Agent": "Familienagenda/1.0" } });
+    const j = await r.json(); const a = j.results && j.results[0] && j.results[0].attrs; if (a) { m.lat = +a.lat.toFixed(5); m.lon = +a.lon.toFixed(5); } console.log("geo", m.n, "->", a ? a.label.replace(/<[^>]+>/g, "") : "nicht gefunden"); } catch (e) { console.log("geo fehler", m.n, e.message); } }
+  if (m.lat == null) continue;
+  out.push({ n: m.n, k: m.k, g: codeOf[m.gn] || "", gn: m.gn, lat: m.lat, lon: m.lon, w: m.w || "", oh: m.oh || "", in: 0, op: "", sp: "", le: "extra", sea: "", len: "", von: m.von || "", bis: m.bis || "", t: m.t || "", q: m.q || "", tmp: 1 });
+}
+writeFileSync("site/freizeit.js", "window.FREIZEIT=" + JSON.stringify({ stand: new Date().toISOString().slice(0, 10), anlagen: out }) + ";\n");
