@@ -144,5 +144,138 @@
   "fee": 0,
   "t": "Eintritt frei während der regulären Öffnungszeiten.",
   "q": "https://zuerich.evous.ch/museen/kostenlose-museen/"
+ },
+ {
+  "n": "FLIP LAB Zürich (Trampolinpark)",
+  "k": "indoor",
+  "gn": "Rümlang",
+  "ort": "Oberglatterstrasse 35 Rümlang",
+  "in": 1,
+  "w": "https://fliplab.ch/zurich",
+  "t": "Trampolin- und Freestylepark mit über 110 Trampolinen auf rund 3000 m², mit Ninja-Zone.",
+  "q": "https://www.ilikeswitzerland.com/angebot/flip-lab-zuerich/"
+ },
+ {
+  "n": "BounceLab Rüti (Trampolinhalle)",
+  "k": "indoor",
+  "gn": "Rüti",
+  "ort": "Joweid Zentrum 18 Rüti",
+  "in": 1,
+  "w": "https://www.bouncelab.ch",
+  "t": "Grosse Trampolinhalle mit rund 4000 m²; schon Kinder ab einem Jahr können hier springen.",
+  "q": "https://www.freizeit.ch/freizeit/bounce-lab-trampolinhalle-ruti/"
+ },
+ {
+  "n": "Skills Park Winterthur",
+  "k": "indoor",
+  "gn": "Winterthur",
+  "ort": "Lagerplatz 17 Winterthur",
+  "in": 1,
+  "w": "https://www.skillspark.ch",
+  "t": "Grosse Indoor-Sporthalle mit Pumptrack, Skatepark, Big-Air-Schanze, Trampolinpark und Parkour; Velo, Skateboard und Scooter kann man mieten.",
+  "q": "https://www.zvv.ch/de/freizeit-und-events/freizeittipps/sport-und-action/skills-park-winterthur.html"
+ },
+ {
+  "n": "Trampolino Kinderparadies",
+  "k": "indoor",
+  "gn": "Dietikon",
+  "ort": "Lerzenstrasse 27 Dietikon",
+  "in": 1,
+  "w": "https://www.trampolino.info",
+  "t": "Indoor-Spielparadies für Kinder von 2 bis 15 Jahren mit riesigem Klettergerüst über drei Stockwerke und eigenem Bereich für Kinder bis 6.",
+  "q": "https://www.freizeit.ch/freizeit/trampolino-in-dietikon/"
+ },
+ {
+  "n": "Piratolino",
+  "k": "indoor",
+  "gn": "Winterthur",
+  "ort": "Oberer Deutweg 4 Winterthur",
+  "in": 1,
+  "w": "https://www.piratolino.com",
+  "t": "Indoor-Spielplatz für Kinder bis 14 mit Kletterlabyrinth, Trampolinen, Wellenrutsche, Kartbahn und Fantasy Golf.",
+  "q": "https://www.freizeit.ch/freizeit/20213/piratolino"
+ },
+ {
+  "n": "Wunderland Winterthur",
+  "k": "indoor",
+  "gn": "Winterthur",
+  "ort": "Steigstrasse 5 Winterthur",
+  "in": 1,
+  "t": "Indoor-Spielplatz für Kinder bis etwa 12 Jahre mit Bällebad, Rutschen, Klettervulkan, Hüpfburgen und Trampolinen.",
+  "q": "https://indoorspielplaetze.ch/zuerich/wunderland-winterthur/"
+ },
+ {
+  "n": "EMA Spielparadies",
+  "k": "indoor",
+  "gn": "Wetzikon",
+  "ort": "Zürcherstrasse 35 Wetzikon",
+  "in": 1,
+  "w": "http://www.ema-spielparadies.ch",
+  "t": "Indoor-Spielhalle mit Rutschen, Klettern, Trampolinen und Bällebad, mit Bereich für Kleinkinder ab 12 Monaten.",
+  "q": "https://www.local.ch/de/d/wetzikon-zh/8620/spiele/ema-spielparadies-PRcyJ4bZXicnn7DCzZNWgQ"
+ },
+ {
+  "n": "Zentrum ELCH Regensbergstrasse (Indoor-Spielplatz und Kafi)",
+  "k": "indoor",
+  "gn": "Zürich",
+  "ort": "Regensbergstrasse 209 Zürich",
+  "in": 1,
+  "w": "https://zentrumelch.ch/kafi-plus",
+  "t": "Familientreffpunkt in Oerlikon mit Indoor-Spielplatz und Familiencafé mit Spielecke, für Eltern mit kleinen Kindern.",
+  "q": "https://www.guidle.com/de/restaurants/alle/zuerich/familien-cafe-mit-spielecke-im-zentrum-elch-regensbergstrasse_A1fQsk7"
+ },
+ {
+  "n": "Familien- und Spielkafi Winterthur",
+  "k": "indoor",
+  "gn": "Winterthur",
+  "ort": "Sulzerallee 82 Winterthur",
+  "in": 1,
+  "t": "Familien- und Spielcafé in Winterthur.",
+  "q": "https://www.kinderthur.ch/aktivitaeten/indoor/spielen-und-toben/"
+ },
+ {
+  "n": "Spielcafé Gleis 9 3/4",
+  "k": "indoor",
+  "gn": "Winterthur",
+  "ort": "Wartstrasse 20 Winterthur",
+  "in": 1,
+  "t": "Spielcafé in Winterthur.",
+  "q": "https://www.kinderthur.ch/aktivitaeten/indoor/spielen-und-toben/"
+ },
+ {
+  "n": "Sternen Zauberei (Bewegungsraum mit Trampolin)",
+  "k": "indoor",
+  "gn": "Winterthur",
+  "ort": "Untere Vogelsangstrasse 6 Winterthur",
+  "in": 1,
+  "t": "Atelier mit grossem Bewegungsraum: Trampolin, Bälle, Verkleiden und Spiele.",
+  "q": "https://www.kinderthur.ch/aktivitaeten/indoor/spielen-und-toben/"
+ },
+ {
+  "merge": "Galaxy Golf",
+  "n": "Galaxy Golf (3D-Schwarzlicht-Minigolf)",
+  "k": "indoor",
+  "gn": "Rümlang",
+  "in": 1,
+  "t": "Schwarzlicht-Minigolf mit 3D-Effekten: 18 Bahnen in fünf Themenräumen.",
+  "q": "https://www.freizeit.ch/dossier/indoor-minigolf-spass-fur-die-ganze-familie/"
+ },
+ {
+  "merge": "Fantasy Golf",
+  "n": "Fantasy Fun Golf",
+  "k": "indoor",
+  "gn": "Winterthur",
+  "in": 1,
+  "t": "Indoor-Minigolf, auch bei Regen.",
+  "q": "https://www.freizeit.ch/freizeit/22227/omega-next-level-minigolf"
+ },
+ {
+  "merge": "Technorama",
+  "n": "Swiss Science Center Technorama",
+  "k": "museum",
+  "gn": "Winterthur",
+  "in": 1,
+  "t": "Science Center zum Anfassen und Ausprobieren auf vier Stockwerken; Kinder bis 5 Jahre gratis.",
+  "q": "https://www.zuerich.com/de/besuchen/kultur/technorama-winterthur-das-einzige-science-center-der-schweiz"
  }
 ]
