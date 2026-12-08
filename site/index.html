@@ -743,7 +743,7 @@ footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padd
   <div class="near"><p class="note" id="sp-near-msg"></p></div>
   <p id="spcount" class="count-line"></p>
   <main id="spiel"></main>
-  <footer>Liste: © OpenStreetMap-Mitwirkende (ODbL), Spielplätze jede Woche, Freizeitanlagen jeden Monat aktualisiert. Grösse und Spielgeräte stammen aus OpenStreetMap; «klein» heisst unter 200 m² mit höchstens zwei eingetragenen Geräten oder ohne Angaben. Saison und Öffnungszeiten bitte auf der Website der Anlage prüfen. Bewertungen und Fotos findest du über den Link zu Google beim Pin. Brunnen, Bäume und Schulgelände stammen aus Einträgen in OpenStreetMap, ohne Schätzung. Viele Spielplätze haben dort keinen Namen, dann steht «Spielplatz» und die Lage auf der Karte. Fehlt einer, kann man ihn auf openstreetmap.org selbst eintragen. <span id="spstand"></span></footer>
+  <footer>Liste: © OpenStreetMap-Mitwirkende (ODbL), Spielplätze jede Woche, Freizeitanlagen jeden Monat aktualisiert. Grösse und Spielgeräte stammen aus OpenStreetMap; «klein» heisst: ohne Namen, unter 200 m² und höchstens zwei eingetragene Geräte. Spielplätze ohne Grössenangabe werden immer gezeigt. Saison und Öffnungszeiten bitte auf der Website der Anlage prüfen. Bewertungen und Fotos findest du über den Link zu Google beim Pin. Brunnen, Bäume und Schulgelände stammen aus Einträgen in OpenStreetMap, ohne Schätzung. Viele Spielplätze haben dort keinen Namen, dann steht «Spielplatz» und die Lage auf der Karte. Fehlt einer, kann man ihn auf openstreetmap.org selbst eintragen. <span id="spstand"></span></footer>
 </div>
 
 <div class="wrap" id="view-notfall" hidden>
@@ -1167,7 +1167,7 @@ const SPF={swing:"Schaukel",basketswing:"Nestschaukel",slide:"Rutschbahn",sandpi
   D.gemeinden=Object.assign({},D.gemeinden);names.forEach(g=>{if(!D.gemeinden[g])D.gemeinden[g]=[]});
   let art="alle",small=true;try{small=localStorage.getItem("fa-sp-small")!=="0"}catch(e){}
   const hasA=Object.values(D.gemeinden).some(l=>l.some(p=>p.a));if(!hasA)small=false;
-  const isSmall=p=>!p.fz&&!p.n&&((p.a&&p.a<200&&(p.ng||0)<3)||(!p.a&&!(p.f||[]).length&&!p.sc));
+  const isSmall=p=>!p.fz&&!p.n&&p.a&&p.a<200&&(p.ng||0)<3;
   let selG=null,selF=null,age="all",me=null;
   const has=(p,...f)=>f.some(x=>p.f.includes(x));
   const PF=[["wasser","💧 Wasser oder Brunnen",p=>p.w||p.dw||has(p,"water","water_pump")],["schatten","⛱️ Schatten oder Bäume",p=>p.sh||p.wd||p.tr],["wald","🌲 Am Waldrand",p=>p.wd],["schule","🏫 Auf dem Schulgelände",p=>p.sc],["rollstuhl","♿ Rollstuhlgängig",p=>p.rs],
@@ -1207,7 +1207,7 @@ const SPF={swing:"Schaukel",basketswing:"Nestschaukel",slide:"Rutschbahn",sandpi
   function card(p){const tags=[];if(p.w||p.dw)tags.push("💧 Brunnen");if(p.sh)tags.push("⛱️ Schatten");if(p.wd)tags.push("🌲 Waldrand");else if(p.tr)tags.push("🌳 "+(p.tr===1?"1 Baum":p.tr+" Bäume"));
     p.f.map(f=>SPF[f]).filter(Boolean).filter((x,i,a)=>a.indexOf(x)===i).slice(0,5).forEach(t=>tags.push(t));
     if(p.min||p.max)tags.push(p.min&&p.max?p.min+"–"+p.max+" Jahre":p.min?"ab "+p.min+" Jahren":"bis "+p.max+" Jahre");if(p.rs)tags.push("♿ Rollstuhlgängig");
-    if(p.a)tags.unshift("📐 ca. "+(p.a>=1000?(Math.round(p.a/100)/10).toLocaleString("de-CH")+" a":p.a+" m²"));if(p.ng>=2)tags.unshift("🧩 "+p.ng+" Spielgeräte");
+    if(p.a)tags.unshift("📐 ca. "+(p.a>=1000?Math.round(p.a/100)*100:p.a)+" m²");if(p.ng>=2)tags.unshift("🧩 "+p.ng+" Spielgeräte");
     const meta=[p.g,p.sc?"auf dem Schulgelände":"",p.n&&p.s?"bei "+p.s:"",p.oh?"🕒 "+ohDe(p.oh):""].filter(Boolean).join(" · ");
     return withFav(mkCard({em:p.sc?"🏫":"🛝",title:pname(p),meta,desc:p.desc||"",tags,links:[["Route",groute(p.lat,p.lon)],["Fotos und Bewertungen auf Google",gmaps(p.lat,p.lon)]],km:p._d}),"@p:"+hk(p.lat+","+p.lon))}
   function fcard(p){const tags=[];p.k.forEach(k=>tags.push(SEAS[k]));if(p.k[0]!=="hallenbad"&&p.k.length===1&&!inSeason(p.k[0]))tags.unshift("Gerade keine Saison");
