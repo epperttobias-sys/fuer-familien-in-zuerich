@@ -387,6 +387,10 @@
 "e": "Advent Market on Robinson Playground",
 "p": "Adventsmarkt auf dem Robinsonspielplatz"
 },
+"Adventsmoment im Buechkafi Selah": {
+"e": "Advent moment in Buechkafi Selah",
+"p": "Adventsmoment im Buechkafi Selah"
+},
 "Adventsmärt in Schlieren": {
 "e": "Advent in Schlieren",
 "p": "Adventsmärt in Schlieren"
@@ -531,6 +535,18 @@
 "e": "April - October every 1st Saturday of the month from 10:00 - 15:00 o'clock or by appointment, Tel. 055 245 22 59 (evening) Open Saturdays 2020:(because of the Corona virus and the restrictive conditions remains",
 "p": "April - Oktober jeden 1. Samstag im Monat  von 10:00 - 15:00 Uhr oder nach Vereinbarung, Tel. 055 245 22 59 (abends)\n\nOffene Samstage 2020:(wegen dem Corona-Virus und den restriktiven Auflagen bleibt"
 },
+"AquaBaby – Babyschwimmen (ca. 12 Monate) in Kilchberg": {
+"e": "AquaBaby – Baby swimming (approx. 12 months) in Kilchberg",
+"p": "AquaBaby – Babyschwimmen (ca. 12 Monate) in Kilchberg"
+},
+"AquaKidz Mini – Eltern-Kind-Schwimmen (ab ca. 24 Monaten)": {
+"e": "AquaKidz Mini – Parent-child swimming (from about 24 months)",
+"p": "AquaKidz Mini – Eltern-Kind-Schwimmen (ab ca. 24 Monaten)"
+},
+"AquaKidz Mini – Eltern-Kind-Schwimmen (ab ca. 24 Monaten) in Kilchberg": {
+"e": "AquaKidz Mini – Parent-child swimming (from about 24 months) in Kilchberg",
+"p": "AquaKidz Mini – Eltern-Kind-Schwimmen (ab ca. 24 Monaten) in Kilchberg"
+},
 "Aquarina Adventszauber": {
 "e": "Aquarina Advent Magic",
 "p": "Aquarina Adventszauber"
@@ -546,6 +562,10 @@
 "Aschenputtel": {
 "e": "Cinderella",
 "p": "Aschenputtel"
+},
+"Astronomischer Lehrpfad mit Informationen über das Sonnensystem.": {
+"e": "Astronomical nature trail with information about the solar system.",
+"p": "Astronomischer Lehrpfad mit Informationen über das Sonnensystem."
 },
 "Atelier Adolf Holzmann im Advent, 6./ 13./ 20./ Dezember": {
 "e": "Atelier Adolf Holzmann im Advent, 6. / 13. / 20./ December",
@@ -1023,6 +1043,10 @@
 "e": "Book start and parental consultation with Nathalie Nicoll",
 "p": "Buchstart und Elternberatung mit Nathalie Nicoll"
 },
+"Buchstart «Reim & Spiel» 1": {
+"e": "Book start «Rim & Game» 1",
+"p": "Buchstart «Reim & Spiel» 1"
+},
 "Buchstart – Erzählen, Hören und Entdecken": {
 "e": "Book start – Narrating, listening and discovering",
 "p": "Buchstart – Erzählen, Hören und Entdecken"
@@ -1046,6 +1070,10 @@
 "Buchstart+ Жили-были - zweisprachiger Reim- und Spielspass in Russisch/Deutsch": {
 "e": "Bookstart+",
 "p": "Buchstart+ Жили-были - zweisprachiger Reim- und Spielspass in Russisch/Deutsch"
+},
+"Buchstart+/Mondókázó - zweisprachiger Reim- und Spielspass in Ungarisch/Deutsch": {
+"e": "Bookstart+/Mondókázó - Bilingual rhyme and game pass in Hungarian/German",
+"p": "Buchstart+/Mondókázó - zweisprachiger Reim- und Spielspass in Ungarisch/Deutsch"
 },
 "Buchstart-Treff": {
 "e": "Book Start Treff",
@@ -1494,6 +1522,10 @@
 "Das Quartier bäckt – diesmal mit Konzert von Overskilled": {
 "e": "The quarter bakes – this time with a concert by Overskilled",
 "p": "Das Quartier bäckt – diesmal mit Konzert von Overskilled"
+},
+"Das Quartier bäckt – diesmal mit Konzert von «ruby02»": {
+"e": "The quarter bakes – this time with a concert of «ruby02»",
+"p": "Das Quartier bäckt – diesmal mit Konzert von «ruby02»"
 },
 "Das Rösslitram im Advent": {
 "e": "The Rösslitram in Advent",
@@ -2023,6 +2055,10 @@
 "e": "Opening Advent window FAVU",
 "p": "Eröffnung Adventsfenster FAVU"
 },
+"Eröffnung Weihnachtskrippe im Gfenn": {
+"e": "Opening Christmas crib in Gfenn",
+"p": "Eröffnung Weihnachtskrippe im Gfenn"
+},
 "Es hat ein Kletterflugzeug mit einer integrierter, steilen Rutsche und ein kleines Klettergerüst auf sandigem Untergrund. Ein Picknicktisch bietet die Möglichkeit, etwas zur Ruhe zu kommen.": {
 "e": "It has a climbing plane with an integrated steep slide and a small climbing frame on sandy ground. A picnic table offers the possibility to get some rest.",
 "p": "Es hat ein Kletterflugzeug mit einer integrierter, steilen Rutsche und ein kleines Klettergerüst auf sandigem Untergrund. Ein Picknicktisch bietet die Möglichkeit, etwas zur Ruhe zu kommen."
@@ -2223,6 +2259,10 @@
 "e": "Family-Rorate - open to all!",
 "p": "Familien-Rorate - offen für alle!"
 },
+"Familien-Spielzeit mit Frogs in Mugs": {
+"e": "Family Playtime with Frogs in Mugs",
+"p": "Familien-Spielzeit mit Frogs in Mugs"
+},
 "Familien-Tanzworkshop: Breaking": {
 "e": "Family dance workshop: Breaking",
 "p": "Familien-Tanzworkshop: Breaking"
@@ -2242,6 +2282,10 @@
 "Familien-Weihnachtsgottesdienst": {
 "e": "Family Christmas Service",
 "p": "Familien-Weihnachtsgottesdienst"
+},
+"Familien-Weihnachtsgottesdienst mit Kinderliedern": {
+"e": "Family Christmas service with children's songs",
+"p": "Familien-Weihnachtsgottesdienst mit Kinderliedern"
 },
 "Familien-Weihnachtsgottesdienst, M. Pleines": {
 "e": "Family Christmas Service, M. Pleines",
@@ -2390,6 +2434,10 @@
 "Familiengottesdienst mit Krippenspiel": {
 "e": "Family service with nativity play",
 "p": "Familiengottesdienst mit Krippenspiel"
+},
+"Familiengottesdienst mit Krippenspiel \"D'Chinde vo Bethlehem\"": {
+"e": "Family service with nativity play \"D'Chinde vo Bethlehem\"",
+"p": "Familiengottesdienst mit Krippenspiel \"D'Chinde vo Bethlehem\""
 },
 "Familiengottesdienst mit Krippenspiel – Weihnachten gemeinsam erleben": {
 "e": "Family service with nativity play – experience Christmas together",
@@ -3591,6 +3639,10 @@
 "e": "Intensive holiday courses Sport holidays 2027",
 "p": "Intensiv-Ferienkurse Sportferien 2027"
 },
+"Intuitives Malen": {
+"e": "Intuitive painting",
+"p": "Intuitives Malen"
+},
 "JETZT - Der Zauber des Augenblicks": {
 "e": "Now - The spell of the moment",
 "p": "Jetzt - Der Zauber des Augenblicks"
@@ -3678,6 +3730,10 @@
 "KIDS DISCO - CHRISTMAS EDITION @EVENTHALLE STUDIO 21": {
 "e": "Kids disco - christmas edition @eventhalle studio 21",
 "p": "Kids disco - christmas edition @eventhalle studio 21"
+},
+"KIDS DISCO - FASNACHT EDITION @MAISON25, ZÜRICH": {
+"e": "Kids disco - fasnacht edition @maison25, zürich",
+"p": "Kids disco - fasnacht edition @maison25, zürich"
 },
 "KINDER-COIFFEUR": {
 "e": "Children's hairdresser",
@@ -4667,6 +4723,10 @@
 "e": "Cranes - GZ Riesbach",
 "p": "Kranzen - GZ Riesbach"
 },
+"Kreativ Atelier": {
+"e": "Creative Studio",
+"p": "Kreativ Atelier"
+},
 "Kreativ mitenand!": {
 "e": "Creative mitenand!",
 "p": "Kreativ mitenand!"
@@ -5539,6 +5599,10 @@
 "e": "Open ceramic works",
 "p": "Offenes Keramikwerk"
 },
+"Offenes Kreativ-Atelier": {
+"e": "Open creative studio",
+"p": "Offenes Kreativ-Atelier"
+},
 "Offenes Singen zu Samichlaus, Advent und Weihnachten": {
 "e": "Open singing to Saint Nicholas, Advent and Christmas",
 "p": "Offenes Singen zu Sankt Nikolaus, Advent und Weihnachten"
@@ -5546,6 +5610,10 @@
 "Offenes Weihnachtsessen Ref. Kirche Mattenbach": {
 "e": "Open Christmas dinner Ref. Church Mattenbach",
 "p": "Offenes Weihnachtsessen Ref. Kirche Mattenbach"
+},
+"Offizieller Schnuppertag Babyschwimmen mit AquaKidz": {
+"e": "Official trial day baby swimming with AquaKidz",
+"p": "Offizieller Schnuppertag Babyschwimmen mit AquaKidz"
 },
 "Oh Tannenbaum": {
 "e": "Oh fir tree",
@@ -5703,6 +5771,10 @@
 "e": "Pfäffiker Dorfete 2027",
 "p": "Pfäffiker Dorfete 2027"
 },
+"Piccolini (Kindersingen)": {
+"e": "Piccolini (children's singing)",
+"p": "Piccolini (Kindersingen)"
+},
 "Pinewood-Car-Rennen 2027": {
 "e": "Pinewood Car Race 2027",
 "p": "Pinewood-Car-Rennen 2027"
@@ -5714,6 +5786,10 @@
 "Planetenweg": {
 "e": "Planetary path",
 "p": "Planetenweg"
+},
+"Planetenweg von der Sonne zum Neptun im Massstab 1:10⁹ in Luftlinie; Wanderzeit: 90min. Pluto ist bei Eschenberg.": {
+"e": "Planetary path from the sun to Neptune in scale 1:109 in astrograde; hiking time: 90min. Pluto is near Eschenberg.",
+"p": "Planetenweg von der Sonne zum Neptun im Massstab 1:10⁹ in Luftlinie; Wanderzeit: 90min. Pluto ist bei Eschenberg."
 },
 "Planierte Fläche ohne Mauerspuren, westlicher Halsgraben. Im 13. Jh. Sitz der Mandacher, die ursprünglich ihren Sitz bei Brugg hatten. Burg im 14. Jh. aufgelassen. Kein öffentlicher Zugang.": {
 "e": "Planed area without traces of the wall, western moat. In the 13th century, the Mandachers, who originally had their seat near Brugg, left the castle in the 14th century. No public access.",
@@ -6002,6 +6078,10 @@
 "Rütner Kerzenziehen": {
 "e": "Rütner candle-drawing",
 "p": "Rütner Kerzenziehen"
+},
+"S' Bilderbuech läbt": {
+"e": "S' Bilderbuech blazes",
+"p": "S' Bilderbuech läbt"
 },
 "SAMICHLAUS- ZVIERI": {
 "e": "Saint Nicholas' zvieri",
@@ -7071,6 +7151,10 @@
 "e": "From Mexico to Christmas cookies",
 "p": "Von Mexico ins Weihnachtsgebäck"
 },
+"Von Mexiko ins Weihnachtsgebäck": {
+"e": "From Mexico to Christmas cookies",
+"p": "Von Mexiko ins Weihnachtsgebäck"
+},
 "Vondue with Pigs 14.2.2027": {
 "e": "Vondue with Pigs 14.2.2027",
 "p": "Vondue with Pigs 14.2.2027"
@@ -7446,6 +7530,10 @@
 "Weihnachtsmarkt, Auftritt des Chindsgichors": {
 "e": "Christmas market, performance of the chindsgichor",
 "p": "Weihnachtsmarkt, Auftritt des Chindsgichors"
+},
+"Weihnachtsmarkt: Open Factory Christmas Edition & Made in Zürich Initiative": {
+"e": "Christmas Market: Open Factory Christmas Edition & Made in Zurich Initiative",
+"p": "Weihnachtsmarkt: Open Factory Christmas Edition & Made in Zürich Initiative"
 },
 "Weihnachtsmenü im Zunfthaus zur Zimmerleuten": {
 "e": "Christmas menu in the guild house for carpenters",
@@ -8026,6 +8114,10 @@
 "«De chly Drache – ein mitreissendes Papier-Theater» Vom Kindertheater Philothea": {
 "e": "«De chly Dragon – a gripping paper theatre» From the Philothea Children's Theatre",
 "p": "«De chly Drache – ein mitreissendes Papier-Theater» Vom Kindertheater Philothea"
+},
+"«Die Zauberflöte – what else?»": {
+"e": "«The Magic Flute – what else?»",
+"p": "«Die Zauberflöte – what else?»"
 },
 "«Eimi schwümmt» Die Abschweifungen einer Kindergärtnerin Von und mit Vivianne Mösli": {
 "e": "«Eimi swollen» The deviations of a kindergarten teacher Von and with Vivianne Mösli",
