@@ -1,11 +1,10 @@
 [
  {
   "key": "staefa|Kinderkrippe Teddybär",
-  "w": "https://www.teddybaer-staefa.ch/",
-  "hits": {
-   "montessori": 1
-  },
-  "pages": 1
+  "w": "http://www.kinderkrippe-teddybaer.ch/",
+  "hits": {},
+  "pages": 0,
+  "err": "fetch failed"
  },
  {
   "key": "staefa|Kindertagesstätte pop e poppa",
@@ -48,13 +47,14 @@
   "key": "zuerich|ABB Kinderkrippe Mupfelchischte",
   "w": "https://www.abbkinderkrippen.ch/krippen-horte/mupfelchischte-oerlikon/",
   "hits": {},
-  "pages": 5
+  "pages": 0,
+  "err": "The operation was aborted due to timeout"
  },
  {
   "key": "zuerich|ABB Kinderkrippe Zwärgehuus",
   "w": "https://abbkinderkrippen.ch/",
   "hits": {},
-  "pages": 5
+  "pages": 3
  },
  {
   "key": "zuerich|Academicus",
@@ -132,15 +132,15 @@
  },
  {
   "key": "zuerich|Bambi",
-  "w": "",
+  "w": "https://www.kinderkrippe-bambi.ch/de/",
   "hits": {},
-  "pages": 0
+  "pages": 5
  },
  {
   "key": "zuerich|Bambis Chinderland",
-  "w": "",
+  "w": "https://www.kinderkrippe-bambi.ch/de/",
   "hits": {},
-  "pages": 0
+  "pages": 5
  },
  {
   "key": "zuerich|Bethanien",
@@ -245,10 +245,10 @@
  },
  {
   "key": "zuerich|globegarden",
-  "w": "https://www.globegarden.ch/",
+  "w": "https://www.globegarden.ch/locations/akidemy-maneggplatz",
   "hits": {
    "montessori": 5,
-   "bilingual": 2
+   "bilingual": 3
   },
   "pages": 5
  },
@@ -266,16 +266,16 @@
   "w": "https://www.globegarden.ch/locations/thurgauerstrasse",
   "hits": {
    "montessori": 5,
-   "bilingual": 5
+   "bilingual": 6
   },
   "pages": 5
  },
  {
   "key": "zuerich|Globegarden Childcare",
-  "w": "https://www.globegarden.ch/",
+  "w": "https://www.globegarden.ch/locations/akidemy-maneggplatz",
   "hits": {
    "montessori": 5,
-   "bilingual": 2
+   "bilingual": 3
   },
   "pages": 5
  },
@@ -2296,28 +2296,28 @@
  },
  {
   "key": "zuerich|pop e poppa",
-  "w": "https://popepoppa.ch",
+  "w": "https://www.popepoppa.ch/de/kita/zurichberg",
   "hits": {
    "montessori": 5,
    "bilingual": 2
   },
-  "pages": 5
+  "pages": 2
  },
  {
   "key": "zuerich|Pop e Poppa",
-  "w": "https://popepoppa.ch",
+  "w": "https://www.popepoppa.ch/de/kita/zurichberg",
   "hits": {
    "montessori": 5,
    "bilingual": 2
   },
-  "pages": 5
+  "pages": 2
  },
  {
   "key": "zuerich|Pop E Poppa",
   "w": "https://popepoppa.ch",
   "hits": {
    "montessori": 5,
-   "bilingual": 2
+   "bilingual": 1
   },
   "pages": 5
  },
@@ -2326,7 +2326,7 @@
   "w": "https://www.popepoppa.ch/",
   "hits": {
    "montessori": 5,
-   "bilingual": 2
+   "bilingual": 1
   },
   "pages": 5
  },
@@ -2441,7 +2441,7 @@
  },
  {
   "key": "u|Fugu Kinderkrippe",
-  "w": "https://www.kitafugu.ch/fugu-kinderkrippe-uster/",
+  "w": "https://www.kitafugu.ch/uster/",
   "hits": {},
   "pages": 2
  },
@@ -2456,7 +2456,7 @@
   "w": "https://www.globegarden.ch/locations/stadtpark",
   "hits": {
    "montessori": 5,
-   "bilingual": 4
+   "bilingual": 5
   },
   "pages": 5
  },
@@ -2520,7 +2520,7 @@
   "key": "u|Kita Chinderkram",
   "w": "https://kita-chinderkram.ch",
   "hits": {},
-  "pages": 4
+  "pages": 2
  },
  {
   "key": "u|Kita fugu",
@@ -2530,7 +2530,7 @@
  },
  {
   "key": "u|Kita Seegarten",
-  "w": "https://www.kitaseegarten.ch/",
+  "w": "http://www.kitaseegarten.ch/",
   "hits": {},
   "pages": 1
  },
@@ -2591,7 +2591,8 @@
   "key": "u|Verein Ramba-Zamba Kinderbetreuung",
   "w": "https://www.ramba-zamba.ch/",
   "hits": {},
-  "pages": 1
+  "pages": 0,
+  "err": "fetch failed"
  },
  {
   "key": "u|Waldkinder Uster",
@@ -2668,9 +2669,9 @@
  },
  {
   "key": "f|Kinderhaus \"s'2. Dihei\"",
-  "w": "http://www.kinderhaus-s2dihei.ch/",
+  "w": "",
   "hits": {},
-  "pages": 3
+  "pages": 0
  },
  {
   "key": "f|Kinderkrippe Tierlihof",
@@ -2697,7 +2698,7 @@
   "w": "https://www.globegarden.ch/locations/waedenswil",
   "hits": {
    "montessori": 5,
-   "bilingual": 6
+   "bilingual": 7
   },
   "pages": 5
  },
@@ -2958,7 +2959,7 @@
   "w": "https://www.globegarden.ch/locations/farbstrasse",
   "hits": {
    "montessori": 5,
-   "bilingual": 5
+   "bilingual": 6
   },
   "pages": 5
  },
@@ -3062,6 +3063,12 @@
   "pages": 2
  },
  {
+  "key": "wa|24.12.2026 Betriebsferien (Krippe geschloss...",
+  "w": "https://www.schule-wald.ch/_rte/anlass/188185",
+  "hits": {},
+  "pages": 3
+ },
+ {
   "key": "wa|Krippe Nokimuz",
   "w": "https://schule-wald.ch/tagesstruktur-krippe-nokimuz",
   "hits": {},
@@ -3160,7 +3167,8 @@
   "key": "winterthur|Betreuung Wartstrasse",
   "w": "https://www.schule-langwiesen.ch/angebote/internes-angebot/schulergaenzende-betreuung/p-38/",
   "hits": {},
-  "pages": 5
+  "pages": 0,
+  "err": "HTTP 404"
  },
  {
   "key": "winterthur|Betreuung Wülflingerstrasse",
@@ -3191,7 +3199,7 @@
   "w": "https://www.globegarden.ch/locations/trollstrasse",
   "hits": {
    "montessori": 5,
-   "bilingual": 4
+   "bilingual": 5
   },
   "pages": 5
  },
@@ -3253,7 +3261,7 @@
   "key": "winterthur|Kindertagesstätte der IPW",
   "w": "https://ipw.ch/ueber-uns/kindertagesstaette",
   "hits": {},
-  "pages": 3
+  "pages": 4
  },
  {
   "key": "winterthur|Kindertagesstätte KIKRI",
@@ -3310,12 +3318,6 @@
   "pages": 5
  },
  {
-  "key": "winterthur|Kita Child Care Corner",
-  "w": "http://www.child-care-corner.ch/",
-  "hits": {},
-  "pages": 2
- },
- {
   "key": "winterthur|KiTa Chrönli",
   "w": "https://www.kitachroenli.ch",
   "hits": {},
@@ -3349,7 +3351,7 @@
   "hits": {
    "montessori": 5,
    "natur": 1,
-   "bilingual": 4
+   "bilingual": 5
   },
   "pages": 5
  },
@@ -3420,7 +3422,7 @@
   "key": "winterthur|KiTa Sunneberg",
   "w": "https://kita-sunneberg.ch/",
   "hits": {},
-  "pages": 3
+  "pages": 1
  },
  {
   "key": "winterthur|Kita Trotro",
@@ -3471,9 +3473,9 @@
   "key": "winterthur|Montessori Kinderhaus",
   "w": "https://www.montessori-winterthur.ch/",
   "hits": {
-   "montessori": 19
+   "montessori": 12
   },
-  "pages": 2
+  "pages": 1
  },
  {
   "key": "winterthur|Nonna Rosa",
@@ -3543,17 +3545,15 @@
   "key": "d|Kinderhaus Imago",
   "w": "https://www.visoparents.ch/",
   "hits": {},
-  "pages": 5
+  "pages": 0,
+  "err": "fetch failed"
  },
  {
   "key": "d|Kinderkrippe Kinderwerkstatt",
   "w": "https://www.igkinderwerkstatt.ch/kinderkrippe.html",
-  "hits": {
-   "montessori": 14,
-   "pikler": 7,
-   "bilingual": 2
-  },
-  "pages": 2
+  "hits": {},
+  "pages": 0,
+  "err": "fetch failed"
  },
  {
   "key": "d|Kinderpavillon Empa Eawag",
@@ -3564,12 +3564,9 @@
  {
   "key": "d|Kinderwerkstatt",
   "w": "https://www.igkinderwerkstatt.ch/kinderkrippe.html",
-  "hits": {
-   "montessori": 14,
-   "pikler": 7,
-   "bilingual": 2
-  },
-  "pages": 2
+  "hits": {},
+  "pages": 0,
+  "err": "fetch failed"
  },
  {
   "key": "d|Pin-Pin",
@@ -3588,7 +3585,7 @@
   "key": "il|Hands-on-Kids",
   "w": "https://kita-hands4kids.ch/",
   "hits": {
-   "bilingual": 36,
+   "bilingual": 31,
    "natur": 2,
    "montessori": 1
   },
@@ -3622,6 +3619,12 @@
   "pages": 2
  },
  {
+  "key": "rickenbach|20.01.2027 | 14:00 Uhr - 16:00 Uhr Basteln für Kindergarten Kinder und 1. Klasse",
+  "w": "",
+  "hits": {},
+  "pages": 0
+ },
+ {
   "key": "rickenbach|Chinderchrippe Schlitzohr",
   "w": "https://chinderchrippe-schlitzohr.ch/",
   "hits": {},
@@ -3643,22 +3646,20 @@
   "key": "g|Kita Greifensee",
   "w": "https://www.kita-greifensee.ch/",
   "hits": {},
-  "pages": 0,
-  "err": "HTTP 502"
+  "pages": 5
  },
  {
   "key": "g|KITA Greifensee",
   "w": "https://www.vkka.ch/kindertagesstaetten/kita-greifensee",
   "hits": {},
-  "pages": 0,
-  "err": "HTTP 502"
+  "pages": 5
  },
  {
   "key": "buelach|Globegarden Glasi Kita",
   "w": "https://www.globegarden.ch/locations/glasi",
   "hits": {
    "montessori": 5,
-   "bilingual": 4
+   "bilingual": 5
   },
   "pages": 5
  },
@@ -3717,16 +3718,18 @@
  {
   "key": "o|Kita Perlä",
   "w": "https://www.xn--kita-perl-32a.ch/",
-  "hits": {},
-  "pages": 0,
-  "err": "HTTP 502"
+  "hits": {
+   "montessori": 3,
+   "pikler": 1,
+   "natur": 1
+  },
+  "pages": 5
  },
  {
   "key": "birmensdorf|Hort Primarschule Birmensdorf",
   "w": "https://www.primabirmensdorf.ch/web/cms.php?open=AngeboteundTarife",
   "hits": {},
-  "pages": 0,
-  "err": "robots"
+  "pages": 1
  },
  {
   "key": "birmensdorf|Kinderbetreuung Huetiberg",
@@ -3739,6 +3742,12 @@
   "w": "",
   "hits": {},
   "pages": 0
+ },
+ {
+  "key": "bonstetten|Chinderinsle Barabu",
+  "w": "https://www.barabu.org",
+  "hits": {},
+  "pages": 2
  },
  {
   "key": "bonstetten|Kinderzentrum",
@@ -3792,7 +3801,7 @@
   "w": "https://www.globegarden.ch/locations/gruetpark",
   "hits": {
    "montessori": 5,
-   "bilingual": 4
+   "bilingual": 5
   },
   "pages": 5
  },
@@ -3892,8 +3901,7 @@
   "key": "embrach|Kita Froschkönig",
   "w": "https://www.kzu-kita.ch/kita-froschkoenig/",
   "hits": {},
-  "pages": 0,
-  "err": "HTTP 502"
+  "pages": 2
  },
  {
   "key": "embrach|Kita Gwundertrucke",
@@ -3937,7 +3945,7 @@
  },
  {
   "key": "geroldswil|KiTa Stärneland",
-  "w": "https://www.kita-staerneland.ch/",
+  "w": "http://kita-staerneland.ch/",
   "hits": {},
   "pages": 2
  },
@@ -4006,7 +4014,7 @@
   "hits": {
    "montessori": 5,
    "natur": 1,
-   "bilingual": 4
+   "bilingual": 5
   },
   "pages": 5
  },
@@ -4089,7 +4097,7 @@
   "w": "https://www.popepoppa.ch",
   "hits": {
    "montessori": 5,
-   "bilingual": 2
+   "bilingual": 1
   },
   "pages": 5
  },
@@ -4189,8 +4197,7 @@
   "key": "bassersdorf|Tagesfamilienorganisation Zürcher Unterland (TFZU)",
   "w": "http://www.tfzu.ch/",
   "hits": {},
-  "pages": 0,
-  "err": "HTTP 502"
+  "pages": 2
  },
  {
   "key": "schlieren|Hort Zelgli",
@@ -4364,7 +4371,7 @@
   "hits": {
    "montessori": 5,
    "natur": 1,
-   "bilingual": 4
+   "bilingual": 5
   },
   "pages": 5
  },
@@ -4396,7 +4403,7 @@
   "key": "ba|Wunderchnöiel",
   "w": "https://spielgruppe-bauma.ch/",
   "hits": {
-   "natur": 6
+   "natur": 3
   },
   "pages": 3
  },
@@ -4449,6 +4456,12 @@
   "pages": 5
  },
  {
+  "key": "wettswilamalbis|Coccolino Wettswil",
+  "w": "https://www.coccolino.ch/",
+  "hits": {},
+  "pages": 3
+ },
+ {
   "key": "wettswilamalbis|Hort Ägerten",
   "w": "",
   "hits": {},
@@ -4495,7 +4508,8 @@
   "key": "a|Kita Purzelbaum",
   "w": "https://www.schule-maennedorf.ch/kita/967",
   "hits": {},
-  "pages": 4
+  "pages": 0,
+  "err": "fetch failed"
  },
  {
   "key": "e|Kinderkrippe Esslinäscht",
@@ -4702,13 +4716,13 @@
   "key": "baeretswil|Kindergarten Oberdorf 1-3",
   "w": "https://www.baeretswil.org/",
   "hits": {},
-  "pages": 4
+  "pages": 5
  },
  {
   "key": "baeretswil|Mittagstisch für Kindergarten- und Primarschulkinder",
   "w": "https://www.baeretswil.org/",
   "hits": {},
-  "pages": 4
+  "pages": 5
  },
  {
   "key": "oberweningen|Kinderkrippe Hosechnöpf",
@@ -4776,7 +4790,7 @@
   "key": "regensdorf|Kita Murmeli Huus",
   "w": "https://murmeli-huus.ch/kinderkrippe-regensdorf/",
   "hits": {
-   "natur": 1
+   "natur": 4
   },
   "pages": 4
  },
@@ -4799,7 +4813,7 @@
   "key": "regensdorf|Tagesfamilie Nidino",
   "w": "https://www.nidino.com/",
   "hits": {},
-  "pages": 1
+  "pages": 2
  },
  {
   "key": "dietlikon|globegarden Schulgasse",
@@ -4807,7 +4821,7 @@
   "hits": {
    "montessori": 5,
    "natur": 1,
-   "bilingual": 4
+   "bilingual": 5
   },
   "pages": 5
  },
@@ -4884,7 +4898,7 @@
   "key": "v|Kinderkrippe Avalon",
   "w": "https://kita-avalon.ch/",
   "hits": {},
-  "pages": 3
+  "pages": 2
  },
  {
   "key": "aesch|Hort Nessi",
@@ -5012,6 +5026,24 @@
   "pages": 4
  },
  {
+  "key": "benken|Infoschreiben schulergänzende Betreuung TAGI",
+  "w": "",
+  "hits": {},
+  "pages": 0
+ },
+ {
+  "key": "benken|Kindergarten Pfarreiheim",
+  "w": "",
+  "hits": {},
+  "pages": 0
+ },
+ {
+  "key": "benken|Kindergarten Räbli",
+  "w": "",
+  "hits": {},
+  "pages": 0
+ },
+ {
   "key": "flurlingen|Familienergänzende Betreuung (FEB) – Betreuungshaus Flurlingen",
   "w": "",
   "hits": {},
@@ -5036,24 +5068,6 @@
   "pages": 2
  },
  {
-  "key": "benken|Infoschreiben schulergänzende Betreuung TAGI",
-  "w": "",
-  "hits": {},
-  "pages": 0
- },
- {
-  "key": "benken|Kindergarten Pfarreiheim",
-  "w": "",
-  "hits": {},
-  "pages": 0
- },
- {
-  "key": "benken|Kindergarten Räbli",
-  "w": "",
-  "hits": {},
-  "pages": 0
- },
- {
   "key": "marthalen|Tagesfamilien Winterthur Weinland",
   "w": "",
   "hits": {},
@@ -5075,7 +5089,7 @@
   "key": "hoeri|Türmlihus-Kinderhort",
   "w": "https://www.schulehoeri.ch/angebote/tagesbetreuung/tuermlihus-kinderhort-1/p-183586/",
   "hits": {},
-  "pages": 3
+  "pages": 5
  },
  {
   "key": "daenikon|Tagesbetreuung Schule Rotflue",
@@ -5103,6 +5117,12 @@
  },
  {
   "key": "daegerlen|Tagesfamilien Winterthur Weinland",
+  "w": "",
+  "hits": {},
+  "pages": 0
+ },
+ {
+  "key": "q-purpur|Für Schulen, Kindergärten, Horte und KITAs",
   "w": "",
   "hits": {},
   "pages": 0
