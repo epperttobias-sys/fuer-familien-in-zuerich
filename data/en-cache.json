@@ -163,6 +163,10 @@
 "e": "Canceled: Parent coaching",
 "p": "Abgesagt: Eltern-Coaching"
 },
+"Achtung, fertig...Gacker, los!": {
+"e": "Ready, ready...gacker, go!",
+"p": "Achtung, fertig...Gacker, los!"
+},
 "Action Turnhalle": {
 "e": "Action gym",
 "p": "Action Turnhalle"
@@ -194,6 +198,10 @@
 "Advents-Anlass beim Schurterhaus": {
 "e": "Advents-Anlas at the Schurterhaus",
 "p": "Advents-Anlass beim Schurterhaus"
+},
+"Advents-Meditation im Rütihof - GZ Höngg": {
+"e": "Advent meditation in Rütihof - GZ Höngg",
+"p": "Advents-Meditation im Rütihof - GZ Höngg"
 },
 "Advents-Zmorge": {
 "e": "Advent breakfast",
@@ -458,6 +466,10 @@
 "Adventszauber mit Besuch vom Samichlaus🎅": {
 "e": "Advent magic with visit of Saint Nicholas",
 "p": "Adventszauber mit Besuch vom Sankt Nikolaus🎅"
+},
+"Adventure Camp": {
+"e": "Adventure Camp",
+"p": "Adventure Camp"
 },
 "Aescher Kinderfasnacht": {
 "e": "Aescher Kinderfasnacht",
@@ -738,6 +750,10 @@
 "Bastelnachmittag für Kinder in Begleitung einer Erwachsenen Person": {
 "e": "Crafting afternoon for children accompanied by an adult person",
 "p": "Bastelnachmittag für Kinder in Begleitung einer Erwachsenen Person"
+},
+"Bastelnachmittag: Squishies selber machen": {
+"e": "Crafting afternoon: making squishies yourself",
+"p": "Bastelnachmittag: Squishies selber machen"
 },
 "Basteltag": {
 "e": "Craft Day",
@@ -1295,6 +1311,10 @@
 "e": "Children's party with a visit from \"Sankt Nikolaus\"",
 "p": "Kinderfeier mit Besuch vom \"Sankt Nikolaus\""
 },
+"Chinderfäscht 2027": {
+"e": "Chicken barrel 2027",
+"p": "Chinderfäscht 2027"
+},
 "Chinderkönigschor": {
 "e": "Chinder King's Choir",
 "p": "Chinderkönigschor"
@@ -1467,6 +1487,10 @@
 "e": "Circus Conelli 2026 - Gala Evening",
 "p": "Circus Conelli 2026 - Gala Abend"
 },
+"Circus Conelli 2026 - Silvester-Gala": {
+"e": "Circus Conelli 2026 - New Year's Eve Gala",
+"p": "Circus Conelli 2026 - Silvester-Gala"
+},
 "Circus Monti - Poussière d'étoiles": {
 "e": "Circus Monti - Poussière d'étoiles",
 "p": "Circus Monti - Poussière d'étoiles"
@@ -1502,6 +1526,10 @@
 "Das Chamäleon ist eines der zwölf Dschungeltiere. Die Tiere wurden für die Kinder des Manessequartiers gebaut.": {
 "e": "The Chameleon is one of the twelve jungle animals. The animals were built for the children of the Manesse Quarter.",
 "p": "Das Chamäleon ist eines der zwölf Dschungeltiere. Die Tiere wurden für die Kinder des Manessequartiers gebaut."
+},
+"Das Huhn - verehrt und verzehrt": {
+"e": "The Chicken - revered and consumed",
+"p": "Das Huhn - verehrt und verzehrt"
 },
 "Das Museum Rietberg ist ein Museum für Kunst aus Asien, Afrika, Amerika und Ozeanien. Eintrittspreise: CHF 18 / 14 (reduziert)": {
 "e": "The Museum Rietberg is a museum of art from Asia, Africa, America and Oceania. Admission fees: CHF 18 / 14 (reduced)",
@@ -2163,6 +2191,10 @@
 "e": "Feel good expo 2027",
 "p": "Feel good expo 2027"
 },
+"FLOHMARKT": {
+"e": "Flea market",
+"p": "Flohmarkt"
+},
 "FORUM Adventsmarkt und Kerzenziehen der KiKo": {
 "e": "Forum Advent market and candle-drawing of the KiKo",
 "p": "Forum Adventsmarkt und Kerzenziehen der KiKo"
@@ -2186,6 +2218,10 @@
 "Familien - Gottesfeier": {
 "e": "Families - celebration of God",
 "p": "Familien - Gottesfeier"
+},
+"Familien Weihnachtsgottesdienst mit Krippenspiel 23.12.26, 17.00 Uhr": {
+"e": "Family Christmas service with nativity play 23.12.26, 5 p.m.",
+"p": "Familien Weihnachtsgottesdienst mit Krippenspiel 23.12.26, 17.00 Uhr"
 },
 "Familien Wort Gottes Feier mit Kommunion und HGU-Eröffnung": {
 "e": "Family Word of God Celebration with Communion and HGU Opening",
@@ -2367,6 +2403,10 @@
 "e": "Family Film Cameo: «Pumuckl and the Big Misunderstanding»",
 "p": "Familienfilm Kino Cameo: «Pumuckl und das grosse Missverständnis»"
 },
+"Familienfilm für Gross und Klein": {
+"e": "Family Film for Big and Small",
+"p": "Familienfilm für Gross und Klein"
+},
 "Familienfreundliches Ausflugsrestaurant mitten im Naherholungsgebiet Katzensee mit grossem Garten und Kinderspielplatz; zusätzlich wird eine Dampfbahn als Attraktion genannt.": {
 "e": "Family-friendly excursion restaurant in the middle of the Katzensee recreation area with large garden and children's playground; in addition, a steam train is called an attraction.",
 "p": "Familienfreundliches Ausflugsrestaurant mitten im Naherholungsgebiet Katzensee mit grossem Garten und Kinderspielplatz; zusätzlich wird eine Dampfbahn als Attraktion genannt."
@@ -2534,6 +2574,10 @@
 "Familienkafi und Mütter-/Väterberatung": {
 "e": "Family Kafi and Mothers'/Father Counselling",
 "p": "Familienkafi und Mütter-/Väterberatung"
+},
+"Familienkonzert Der kleine Prinz": {
+"e": "Family Concert The Little Prince",
+"p": "Familienkonzert Der kleine Prinz"
 },
 "Familienkonzert Der kleine Prinz ..": {
 "e": "Family Concert The Little Prince ..",
@@ -3239,6 +3283,10 @@
 "e": "Glasi Winter Magic",
 "p": "Glasi Winterzauber"
 },
+"GlücksTag - das Charity Event": {
+"e": "Lucky Day - the Charity Event",
+"p": "GlücksTag - das Charity Event"
+},
 "Glühweinhaus & Kerzenziehen": {
 "e": "Glühweinhaus & candle-drawing",
 "p": "Glühweinhaus & Kerzenziehen"
@@ -3647,6 +3695,10 @@
 "e": "Now - The spell of the moment",
 "p": "Jetzt - Der Zauber des Augenblicks"
 },
+"JETZT-Der Zauber des Augenblicks": {
+"e": "Now-The spell of the moment",
+"p": "Jetzt-Der Zauber des Augenblicks"
+},
 "JTBlausch": {
 "e": "JTBläuch",
 "p": "JTBlausch"
@@ -4015,9 +4067,21 @@
 "e": "Kids & Teens Show",
 "p": "Kids & Teens Show"
 },
+"Kids & Teens Show / Workshop": {
+"e": "Kids & Teens Show / Workshop",
+"p": "Kids & Teens Show / Workshop"
+},
 "Kids Church": {
 "e": "Kids Church",
 "p": "Kids Church"
+},
+"Kids Film-Workshop - Winter 2027 [Effretikon ZH]": {
+"e": "Kids Film Workshop - Winter 2027 [Effretikon ZH]",
+"p": "Kids Film-Workshop - Winter 2027 [Effretikon ZH]"
+},
+"Kids Film-Workshop - Winter 2027 [Winterberg ZH]": {
+"e": "Kids Film Workshop - Winter 2027 [Winterberg ZH]",
+"p": "Kids Film-Workshop - Winter 2027 [Winterberg ZH]"
 },
 "Kids Lounge mit Märchentelefon, Kinderecke, Kinderspeisen": {
 "e": "Kids lounge with fairytale telephone, children's corner, children's food",
@@ -4074,6 +4138,10 @@
 "Kinder basteln Weihnachtsgeschenke: winterliches Windlicht": {
 "e": "Children make Christmas gifts: wintery windlight",
 "p": "Kinder basteln Weihnachtsgeschenke: winterliches Windlicht"
+},
+"Kinder basteln Weihnachtskarten mit LED-Zauber": {
+"e": "Kids make Christmas cards with LED magic",
+"p": "Kinder basteln Weihnachtskarten mit LED-Zauber"
 },
 "Kinder dürfen Pizzateig kneten, Raketenglace zum Dessert": {
 "e": "Children are allowed to knead pizza dough, rocket ice cream for dessert",
@@ -4963,6 +5031,10 @@
 "e": "Light party in Kleinandelfingen, followed by snack in the center",
 "p": "Lichterfeier in Kleinandelfingen, im Anschluss Imbiss im Zentrum"
 },
+"Lichterfest auf der Schärrerwiese - GZ Höngg": {
+"e": "Light Festival on the Schärrerwiese - GZ Höngg",
+"p": "Lichterfest auf der Schärrerwiese - GZ Höngg"
+},
 "Lichterlabyrinth in der Predigerkirche": {
 "e": "Light labyrinth in the preacher's church",
 "p": "Lichterlabyrinth in der Predigerkirche"
@@ -5287,6 +5359,10 @@
 "e": "Morning hour has gold in his mouth",
 "p": "Morgenstund hat Gold im Mund"
 },
+"Move United Charity Dance Event – Kinder-Reha Schweiz": {
+"e": "Move United Charity Dance Event – Kinder-Reha Switzerland",
+"p": "Move United Charity Dance Event – Kinder-Reha Schweiz"
+},
 "Move it! with TVWB": {
 "e": "Move it! with TVWB",
 "p": "Move it! with TVWB"
@@ -5306,6 +5382,10 @@
 "Musik am Viehmarkt": {
 "e": "Music at the Viehmarkt",
 "p": "Musik am Viehmarkt"
+},
+"Musikalische Adventsfeier im Familienzentrum": {
+"e": "Musical Advent celebration in the family center",
+"p": "Musikalische Adventsfeier im Familienzentrum"
 },
 "Musikalischer Adventskalender": {
 "e": "Musical Advent Calendar",
@@ -5478,6 +5558,10 @@
 "Neujahrsbrunch": {
 "e": "New Year's brunch",
 "p": "Neujahrsbrunch"
+},
+"Neujahrsbrunch 2027": {
+"e": "New Year's brunch 2027",
+"p": "Neujahrsbrunch 2027"
 },
 "Nice climbing space, parental supervision is advised, but children love it": {
 "e": "Nice climbing space, parental supervision is advertised, but children love it",
@@ -5739,6 +5823,10 @@
 "e": "Panorama view of the Alps, Ruine Schauenberg",
 "p": "Panorama view of the Alps, Ruine Schauenberg"
 },
+"Pasta für die Ohren: Weihnachtsspecial mit Balladin": {
+"e": "Pasta for the ears: Christmas special with balladin",
+"p": "Pasta für die Ohren: Weihnachtsspecial mit Balladin"
+},
 "Pasta per tutti": {
 "e": "Pasta per tutti",
 "p": "Pasta per tutti"
@@ -5806,6 +5894,10 @@
 "Polarzauber am Hauptbahnhof Zürich": {
 "e": "Polarzauber at Zurich Central Station",
 "p": "Polarzauber am Hauptbahnhof Zürich"
+},
+"Polysport Camp": {
+"e": "Polysport Camp",
+"p": "Polysport Camp"
 },
 "Polysport- Tanzcamp Wädenswil": {
 "e": "Polysport- Tanzcamp Wädenswil",
@@ -6062,6 +6154,10 @@
 "Räbelicht schnitzen": {
 "e": "Carving tanning",
 "p": "Räbelicht schnitzen"
+},
+"Räbelichtli-Fäscht": {
+"e": "Rabelichtli-vessel",
+"p": "Räbelichtli-Fäscht"
 },
 "Räbeliechtli-Umzug": {
 "e": "Turnip lantern removal",
@@ -6511,6 +6607,10 @@
 "e": "Fun in the hall",
 "p": "Spass i dä Halle"
 },
+"SpiSpaSpo - Spielen, Spass und Sport": {
+"e": "SpiSpaSpo - Play, fun and sport",
+"p": "SpiSpaSpo - Spielen, Spass und Sport"
+},
 "Spiel + Sport": {
 "e": "Game + Sports",
 "p": "Spiel + Sport"
@@ -6718,6 +6818,10 @@
 "Spielzimmer, zwei eingezäunte Spielplätze, Malsachen, Kindermenü": {
 "e": "Games room, two fenced playgrounds, painting stuff, children's menu",
 "p": "Spielzimmer, zwei eingezäunte Spielplätze, Malsachen, Kindermenü"
+},
+"Sportferien-Workshops für Kinder und Jugendliche": {
+"e": "Sport holiday workshops for children and young people",
+"p": "Sportferien-Workshops für Kinder und Jugendliche"
 },
 "Sports & Chill": {
 "e": "Sports & Chill",
@@ -7155,6 +7259,10 @@
 "e": "From Mexico to Christmas cookies",
 "p": "Von Mexiko ins Weihnachtsgebäck"
 },
+"Vondue with Pigs": {
+"e": "Vondue with Pigs",
+"p": "Vondue with Pigs"
+},
 "Vondue with Pigs 14.2.2027": {
 "e": "Vondue with Pigs 14.2.2027",
 "p": "Vondue with Pigs 14.2.2027"
@@ -7190,6 +7298,10 @@
 "Vorprobe Krippenspiel": {
 "e": "Presample Crib game",
 "p": "Vorprobe Krippenspiel"
+},
+"Vorsorge früh regeln": {
+"e": "Precautions early",
+"p": "Vorsorge früh regeln"
 },
 "Vorstellungsgottesdienst der Erstkommunikanten mit Tauferneuerung": {
 "e": "Presentation service of the first communicators with baptismal renewal",
@@ -7459,6 +7571,10 @@
 "e": "Christmas concert with Attila Vural & Silvia-G. & Rhythm 25",
 "p": "Weihnachtskonzert mit Attila Vural & Silvia-G. & Rhythm 25"
 },
+"Weihnachtskrippe im Gfenn": {
+"e": "Nativity scene in Gfenn",
+"p": "Weihnachtskrippe im Gfenn"
+},
 "Weihnachtskugeln basteln": {
 "e": "Make Christmas balls",
 "p": "Weihnachtskugeln basteln"
@@ -7595,6 +7711,10 @@
 "e": "Christmas Way",
 "p": "Weihnachtsweg"
 },
+"Weihnachtswerken - GZ Loogarten": {
+"e": "Christmas Works - GZ Loogarten",
+"p": "Weihnachtswerken - GZ Loogarten"
+},
 "Weihnachtswerkstatt": {
 "e": "Christmas workshop",
 "p": "Weihnachtswerkstatt"
@@ -7694,6 +7814,10 @@
 "Winterbasteln ab der 4. Klasse": {
 "e": "Winter tins from the 4th class",
 "p": "Winterbasteln ab der 4. Klasse"
+},
+"Wintergeschichten-Morgen": {
+"e": "Winter Stories-Tomorrow",
+"p": "Wintergeschichten-Morgen"
 },
 "Winterkino im Winterzauber Zwhatt": {
 "e": "Winter cinema in the winter magic Zwhatt",
@@ -8186,6 +8310,10 @@
 "Öffentliche Hauptprobe Singspiel": {
 "e": "Public Main Sample Singing Game",
 "p": "Öffentliche Hauptprobe Singspiel"
+},
+"Öffentliche Hofführung": {
+"e": "Public management of the Court",
+"p": "Öffentliche Hofführung"
 },
 "Öffentliches KERZENZIEHEN in der Ludothek im EICHI, Niederglatt": {
 "e": "Public candle-drawing in the Ludothek im Eichi, Niederglatt",
