@@ -244,15 +244,6 @@
   "q": "https://www.kinderthur.ch/aktivitaeten/indoor/spielen-und-toben/"
  },
  {
-  "n": "Sternen Zauberei (Bewegungsraum mit Trampolin)",
-  "k": "indoor",
-  "gn": "Winterthur",
-  "ort": "Untere Vogelsangstrasse 6 Winterthur",
-  "in": 1,
-  "t": "Atelier mit grossem Bewegungsraum: Trampolin, Bälle, Verkleiden und Spiele.",
-  "q": "https://www.kinderthur.ch/aktivitaeten/indoor/spielen-und-toben/"
- },
- {
   "merge": "Galaxy Golf",
   "n": "Galaxy Golf (3D-Schwarzlicht-Minigolf)",
   "k": "indoor",
@@ -278,5 +269,87 @@
   "in": 1,
   "t": "Science Center zum Anfassen und Ausprobieren auf vier Stockwerken; Kinder bis 5 Jahre gratis.",
   "q": "https://www.zuerich.com/de/besuchen/kultur/technorama-winterthur-das-einzige-science-center-der-schweiz"
+ },
+ {
+  "n": "PIE Creative Café (Keramik bemalen)",
+  "k": "basteln",
+  "gn": "Zürich",
+  "ort": "Bederstrasse 94 Zürich",
+  "in": 1,
+  "w": "https://paintiteasy.ch/creative-cafe-zuerich/",
+  "t": "Keramik bemalen im Café, dazu weitere Kreativangebote. Täglich offen, Tisch reservieren empfohlen.",
+  "q": "https://paintiteasy.ch/creative-cafe-zuerich/"
+ },
+ {
+  "n": "Keramik Mal-Café",
+  "k": "basteln",
+  "gn": "Zürich",
+  "ort": "Forchstrasse 113 Zürich",
+  "in": 1,
+  "w": "https://www.keramikmal-cafe.ch",
+  "t": "Keramik selber bemalen, gemütlich für Gross und Klein.",
+  "q": "https://www.keramikmal-cafe.ch/kontakt"
+ },
+ {
+  "n": "Die kleine Töpferei (Keramik bemalen)",
+  "k": "basteln",
+  "gn": "Zürich",
+  "ort": "Ottikerstrasse 9 Zürich",
+  "in": 1,
+  "w": "https://www.diekleinetoepferei.com/service-page/keramik-bemalen",
+  "t": "Töpferei mit Angebot zum Keramik bemalen, auch für Kinder ab 7 Jahren.",
+  "q": "https://www.diekleinetoepferei.com/service-page/keramik-bemalen"
+ },
+ {
+  "n": "LOVE Creative Café (Keramik bemalen)",
+  "k": "basteln",
+  "gn": "Wädenswil",
+  "ort": "Seestrasse 287B Au ZH",
+  "in": 1,
+  "w": "https://lovecreative.ch",
+  "t": "Keramik bemalen am Zürichsee, auch mit der Familie; 5 Minuten zu Fuss vom Bahnhof Au ZH.",
+  "q": "https://lovecreative.ch/"
+ },
+ {
+  "n": "Familienzentrum Winterthur (Kreative Werkstatt)",
+  "k": "basteln",
+  "gn": "Winterthur",
+  "ort": "St. Gallerstrasse 50 Winterthur",
+  "in": 1,
+  "t": "Kreative Werkstatt für Kinder bis 5 Jahre: Materialien entdecken, schneiden, leimen, malen und ein eigenes Werk mitnehmen. Ohne Anmeldung, Daten in der Agenda.",
+  "q": "https://www.kinderthur.ch/events/kreative-werkstatt-fuer-kleine-kinder-2/"
+ },
+ {
+  "merge": "Sternen Zauberei",
+  "n": "Sternen Zauberei (Offenes Atelier)",
+  "k": "basteln",
+  "gn": "Winterthur",
+  "in": 1,
+  "w": "https://sternenzauberei.ch/offenes-atelier/",
+  "t": "Offenes Atelier für alle Generationen: malen, basteln, skulpturieren und Schmuck gestalten; dazu ein Bewegungsraum mit Trampolin. 10 Franken pro Stunde.",
+  "q": "https://oazis.app/en/event/offenes-atelier-winterthur-2026-12-05"
+ },
+ {
+  "n": "Kerzenziehen auf Uto Kulm",
+  "k": "basteln",
+  "gn": "Stallikon",
+  "lat": 47.34968,
+  "lon": 8.49175,
+  "in": 1,
+  "von": "2026-11-07",
+  "bis": "2027-01-03",
+  "t": "Kerzenziehen beim Winterzauber auf dem Uetliberg, 5.50 Franken pro 100 Gramm.",
+  "q": "https://www.nume.ch/?p=12490"
+ },
+ {
+  "n": "Zürcher Kerzenziehen am Hechtplatz",
+  "k": "basteln",
+  "gn": "Zürich",
+  "ort": "Hechtplatz Zürich",
+  "in": 1,
+  "sz": "advent",
+  "w": "https://www.zuerich.com/de/informieren-planen/jahreszeiten-und-klima/zuerich-im-winter/zuercher-kerzenziehen",
+  "t": "Traditionelles Kerzenziehen seit 1969, für alle Altersgruppen; jeweils in der Adventszeit, Daten auf der Website.",
+  "q": "https://www.zuerich.com/de/informieren-planen/jahreszeiten-und-klima/zuerich-im-winter/zuercher-kerzenziehen"
  }
 ]
