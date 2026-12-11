@@ -1041,7 +1041,7 @@ async function start(){
     try{const r=await fetch("events.json",{cache:"no-cache"});if(!r.ok)throw 0;data=await r.json()}catch(e){}
   }
   if(!data||!data.events||!data.gemeinden){document.getElementById("count").textContent="Die Anlässe konnten nicht geladen werden. Die Datei events.js fehlt im selben Ordner wie diese Seite.";return}
-  SITES=data.gemeinden;EVENTS=data.events;try{state.r=localStorage.getItem("fa-routine")==="1"}catch(x){}
+  SITES=data.gemeinden;EVENTS=data.events;setTimeout(()=>{const h=location.hash;if(h.startsWith("#basteln")&&window.renderBasteln)renderBasteln();else if(h.startsWith("#tipps")&&window.renderTipps)renderTipps()});try{state.r=localStorage.getItem("fa-routine")==="1"}catch(x){}
   document.getElementById("tile-text").textContent=EVENTS.length+" Anlässe aus "+Object.keys(SITES).length+" Gemeinden";
   const names=Object.values(SITES);
   const down=names.filter(s=>!s.ok).map(s=>s.name);
@@ -2092,7 +2092,18 @@ window.renderBasteln=function(){
   const n=new Date(),ti=iso(new Date(n.getFullYear(),n.getMonth(),n.getDate())),lim=iso(new Date(n.getFullYear(),n.getMonth(),n.getDate()+28));
   const codes=window.getHomeCodes?getHomeCodes():[],G=(window.FAMILIENAGENDA||{}).gemeinden||{};
   const BRE=/bastel|werkstatt|kerzenzieh|kerzen ziehen|töpfer|keramik|malatelier|mal-?nachmittag|malen für|kreativ|filzen|nähen|stricken|gestalt|werken\b|laterne|adventskr|kranz bind|kränze|druckwerk|siebdruck|atelier|krippe bauen|guetzli verzier|lebkuchen verzier/i;
-  const evs=(EVENTS||[]).filter(e=>e.bis>=ti&&e.von<=lim&&BRE.test(e.name)&&(!codes.length||e.gemeinden.some(c=>codes.includes(c))));
+  /* Saisonales Basteln: Themen je nach Monat (heute und in vier Wochen) */
+  const SEAS=[
+    {k:"advent",m:[11,12],l:"🎄 Advent",d:"Kerzenziehen, Adventskränze, Guetzli und Lebkuchen verzieren, Weihnachtswerkstatt",re:/kerzenzieh|kerzen ?ziehen|kerzen gie(ss|ß)|kerzen ?(bast|gestalt|verzier)|adventskr|kranz ?bind|kr(ä|ae)nze|guetzli ?(verzier|dekor)|lebkuchen|grittib(ä|ae)nz|krippen? ?(bau|bast|figur)|weihnachts-?(werk|bast|gebastel|atelier|karten|schmuck|deko|geschenk|special)|christmas|christbaumschmuck|baumschmuck|sterne?[- ]?(bast|falt|siebdruck)|fenstersterne|im advent|advent mit|windlicht|adventsbast|samichlaus.*bast/i},
+    {k:"winter",m:[1,2],l:"❄️ Winter",d:"Dreikönigskronen, Vogelhäuschen, Winterwerkstatt",re:/dreik(ö|oe)nig.*(kron|bast)|kronen ?bast|vogelh(a|ä)us|futterh(a|ä)us|meisenkn|winter(bast|werk|atelier)/i},
+    {k:"fasnacht",m:[1,2,3],l:"🎭 Fasnacht",d:"Larven und Masken gestalten, Kostüme nähen",re:/larven?[ -]?(mal|bast|gestalt|werk|bau)|masken? ?(bast|bau|gestalt|mal|werk)|fasnachts?(bast|werk|atelier|maske)|fasching.*bast|kost(ü|ue)m.*(n(ä|ae)h|bast)/i},
+    {k:"ostern",m:[3,4],l:"🐣 Ostern",d:"Eier färben und bemalen, Osternester, Palmen binden",re:/eier ?(f(ä|ae)rb|farb|mal|bemal|verzier|gestalt|tütsch)|ostereier|oster(bast|werk|atelier|nest|deko)|palm(en|buschen)? ?bind|palmbusch/i},
+    {k:"fruehling",m:[4,5],l:"🌷 Frühling",d:"Nistkästen bauen, Muttertagsgeschenke, Blumen und Samen",re:/nistk(a|ä)st|insektenhotel|muttertag.*(bast|werk|geschenk)|blumen ?kr(a|ä)nz|samenbomb|fr(ü|ue)hlings(bast|werk|deko)/i},
+    {k:"sommer",m:[6,7,8],l:"☀️ Sommer",d:"Drachen und Flosse bauen, Batik, Schnitzen, Steine bemalen",re:/drachen ?(bau|bast)|flo(ss|ß) ?bau|batik|seifenkist|schnitz(en|kurs|atelier)|steine ?bemal|wasserrad|sackmesser/i},
+    {k:"herbst",m:[9,10,11],l:"🍂 Herbst",d:"Räben und Kürbisse schnitzen, Laternen basteln, Blätter und Kastanien",re:/r(ä|ae)b(e|en|eli)[- ]?(schnitz|liecht.*(schnitz|bast))|r(ä|ae)ben ?schnitz|k(ü|ue)rbis ?(schnitz|aushöhl|gestalt)|k(ü|ue)rbisschnitz|laternen? ?(bast|bau|gestalt)|bl(ä|ae)tter ?(mal|druck|bast)|kastanien ?(bast|tier)|herbst(bast|werk|deko)|halloween.*(bast|werk|schnitz)/i}];
+  const m2=new Date(n.getFullYear(),n.getMonth(),n.getDate()+28).getMonth()+1,act=SEAS.filter(x=>x.m.includes(mo)||x.m.includes(m2));
+  const seasOf=e=>act.find(x=>x.re.test(e.name+" "+(e.desc||e.text||"")));
+  const evs=(EVENTS||[]).filter(e=>e.bis>=ti&&e.von<=lim&&(BRE.test(e.name)||act.some(x=>x.re.test(e.name)))&&!/film|kino|tanz|führung|fuehrung/i.test(e.name)&&(!codes.length||e.gemeinden.some(c=>codes.includes(c))));
   const orte=(MERK.a||[]).filter(z=>z.k==="basteln"&&!(z.sz==="advent"&&mo!==11&&mo!==12)&&(!z.bis||z.bis>=ti));
   [["ideen","✂️ Ideen für zu Hause",B.ideen.length],["anl","📅 Anlässe",evs.length],["orte","🎨 Orte",orte.length]].forEach(([k,t,c])=>{const b=node("button","",t);b.append(node("span","",String(c)));b.type="button";b.setAttribute("aria-pressed",String(T===k));b.addEventListener("click",()=>{window.BTT=k;renderBasteln()});tabs.append(b)});
   if(T==="ideen"){
@@ -2106,6 +2117,13 @@ window.renderBasteln=function(){
   }else if(T==="anl"){
     box.append(node("p","note",(codes.length?"In deiner Auswahl auf der Startseite, ":"Im ganzen Kanton, ")+"in den nächsten vier Wochen."));
     if(!evs.length){box.append(node("p","empty","Gerade keine Bastel-Anlässe gefunden."));return}
+    const cnt={all:evs.length,rest:evs.filter(e=>!seasOf(e)).length};act.forEach(x=>cnt[x.k]=evs.filter(e=>seasOf(e)===x).length);
+    const opts=[["all","Alle"]].concat(act.filter(x=>cnt[x.k]).map(x=>[x.k,x.l]),cnt.rest&&cnt.rest<cnt.all?[["rest","🖌️ Ateliers und Kurse"]]:[]);
+    let S=window.BTS;if(!opts.some(o=>o[0]===S)){const f=act.find(x=>cnt[x.k]);S=f?f.k:"all"}
+    opts.forEach(([k,t])=>{const b=node("button","",t);b.append(node("span","",String(cnt[k])));b.type="button";b.setAttribute("aria-pressed",String(S===k));b.addEventListener("click",()=>{window.BTS=k;renderBasteln()});flt.append(b)});
+    const cur=act.find(x=>x.k===S);if(cur)box.append(node("p","note","Saisonal: "+cur.d+"."));
+    const sel=S==="all"?evs.slice():S==="rest"?evs.filter(e=>!seasOf(e)):evs.filter(e=>seasOf(e)===cur);
+    evs.length=0;evs.push(...sel);
     const WDs=["So","Mo","Di","Mi","Do","Fr","Sa"];evs.sort((a,b)=>(a.von>ti?a.von:ti).localeCompare(b.von>ti?b.von:ti));
     evs.slice(0,80).forEach(e=>{const g=(G[e.gemeinden[0]]||{}).name||"",sh=e.von>ti?e.von:ti,d=new Date(sh+"T12:00:00");
       const c=withFav(mkCard({em:" ",title:e.name,href:e.w||e.url,meta:[(e.bis>sh?"bis "+e.bis.slice(8,10)+"."+e.bis.slice(5,7)+".":"")+(e.time?(e.bis>sh?" · ":"")+e.time+" Uhr":""),g,e.ort&&e.ort!==g?e.ort:""].filter(Boolean).join(" · "),tags:e.age&&e.age.label?[e.age.label]:[]}),favKey(e));
