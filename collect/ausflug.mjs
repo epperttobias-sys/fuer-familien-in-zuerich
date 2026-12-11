@@ -37,11 +37,12 @@ for (const e of data.elements) if (e.type === "relation" && e.tags && e.tags.bou
 const cross = (x, y, lines) => { let c = 0; for (const L of lines) for (let i = 1; i < L.length; i++) { const [x1, y1] = L[i - 1], [x2, y2] = L[i]; if ((y1 > y) !== (y2 > y) && x < (x2 - x1) * (y - y1) / (y2 - y1) + x1) c++; } return c; };
 const SKIP = /^(ente|gans|huhn|hahn|pfau|ziege|esel|schaf|kuh|pferd)$|triebwagen|güterwagen|personenwagen|lokomotive|friedhof|denkmal|gedenk|grab|wegkreuz|bildstock|brunnen$|kapelle|kirche|parkplatz|bushaltestelle|haltestelle|hotel|restaurant|tankstelle|swisscom|antenne|funkturm|sendeturm|wasserturm|hochspannung|stall\b|schützenhaus/i;
 const WEG = /märli|märchen|erlebnis(weg|pfad)|barfuss|themenweg|lehrpfad|sagenweg|zwergenweg|wichtel|planetenweg|naturpfad|waldpfad|kinderweg|familienweg|hörpfad|rätselweg|entdeckerweg/i;
-const KIDS = /kind|kids|chind|baby|bébé|bebe|knirps|zwerg|mini|petit|enfant|zwärg|stork|storch|tschüttel|bambini|bimbi/i, KB = /kinder.*b(ö|oe)rse|kinderbrocki|chinder.*b(ö|oe)rse|kinder.?second|second.?hand.*kind/i;
+const KIDS = /kind|kids|chind|baby|bébé|bebe|knirps|zwerg|enfant|zwärg|stork|storch|tschüttel|bambini|bimbi/i, KB = /kinder.*b(ö|oe)rse|kinderbrocki|chinder.*b(ö|oe)rse|kinder.?second|second.?hand.*kind/i;
 function kind(t) {
   if (t.shop) {
     const sh = t.shop === "second_hand" || t.shop === "charity" || /^(only|yes)$/.test(t.second_hand || "");
     const kids = KIDS.test(t.name || "") || /children|babies/.test(t.clothes || "") || t.shop === "baby_goods" || t.shop === "toys";
+    if (/brokids|förderangebot|brocki$/i.test(t.name || "") && !KB.test(t.name || "")) return null;
     return (sh && kids) || KB.test(t.name || "") ? "boerse" : null;
   }
   if (t.route || t.highway) return /bahn|zug|velo|bike|dvzo|=>/i.test(t.name || "") ? null : "weg";
