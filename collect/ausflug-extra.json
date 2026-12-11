@@ -629,5 +629,106 @@
   "in": 1,
   "t": "Keramik-Malstudio mit Workshops zum Bemalen, Termine über Eventfrog.",
   "q": "https://eventfrog.ch/en/p/art-exhibitions/other-art-events/ceramic-painting-workshop-7440091383342316126.html"
+ },
+ {
+  "n": "Kinderkleiderbörse Schlieren",
+  "k": "boerse",
+  "bt": "saison",
+  "gn": "Schlieren",
+  "ort": "Freiestrasse 14 Schlieren",
+  "in": 1,
+  "t": "Zweimal im Jahr im Stürmeierhuus: im Frühling (März) und im Herbst (September), jeweils Samstag 9 bis 12 Uhr. Kleider bis Grösse 186, Schuhe, Spiele, Bücher und Babyzubehör. Verkaufsplätze sind limitiert, früh anmelden.",
+  "q": "https://www.guidle.com/de/d1am19"
+ },
+ {
+  "n": "Kinder-Kleiderbörse Familienverein Dürnten",
+  "k": "boerse",
+  "bt": "saison",
+  "gn": "Dürnten",
+  "ort": "Nauenstrasse 44 8632 Tann",
+  "in": 1,
+  "t": "Im Frühling und im Herbst in der Mehrzweckhalle Blatt in Tann: Baby- und Kinderkleider, Schuhe, Spielsachen, Wintersportartikel, Kinderfahrzeuge und Babyartikel. Wer verkauft, braucht vorher eine Verkäufernummer.",
+  "q": "https://www.guidle.com/de/1t4tiJ"
+ },
+ {
+  "n": "Kinderkleiderbörse Rümlang",
+  "k": "boerse",
+  "bt": "saison",
+  "gn": "Rümlang",
+  "ort": "Katzenrütistrasse 6 Rümlang",
+  "in": 1,
+  "t": "Im Frühling und im Herbst im Gemeindesaal (Schulhaus Worbiger), mit Kinderflohmarkt und Kaffeestube. Kleider ab Grösse 50, Umstandsmode, Kinderwagen und Sportartikel wie Velos, Ski und Schlittschuhe. 20 Prozent des Erlöses gehen an eine Kinder-Organisation.",
+  "q": "https://www.guidle.com/de/suche/ruemlang/kinderkleiderboerse-im-herbst_AGnTdfj"
+ },
+ {
+  "n": "Kinderartikelbörse Küsnacht",
+  "k": "boerse",
+  "bt": "saison",
+  "gn": "Küsnacht",
+  "ort": "Heslibach Küsnacht",
+  "in": 1,
+  "t": "Kinderartikelbörse in der HesliHalle, zuletzt im September. Termine auf Eventfrog.",
+  "q": "https://eventfrog.ch/en/events/ch/second-hand/weekend.html"
+ },
+ {
+  "n": "Kinderkleiderbörse Bülach (HertiLabor)",
+  "k": "boerse",
+  "bt": "saison",
+  "gn": "Bülach",
+  "ort": "Bülach",
+  "in": 1,
+  "t": "Kinderkleiderbörse im HertiLabor mit mehreren Verkaufstagen pro Saison. Die Termine stehen in der Agenda der Stadt Bülach.",
+  "q": "https://www.buelach.ch/_rte/anlass/7284098"
+ },
+ {
+  "n": "Verein ABRI Herbstbörse",
+  "k": "boerse",
+  "bt": "saison",
+  "gn": "Volketswil",
+  "ort": "Volketswil",
+  "in": 1,
+  "t": "Herbstbörse in der Quartieranlage Steibrugg für Familien mit kleinem Budget: Kleider, Spielsachen und Velos.",
+  "q": "https://www.guidle.com/de/veranstaltungen/dies-das/volketswil/verein-abri-herbstboerse-2027_AR8CmbH"
+ },
+ {
+  "n": "Kinderkleiderbörse Friesenberg",
+  "k": "boerse",
+  "bt": "laden",
+  "gn": "Zürich",
+  "ort": "Schweighofstrasse 195 Zürich",
+  "in": 1,
+  "t": "Ständige Secondhand-Börse für Kinderkleider, seit 1990. Öffnungszeiten auf der Website.",
+  "q": "https://www.familienleben.ch/baby/austattung/kinderkleiderboerse-in-ihrer-region-zuerich-und-co-5908"
+ },
+ {
+  "n": "Kinderkleiderbörse Altstetten",
+  "k": "boerse",
+  "bt": "laden",
+  "gn": "Zürich",
+  "ort": "Feldblumenstrasse 30 Zürich",
+  "in": 1,
+  "t": "Ständige Secondhand-Börse vom Baby bis zum Teenager, dazu Spielzeug, Bücher und Verkleidungssachen.",
+  "q": "https://zuri.net/de/zurich/shopping/kinderkleiderboerse-altstetten-4559.htm"
+ },
+ {
+  "n": "Kinderkleiderbörse Hottingen",
+  "k": "boerse",
+  "bt": "laden",
+  "gn": "Zürich",
+  "ort": "Klosbachstrasse 97 Zürich",
+  "in": 1,
+  "t": "Ständige Secondhand-Börse für Kinderkleider in Hottingen.",
+  "q": "https://zuri.net/de/zurich/shopping/kinderkleiderborse-hottingen-4870.htm"
+ },
+ {
+  "n": "Läbesruum Spiel- und Sportbörse",
+  "k": "boerse",
+  "bt": "laden",
+  "gn": "Winterthur",
+  "ort": "Pflanzschulstrasse 8 Winterthur",
+  "in": 1,
+  "w": "https://www.laebesruum.ch/spielundsportboerse",
+  "t": "Secondhand-Spielsachen, Spiele und Sportartikel für Kinder und Erwachsene.",
+  "q": "https://www.publiceye.ch/fileadmin/doc/PublicEye/Regrus/Gschiider-iichaufe_2026.pdf"
  }
 ]

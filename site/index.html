@@ -392,6 +392,7 @@ footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padd
 .mk-main{flex:1 1 220px;background:var(--sun);color:var(--sun-ink);box-shadow:0 4px 0 rgba(0,0,0,.12)}.mk-main:active{transform:translateY(2px);box-shadow:0 2px 0 rgba(0,0,0,.12)}
 .mk-alt{background:rgba(255,255,255,.2);color:#fff}
 .mk-note{margin:10px 0 0;font-size:.85rem;opacity:.85}.mk-hero .ok{margin:10px 0 0;font-weight:800;background:rgba(255,255,255,.2);display:inline-block;padding:6px 12px;border-radius:999px}
+.kb-tips{margin:0 0 6px;padding:0 4px 0 22px;display:grid;gap:8px;line-height:1.45}.kb-tips li::marker{color:var(--accent)}
 .mk-sec{display:flex;align-items:center;gap:8px;font:800 1.1rem var(--display);margin:22px 2px 10px}.mk-sec .n{font:800 .8rem var(--body);background:var(--soft);color:var(--accent);border-radius:999px;padding:3px 9px}
 .evc .em.mk-date{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;background:var(--soft);color:var(--accent);font-size:1rem;line-height:1}
 .mk-date small{font-size:.66rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em}.mk-date b{font:800 1.35rem/1.05 var(--display)}.mk-date i{font-style:normal;font-size:.66rem;font-weight:700;opacity:.8}
@@ -588,6 +589,12 @@ footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padd
       <span class="tile-text">Ideen für zu Hause, Ateliers und Kerzenziehen</span>
       <span class="tile-arrow" aria-hidden="true">→</span>
     </a>
+    <a class="tile" href="#boersen" id="go-boersen" style="--tc:#0d9488">
+      <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3l5 4-3 3-2-1v12H8V9l-2 1-3-3 5-4c1 1.5 2.5 2 4 2s3-.5 4-2z"/></svg></span>
+      <span class="tile-title">Kinderkleiderbörsen</span>
+      <span class="tile-text">Börsen, Secondhand und Kinderflohmärkte</span>
+      <span class="tile-arrow" aria-hidden="true">→</span>
+    </a>
     <a class="tile tile-alt" href="#merkliste" id="go-merkliste">
       <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg></span>
       <span class="tile-title">Merkliste</span>
@@ -686,6 +693,18 @@ footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padd
   <p id="facount" class="count-line"></p>
   <main id="familie"></main>
   <footer>Quellen: Mütter- und Väterberatung und Bezirksübersichten vom Kanton Zürich, Spielgruppen, Elternvereine und Familienzentren aus den Websites und Vereinslisten der Gemeinden, Bibliotheken, Ludotheken, Bäder und Treffpunkte aus OpenStreetMap. Was dort fehlt, fehlt auch hier. Angaben ohne Gewähr, bitte vor dem Besuch auf der Website prüfen. <span id="fastand"></span></footer>
+</div>
+
+<div class="wrap" id="view-boersen" hidden>
+  <a class="back" href="#" data-back>← Übersicht</a>
+  <header>
+    <h1>Kinderkleiderbörsen</h1>
+    <p class="lead">Börsen, Kinderflohmärkte und Secondhand für Kinderkleider, Spielsachen und Sportartikel. Keine Läden mit Neuware.</p>
+  </header>
+  <div class="mk-tabs bt-tabs" id="kb-tabs" role="group" aria-label="Bereich"></div>
+  <div class="sp-arts" id="kb-filter" role="group" aria-label="Filter"></div>
+  <main id="boersen"></main>
+  <footer>Termine stammen aus den Agenden der Gemeinden und werden täglich aktualisiert. Die Börsen auf der Karte sind eigene Recherche mit Quelle. Die Daten können sich ändern, bitte vor dem Besuch auf der Website prüfen.</footer>
 </div>
 
 <div class="wrap" id="view-basteln" hidden>
@@ -1041,7 +1060,7 @@ async function start(){
     try{const r=await fetch("events.json",{cache:"no-cache"});if(!r.ok)throw 0;data=await r.json()}catch(e){}
   }
   if(!data||!data.events||!data.gemeinden){document.getElementById("count").textContent="Die Anlässe konnten nicht geladen werden. Die Datei events.js fehlt im selben Ordner wie diese Seite.";return}
-  SITES=data.gemeinden;EVENTS=data.events;setTimeout(()=>{const h=location.hash;if(h.startsWith("#basteln")&&window.renderBasteln)renderBasteln();else if(h.startsWith("#tipps")&&window.renderTipps)renderTipps()});try{state.r=localStorage.getItem("fa-routine")==="1"}catch(x){}
+  SITES=data.gemeinden;EVENTS=data.events;setTimeout(()=>{const h=location.hash;if(h.startsWith("#basteln")&&window.renderBasteln)renderBasteln();else if(h.startsWith("#boersen")&&window.renderBoersen)renderBoersen();else if(h.startsWith("#tipps")&&window.renderTipps)renderTipps()});try{state.r=localStorage.getItem("fa-routine")==="1"}catch(x){}
   document.getElementById("tile-text").textContent=EVENTS.length+" Anlässe aus "+Object.keys(SITES).length+" Gemeinden";
   const names=Object.values(SITES);
   const down=names.filter(s=>!s.ok).map(s=>s.name);
@@ -1482,7 +1501,8 @@ const AKS=[["hof","🐄 Bauernhöfe und Hoftiere"],["beiz","🥨 Ausflugsbeizen 
   function li(z){const tags=[];if(isFree(z))tags.push(z.fee===0||FREEK.has(z.k)?"💸 Gratis":"💸 Gratis-Angebot");if(z.sz==="sommer")tags.push("☀️ Saison Frühling bis Herbst");if(z.sz==="advent")tags.push("🕯️ In der Adventszeit");if(z.bis){const f=x=>{const d=new Date(x+"T12:00:00");return d.getDate()+". "+MS[d.getMonth()]};tags.unshift("📅 "+(z.von>iso(new Date())?f(z.von)+" bis "+f(z.bis):"bis "+f(z.bis)))}if(z.oh)tags.push("🕒 "+ohDe(z.oh));if(z.in)tags.push("🏠 Auch bei Regen");
     const links=[];if(z.w)links.push(["Website",z.w]);else if(!["feuer","aussicht"].includes(z.k))links.push(wsearch(z.n,(GM[z.g]||{}).name));if(z.wp)links.push(["Wikipedia",z.wp]);if(z.q&&z.q!==z.w)links.push(["Quelle",z.q]);const aq=encodeURIComponent(z.n+" "+((GM[z.g]||{}).name||""));links.push(["Karte",z.ap?"https://www.google.com/maps/search/?api=1&query="+aq:gmaps(z.lat,z.lon)],["Route",z.ap?"https://www.google.com/maps/dir/?api=1&destination="+aq:groute(z.lat,z.lon)]);
     return withFav(mkCard({em:(KL[z.k]||"📍").split(" ")[0],title:z.n,meta:[(GM[z.g]||{}).name,z.d||(KL[z.k]||"").replace(/^\S+\s/,"")].filter(Boolean).join(" · "),desc:z.t?"✅ "+z.t:"",tags,links,km:z._d}),"@a:"+hk(z.n+"|"+z.g))}
-  MERK.a=A.ziele;MERK.ac=li;
+  const ALLZ=A.ziele;window.BOERSEN=ALLZ.filter(z=>z.k==="boerse");A.ziele=ALLZ.filter(z=>z.k!=="boerse");
+  MERK.a=ALLZ;MERK.ac=li;
   function render(){sync();box.replaceChildren();
     const mo=new Date().getMonth()+1;
     let L=A.ziele.filter(z=>!(z.sz==="advent"&&mo!==11&&mo!==12)&&(!selG||selG.has(z.g))&&(!selK||selK.has(z.k))&&(rain!==true||z.in)&&(rain!=="free"||isFree(z))).map(z=>Object.assign({},z,{_d:me?km(me[0],me[1],z.lat,z.lon):null}));
@@ -1832,10 +1852,10 @@ function gebText(c){const n=GEB.filter(x=>x.g===c).length;const R=ROOMS.find(r=>
       ss.innerHTML='<span class="sun"></span>'+sc.querySelector("svg").outerHTML;
       const bar=document.createElement("a");bar.href="#";bar.className="subbar";bar.setAttribute("data-back","");bar.setAttribute("aria-label","Zurück zur Übersicht");
       const l2=leu.cloneNode(true);l2.removeAttribute("role");l2.setAttribute("aria-hidden","true");
-      const KT={"view-events":["Events","Was läuft für Kinder in deiner Region?"],"view-saison":["Saisonale Highlights","Was gerade Saison hat"],"view-ausflug":["Ausflugsziele","Tierparks, Museen, Burgen und mehr"],"view-essen":["Restaurants","Wo Kinder spielen können"],"view-familie":["Familienangebote","Was es in deiner Gemeinde gibt"],"view-vereine":["Vereine","Sport, Musik, Pfadi und mehr"],"view-spielplaetze":["Spielplätze & Freizeit","Spielplätze, Eisbahnen, Bäder und mehr"],"view-raeume":["Event-Räume","Säle und Waldhütten zum Mieten"],"view-ferien":["Schulferien","Wann ist schulfrei?"],"view-notfall":["Kinderarzt & Notfall","Schnelle Hilfe für dein Kind"],"view-kurse":["Ferienkurse","Was läuft in den Schulferien?"],"view-geburtstag":["Kindergeburtstag","Orte und Ideen zum Feiern"],"view-betreuung":["Kita & Betreuung","Kitas, Horte und Kindergärten"],"view-merkliste":["Merkliste","Gemerkt und mit der Familie geteilt"],"view-tipps":["Wochenend-Tipps","Jeden Donnerstag neu"],"view-basteln":["Bastelzeit","Basteln, malen, Kerzen ziehen"]}[w.id];
+      const KT={"view-events":["Events","Was läuft für Kinder in deiner Region?"],"view-saison":["Saisonale Highlights","Was gerade Saison hat"],"view-ausflug":["Ausflugsziele","Tierparks, Museen, Burgen und mehr"],"view-essen":["Restaurants","Wo Kinder spielen können"],"view-familie":["Familienangebote","Was es in deiner Gemeinde gibt"],"view-vereine":["Vereine","Sport, Musik, Pfadi und mehr"],"view-spielplaetze":["Spielplätze & Freizeit","Spielplätze, Eisbahnen, Bäder und mehr"],"view-raeume":["Event-Räume","Säle und Waldhütten zum Mieten"],"view-ferien":["Schulferien","Wann ist schulfrei?"],"view-notfall":["Kinderarzt & Notfall","Schnelle Hilfe für dein Kind"],"view-kurse":["Ferienkurse","Was läuft in den Schulferien?"],"view-geburtstag":["Kindergeburtstag","Orte und Ideen zum Feiern"],"view-betreuung":["Kita & Betreuung","Kitas, Horte und Kindergärten"],"view-merkliste":["Merkliste","Gemerkt und mit der Familie geteilt"],"view-tipps":["Wochenend-Tipps","Jeden Donnerstag neu"],"view-basteln":["Bastelzeit","Basteln, malen, Kerzen ziehen"],"view-boersen":["Kinderkleiderbörsen","Börsen, Secondhand und Kinderflohmärkte"]}[w.id];
       const tb=node("b","",KT?KT[0]:"Für Familien in Zürich");if(KT){tb.append(node("small","",KT[1]));w.classList.add("hk2")}
       bar.append(node("span","backc","←"),l2,tb);ss.append(bar);w.prepend(ss)}
-    const tileId={"view-events":"go-events","view-raeume":"go-raeume","view-saison":"go-saison","view-ausflug":"go-ausflug","view-familie":"go-familie","view-vereine":"go-vereine","view-spielplaetze":"go-spiel","view-essen":"go-essen","view-ferien":"go-ferien","view-notfall":"go-notfall","view-kurse":"go-kurse","view-geburtstag":"go-geburtstag","view-betreuung":"go-betreuung","view-merkliste":"go-merkliste","view-tipps":"go-newsletter","view-basteln":"go-basteln"}[w.id];
+    const tileId={"view-events":"go-events","view-raeume":"go-raeume","view-saison":"go-saison","view-ausflug":"go-ausflug","view-familie":"go-familie","view-vereine":"go-vereine","view-spielplaetze":"go-spiel","view-essen":"go-essen","view-ferien":"go-ferien","view-notfall":"go-notfall","view-kurse":"go-kurse","view-geburtstag":"go-geburtstag","view-betreuung":"go-betreuung","view-merkliste":"go-merkliste","view-tipps":"go-newsletter","view-basteln":"go-basteln","view-boersen":"go-boersen"}[w.id];
     const hd=w.querySelector(":scope>header"),ti=tileId&&document.querySelector("#"+tileId+" .ico svg");
     if(hd&&ti){const ic=node("span","secico");ic.append(ti.cloneNode(true));hd.prepend(ic)}
     const key={"view-events":"events","view-raeume":"raeume","view-saison":"saison","view-ausflug":"ausflug","view-familie":"familie","view-vereine":"vereine","view-spielplaetze":"spiel","view-essen":"essen","view-ferien":"ferien","view-notfall":"notfall","view-kurse":"kurse","view-geburtstag":"geburtstag","view-betreuung":"betreuung"}[w.id],fs=w.querySelector(".filters");
@@ -2138,6 +2158,49 @@ window.renderBasteln=function(){
     L.forEach(z=>box.append(MERK.ac(z)));
   }
 };
+/* Kinderkleiderbörsen: Termine aus der Agenda, recherchierte Börsen, Tipps */
+window.renderBoersen=function(){
+  const box=document.getElementById("boersen"),tabs=document.getElementById("kb-tabs"),flt=document.getElementById("kb-filter");if(!box)return;box.replaceChildren();tabs.replaceChildren();flt.replaceChildren();
+  const T=window.KBT||"termine",n=new Date(),ti=iso(new Date(n.getFullYear(),n.getMonth(),n.getDate())),lim=iso(new Date(n.getFullYear()+1,n.getMonth(),n.getDate()));
+  const codes=window.getHomeCodes?getHomeCodes():[],G=(window.FAMILIENAGENDA||{}).gemeinden||{};
+  const KL=/kinder(kleider|artikel|sachen)?[- ]?(b(ö|oe)rse|basar|bazar)|kleider-?b(ö|oe)rse|artikel-?b(ö|oe)rse|(fr(ü|ue)hlings|herbst|sommer|winter)-?b(ö|oe)rse|baby(artikel)?[- ]?(b(ö|oe)rse|basar)|second ?hand.*(kind|baby|famil)|spiel(zeug|waren|sachen)[- ]?b(ö|oe)rse|kindersachen|kleidertausch.*kind/i;
+  const FL=/kinder-?flohm|kinder-?flohmi|flohmarkt.*kinder|kinderflohmarkt/i,SP=/(ski|snowboard|wintersport|sport|velo|bike)[- ]?b(ö|oe)rse/i;
+  const kind=e=>FL.test(e.name)?"floh":KL.test(e.name)?"kleid":SP.test(e.name)?"sport":null;
+  const evs=(EVENTS||[]).filter(e=>e.bis>=ti&&e.von<=lim&&kind(e)&&(!codes.length||e.gemeinden.some(c=>codes.includes(c))));
+  const orte=(window.BOERSEN||[]).slice();
+  [["termine","📅 Nächste Termine",evs.length],["orte","📍 Börsen und Secondhand",orte.length],["tipps","💡 Tipps",null]].forEach(([k,t,c])=>{const b=node("button","",t);if(c!=null)b.append(node("span","",String(c)));b.type="button";b.setAttribute("aria-pressed",String(T===k));b.addEventListener("click",()=>{window.KBT=k;renderBoersen()});tabs.append(b)});
+  const chips=(opts,cur,set)=>opts.forEach(([k,t,c])=>{const b=node("button","",t);b.append(node("span","",String(c)));b.type="button";b.setAttribute("aria-pressed",String(cur===k));b.addEventListener("click",()=>{set(k);renderBoersen()});flt.append(b)});
+  if(T==="termine"){
+    box.append(node("p","note",(codes.length?"In deiner Auswahl":"Im ganzen Kanton")+", in den nächsten 12 Monaten."));
+    const cnt={all:evs.length,kleid:0,floh:0,sport:0};evs.forEach(e=>cnt[kind(e)]++);
+    let F=window.KBF||"all";if(F!=="all"&&!cnt[F])F="all";
+    chips([["all","Alle",cnt.all],["kleid","👕 Kleider- und Artikelbörsen",cnt.kleid],["floh","🧸 Kinderflohmärkte",cnt.floh],["sport","🚲 Velo- und Sportbörsen",cnt.sport]].filter(o=>o[0]==="all"||o[2]),F,k=>window.KBF=k);
+    const L=evs.filter(e=>F==="all"||kind(e)===F).sort((a,b)=>(a.von>ti?a.von:ti).localeCompare(b.von>ti?b.von:ti));
+    if(!L.length){box.append(node("p","empty","Gerade keine Börsen in der Agenda. Viele Familienvereine planen ihre Frühlingsbörse im Februar und März."));return}
+    const WDs=["So","Mo","Di","Mi","Do","Fr","Sa"],ML=["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"],IC={kleid:"👕",floh:"🧸",sport:"🚲"};let last="";
+    L.forEach(e=>{const g=(G[e.gemeinden[0]]||{}).name||"",sh=e.von>ti?e.von:ti,d=new Date(sh+"T12:00:00"),mk=sh.slice(0,7);
+      if(mk!==last){last=mk;box.append(node("h3","tp-day",ML[d.getMonth()]+" "+d.getFullYear()))}
+      const c=withFav(mkCard({em:" ",title:e.name,href:e.w||e.url,meta:[IC[kind(e)],g,e.time?e.time+" Uhr":"",e.ort&&e.ort!==g?e.ort:""].filter(Boolean).join(" · "),tags:[]}),favKey(e));
+      const em=c.querySelector(".em");em.className="em mk-date"+(sh===ti?" today":"");em.replaceChildren(node("small","",sh===ti?"Heute":WDs[d.getDay()]),node("b","",String(d.getDate())),node("i","",MS[d.getMonth()]));box.append(c)});
+  }else if(T==="orte"){
+    const cnt={all:orte.length,saison:orte.filter(z=>z.bt==="saison").length,laden:orte.filter(z=>z.bt==="laden").length};
+    const F=window.KBO||"all";chips([["all","Alle",cnt.all],["saison","🔁 Regelmässige Börsen",cnt.saison],["laden","🏠 Ständige Secondhand-Börsen",cnt.laden]],F,k=>window.KBO=k);
+    box.append(node("p","note",F==="laden"?"Ständige Börsen mit Öffnungszeiten: Hier kann man Kinderkleider auch bringen und verkaufen lassen.":"Regelmässige Börsen finden meist zweimal im Jahr statt: im Frühling für Frühling und Sommer, im Herbst für Herbst und Winter."));
+    let L=orte.filter(z=>F==="all"||z.bt===F);const Lc=L.filter(z=>!codes.length||codes.includes(z.g));if(codes.length&&!Lc.length)box.append(node("p","note","In deiner Auswahl gibt es keine, hier alle im Kanton."));else L=Lc;
+    const GMn=Object.assign({},window.GEMEINDEN||{},G);
+    const pins=L.filter(z=>z.lat&&z.lon).map(z=>({lat:z.lat,lon:z.lon,n:z.n,_ic:z.bt==="laden"?"🏠":"👕",_pop:()=>{const bx=node("div","pop");bx.append(node("b","",z.n));
+      const g=(GMn[z.g]||{}).name;if(g)bx.append(node("div","note",g));if(z.t)bx.append(node("p","",z.t));
+      const ln=node("div","ln");[[z.w?"Website":"Quelle",z.w||z.q],["Route","https://www.google.com/maps/dir/?api=1&destination="+z.lat+","+z.lon]].forEach(([t,h])=>{if(!h)return;const a=node("a","",t);a.href=h;a.target="_blank";a.rel="noopener";ln.append(a)});bx.append(ln);return bx}}));
+    if(pins.length){const holder=node("div"),m=node("div","spmap");m.setAttribute("aria-label","Karte der Kinderkleiderbörsen");holder.append(m);box.append(holder);showMap(holder,pins,"")}
+    L.forEach(z=>box.append(MERK.ac(z)));
+    box.append(node("p","note","Fehlt eure Börse? Viele Familien- und Elternvereine organisieren Börsen, die Termine erscheinen hier, sobald sie in der Agenda der Gemeinde stehen."));
+  }else{
+    const sec=(h,items)=>{box.append(node("h2","mk-sec",h));const ul=document.createElement("ul");ul.className="kb-tips";items.forEach(t=>ul.append(node("li","",t)));box.append(ul)};
+    sec("🛍️ Einkaufen",["Früh hingehen: Die schönsten Sachen sind oft in der ersten halben Stunde weg.","Grössen der Kinder notieren und eher eine Nummer grösser kaufen.","Bargeld und Twint bereithalten und eine grosse Tasche mitnehmen.","Auf die Saison achten: Frühlingsbörsen (Februar bis April) haben Sommerkleider, Herbstbörsen (September bis Oktober) Winterjacken, Skikleider und Schlittschuhe."]);
+    sec("🏷️ Verkaufen",["Früh anmelden: Bei vielen Börsen braucht es eine Verkäufernummer, und die Plätze sind schnell weg.","Nur saubere, gewaschene und intakte Sachen bringen, die zur Saison passen.","Jedes Teil mit Nummer, Grösse und Preis anschreiben und schön zusammenlegen.","Die Annahme ist meist am Vortag oder am Morgen, Auszahlung und Rücknahme am Ende des Börsentags.","Oft geht ein Teil des Erlöses an den Verein oder an eine Kinder-Organisation."]);
+    sec("🧸 Kinderflohmarkt",["Hier verkaufen die Kinder selbst ihre Spielsachen und Bücher, meist zu Sackgeld-Preisen.","Eine Decke, Kleingeld und ein Kässeli mitnehmen.","Vorher gemeinsam Preise festlegen, das übt Rechnen und Verhandeln."]);
+  }
+};
 window.bastelCard=function(x){const SL={winter:"❄️ Winter",advent:"🎄 Advent",fasnacht:"🎭 Fasnacht",ostern:"🐣 Ostern",fruehling:"🌷 Frühling",sommer:"☀️ Sommer",herbst:"🍂 Herbst",immer:"🗓️ Ganzes Jahr"};
   const c=withFav(mkCard({em:x.em,title:x.n,meta:"ab "+x.ab+" Jahren · etwa "+x.min+" Minuten",tags:[SL[x.s]],desc:x.tip||""}),"@b:"+x.id);
   const d1=document.createElement("details");d1.className="bt-det";d1.append(node("summary","","🧺 Material ("+x.mat.length+")"));const ul=document.createElement("ul");x.mat.forEach(m=>ul.append(node("li","",m)));d1.append(ul);
@@ -2174,8 +2237,8 @@ window.renderTipps=function(){
   const more=node("p","tp-more");const al=node("a","","Alle Anlässe ansehen");al.href="#events";const nl=node("a","","Als Newsletter-Seite öffnen");nl.href=LIVE+"newsletter/";nl.target="_blank";nl.rel="noopener";more.append(al,nl);box.append(more);
 };
 function route(){
-  const v=({"#events":"events","#raeume":"raeume","#spielplaetze":"spielplaetze","#vereine":"vereine","#familie":"familie","#ausflug":"ausflug","#saison":"saison","#essen":"essen","#ferien":"ferien","#notfall":"notfall","#kurse":"kurse","#geburtstag":"geburtstag","#betreuung":"betreuung","#tipps":"tipps","#basteln":"basteln"})[location.hash]||(/^#merkliste/.test(location.hash)?"merkliste":"home");
-  ["home","events","raeume","spielplaetze","vereine","familie","ausflug","saison","essen","ferien","notfall","kurse","geburtstag","betreuung","merkliste","tipps","basteln"].forEach(x=>document.getElementById("view-"+x).hidden=x!==v);if(v==="basteln"&&window.renderBasteln)renderBasteln();
+  const v=({"#events":"events","#raeume":"raeume","#spielplaetze":"spielplaetze","#vereine":"vereine","#familie":"familie","#ausflug":"ausflug","#saison":"saison","#essen":"essen","#ferien":"ferien","#notfall":"notfall","#kurse":"kurse","#geburtstag":"geburtstag","#betreuung":"betreuung","#tipps":"tipps","#basteln":"basteln","#boersen":"boersen"})[location.hash]||(/^#merkliste/.test(location.hash)?"merkliste":"home");
+  ["home","events","raeume","spielplaetze","vereine","familie","ausflug","saison","essen","ferien","notfall","kurse","geburtstag","betreuung","merkliste","tipps","basteln","boersen"].forEach(x=>document.getElementById("view-"+x).hidden=x!==v);if(v==="basteln"&&window.renderBasteln)renderBasteln();if(v==="boersen"&&window.renderBoersen)renderBoersen();
   if(v==="merkliste"&&window.renderMerk)renderMerk();if(v==="tipps"&&window.renderTipps)renderTipps();
   window.scrollTo(0,0);
 }
@@ -2235,11 +2298,11 @@ start();
   const wt=node("span","t");wt.append(node("b","","Wochenend-Tipps"),node("small","",fri.getDate()+"."+(fri.getMonth()===sun.getMonth()?"":(fri.getMonth()+1)+".")+"–"+sun.getDate()+"."+(sun.getMonth()+1)+". · Jeden Donnerstag neu"));
   const wa=node("span");wa.innerHTML=SV('<path d="M5 12h14M13 6l6 6-6 6"/>',' style="width:20px;height:20px"');we.append(wi,wt,wa);
   // Bereiche
-  const SHORT={"go-ausflug":"Höfe, Zoos, Burgen und mehr","go-essen":"Mit Spielplatz oder Spielecke","go-spiel":(m=>m>=10||m<=3?"Jetzt auch Eisbahnen und Schlittelwege":m>=5&&m<=9?"Jetzt auch Badis und Seebäder":"Mit Karte, Bädern und Pumptracks")(new Date().getMonth()+1),"go-kurse":"Was läuft in den Ferien?","go-betreuung":"Kitas, Horte, Kindergärten","go-familie":"Beratung, Spielgruppen, Ludothek","go-vereine":"Sport, Musik, Pfadi","go-ferien":"Wann ist schulfrei?","go-geburtstag":"Orte und Ideen zum Feiern","go-raeume":"Säle und Waldhütten mieten","go-notfall":"Notruf 144 · Tox Info 145","go-basteln":"Ideen, Ateliers, Kerzenziehen"};
+  const SHORT={"go-ausflug":"Höfe, Zoos, Burgen und mehr","go-essen":"Mit Spielplatz oder Spielecke","go-spiel":(m=>m>=10||m<=3?"Jetzt auch Eisbahnen und Schlittelwege":m>=5&&m<=9?"Jetzt auch Badis und Seebäder":"Mit Karte, Bädern und Pumptracks")(new Date().getMonth()+1),"go-kurse":"Was läuft in den Ferien?","go-betreuung":"Kitas, Horte, Kindergärten","go-familie":"Beratung, Spielgruppen, Ludothek","go-vereine":"Sport, Musik, Pfadi","go-ferien":"Wann ist schulfrei?","go-geburtstag":"Orte und Ideen zum Feiern","go-raeume":"Säle und Waldhütten mieten","go-notfall":"Notruf 144 · Tox Info 145","go-basteln":"Ideen, Ateliers, Kerzenziehen","go-boersen":"Börsen, Secondhand, Kinderflohmärkte"};
   for(const id in SHORT){const t=$(id);const x=t&&t.querySelector(".tile-text");if(x)x.textContent=SHORT[id]}
   const ev=$("go-events");if(ev){const x=ev.querySelector(".tile-text");if(x&&/Anlässe für Kinder in der Region/.test(x.textContent))x.textContent="Anlässe für Kinder"}
   const grid=(ids)=>{const g=node("div","ha-grid");ids.forEach(id=>{const t=$(id);if(t)g.append(t)});return g};
-  const g1=grid(["go-events","go-ausflug","go-essen","go-spiel","go-saison","go-basteln","go-kurse"]),g2=grid(["go-betreuung","go-familie","go-vereine","go-ferien","go-geburtstag","go-raeume"]);
+  const g1=grid(["go-events","go-ausflug","go-essen","go-spiel","go-saison","go-basteln","go-kurse"]),g2=grid(["go-betreuung","go-familie","go-boersen","go-vereine","go-ferien","go-geburtstag","go-raeume"]);
   const sos=node("div","ha-sos"),nf=$("go-notfall");if(nf)sos.append(nf);
   const nav=home.querySelector("nav.tiles");
   (nav||top).after(duo);duo.after(quick);quick.after(we);we.after(node("h2","ha-sec","Unternehmen"));home.querySelector(".ha-sec").after(g1);

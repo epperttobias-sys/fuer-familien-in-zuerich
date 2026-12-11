@@ -75,7 +75,7 @@ for (const m of extra) {
   if (m.lat == null && m.ort) { try { const r = await fetch("https://api3.geo.admin.ch/rest/services/api/SearchServer?type=locations&sr=4326&limit=1&searchText=" + encodeURIComponent(m.ort), { headers: { "User-Agent": "Familienagenda/1.0" } });
     const j = await r.json(); const a = j.results && j.results[0] && j.results[0].attrs; if (a) { m.lat = +a.lat.toFixed(5); m.lon = +a.lon.toFixed(5); } console.log("geo", m.n, "->", a ? a.label.replace(/<[^>]+>/g, "") : "nicht gefunden"); } catch (e) { console.log("geo fehler", m.n); } }
   if (m.lat == null) continue;
-  out.push({ g, k: m.k, n: m.n, lat: m.lat, lon: m.lon, d: "", w: m.w || "", wp: "", oh: "", in: m.in || 0, fee: m.fee ?? null, t: m.t, q: m.q || "", ok: 1, ...(m.gk ? { gk: 1 } : {}), ...(m.sz ? { sz: m.sz } : {}), ...(m.von ? { von: m.von, bis: m.bis } : {}) });
+  out.push({ g, k: m.k, n: m.n, lat: m.lat, lon: m.lon, d: "", w: m.w || "", wp: "", oh: "", in: m.in || 0, fee: m.fee ?? null, t: m.t, q: m.q || "", ok: 1, ...(m.gk ? { gk: 1 } : {}), ...(m.sz ? { sz: m.sz } : {}), ...(m.bt ? { bt: m.bt } : {}), ...(m.von ? { von: m.von, bis: m.bis } : {}) });
 }
 out.sort((a, b) => a.k.localeCompare(b.k) || a.n.localeCompare(b.n, "de"));
 const cnt = {}; out.forEach(x => cnt[x.k] = (cnt[x.k] || 0) + 1);
