@@ -730,5 +730,47 @@
   "w": "https://www.laebesruum.ch/spielundsportboerse",
   "t": "Secondhand-Spielsachen, Spiele und Sportartikel für Kinder und Erwachsene.",
   "q": "https://www.publiceye.ch/fileadmin/doc/PublicEye/Regrus/Gschiider-iichaufe_2026.pdf"
+ },
+ {
+  "n": "Petit nous Kindersecondhand",
+  "k": "boerse",
+  "bt": "laden",
+  "gn": "Zürich",
+  "ort": "Im eisernen Zeit 4 Zürich",
+  "in": 1,
+  "t": "Secondhand für Baby und Kind beim Schaffhauserplatz, dazu einige neue Kleider, Spielsachen und Accessoires.",
+  "q": "https://zuri.net/de/zurich/kinder-babyartikel/petit-nous-kindersecondhand-4548.htm"
+ },
+ {
+  "n": "Sternli Kinderbörse",
+  "k": "boerse",
+  "bt": "laden",
+  "gn": "Zürich",
+  "ort": "Universitätstrasse 94 Zürich",
+  "in": 1,
+  "t": "Secondhand-Kinderbörse mit Kleidern, Spielzeug und Stillzubehör, dazu einige Neuwaren.",
+  "q": "https://zuri.net/de/zurich/kinder-babyartikel/sternli-gmbh-4532.htm"
+ },
+ {
+  "n": "Wintichind",
+  "k": "boerse",
+  "bt": "laden",
+  "gn": "Winterthur",
+  "ort": "Unterer Graben 35 Winterthur",
+  "in": 1,
+  "w": "https://www.wintichind.ch",
+  "t": "Baby- und Kinderkleider, Umstandsmode, Kinderbücher und Spielsachen, secondhand und neu aus nachhaltiger Produktion.",
+  "q": "https://www.publiceye.ch/fileadmin/doc/PublicEye/Regrus/Gschiider-iichaufe_2026.pdf"
+ },
+ {
+  "n": "Unikum Winterthur",
+  "k": "boerse",
+  "bt": "laden",
+  "gn": "Winterthur",
+  "ort": "Feldstrasse 4 Winterthur",
+  "in": 1,
+  "w": "https://www.unikum-aag.ch",
+  "t": "Secondhand-Mode für Frauen und Kinder, Secondhand-Spielsachen und handgenähte Kinderkleider.",
+  "q": "https://www.publiceye.ch/fileadmin/doc/PublicEye/Regrus/Gschiider-iichaufe_2026.pdf"
  }
 ]

@@ -18,6 +18,10 @@ const q = `[out:json][timeout:240];(` +
   `nwr["leisure"~"^(bowling_alley|indoor_play)$"]["name"]${BB};nwr["leisure"="playground"]["indoor"="yes"]["name"]${BB};` +
   `rel["route"~"^(hiking|foot)$"]["name"~"märli|märchen|erlebnis|barfuss|themenweg|lehrpfad|sagen|zwergenweg|wichtel|planeten|naturpfad|waldpfad|kinderweg|familienweg|hörpfad|rätsel|entdecker",i]${BB};` +
   `nwr["highway"~"^(path|footway|track)$"]["name"~"barfuss|erlebnispfad|märliweg|walderlebnis",i]${BB};` +
+  // Secondhand für Kinder (Kinderkleiderbörsen): nur Gebrauchtware, keine Läden mit Neuware
+  `nwr["shop"~"^(second_hand|charity)$"]["name"]${BB};` +
+  `nwr["shop"~"^(clothes|baby_goods|toys|shoes)$"]["second_hand"~"^(only|yes)$"]["name"]${BB};` +
+  `nwr["shop"]["name"~"kinder.*b(ö|oe)rse|kinderbrocki|chinder.*b(ö|oe)rse|kinder.?second|second.?hand.*kind",i]${BB};` +
   `);out center tags;rel["boundary"="administrative"]["admin_level"="8"]["name"~"${re}"]${BB};out geom;`;
 const hosts = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter", "https://overpass.kumi.systems/api/interpreter"];
 let data;
@@ -33,7 +37,13 @@ for (const e of data.elements) if (e.type === "relation" && e.tags && e.tags.bou
 const cross = (x, y, lines) => { let c = 0; for (const L of lines) for (let i = 1; i < L.length; i++) { const [x1, y1] = L[i - 1], [x2, y2] = L[i]; if ((y1 > y) !== (y2 > y) && x < (x2 - x1) * (y - y1) / (y2 - y1) + x1) c++; } return c; };
 const SKIP = /^(ente|gans|huhn|hahn|pfau|ziege|esel|schaf|kuh|pferd)$|triebwagen|güterwagen|personenwagen|lokomotive|friedhof|denkmal|gedenk|grab|wegkreuz|bildstock|brunnen$|kapelle|kirche|parkplatz|bushaltestelle|haltestelle|hotel|restaurant|tankstelle|swisscom|antenne|funkturm|sendeturm|wasserturm|hochspannung|stall\b|schützenhaus/i;
 const WEG = /märli|märchen|erlebnis(weg|pfad)|barfuss|themenweg|lehrpfad|sagenweg|zwergenweg|wichtel|planetenweg|naturpfad|waldpfad|kinderweg|familienweg|hörpfad|rätselweg|entdeckerweg/i;
+const KIDS = /kind|kids|chind|baby|bébé|bebe|knirps|zwerg|mini|petit|enfant|zwärg|stork|storch|tschüttel|bambini|bimbi/i, KB = /kinder.*b(ö|oe)rse|kinderbrocki|chinder.*b(ö|oe)rse|kinder.?second|second.?hand.*kind/i;
 function kind(t) {
+  if (t.shop) {
+    const sh = t.shop === "second_hand" || t.shop === "charity" || /^(only|yes)$/.test(t.second_hand || "");
+    const kids = KIDS.test(t.name || "") || /children|babies/.test(t.clothes || "") || t.shop === "baby_goods" || t.shop === "toys";
+    return (sh && kids) || KB.test(t.name || "") ? "boerse" : null;
+  }
   if (t.route || t.highway) return /bahn|zug|velo|bike|dvzo|=>/i.test(t.name || "") ? null : "weg";
   if (t.leisure === "bowling_alley" || t.leisure === "indoor_play" || t.leisure === "trampoline_park" || (t.leisure === "playground" && t.indoor === "yes")) return "indoor";
   if (t.tourism === "attraction" && WEG.test(t.name || "")) return "weg";
@@ -60,7 +70,7 @@ for (const e of data.elements) {
   const wp = t.wikipedia && /^de:/.test(t.wikipedia) ? "https://de.wikipedia.org/wiki/" + encodeURIComponent(t.wikipedia.slice(3).replace(/ /g, "_")) : "";
   const indoor = INDOOR.has(k) || t.indoor === "yes" || t.leisure === "trampoline_park" || t.leisure === "amusement_arcade" || t.leisure === "sports_centre" || t.leisure === "ice_rink" ? 1 : 0;
   out.push({ g: code[b.name], k, n: name, lat: +c.lat.toFixed(5), lon: +c.lon.toFixed(5), d: (t.description || "").slice(0, 200),
-    w: t.website || t["contact:website"] || t.url || "", _wd: wdTags(t), wp, oh: t.opening_hours || "", in: indoor, fee: t.fee === "no" ? 0 : t.fee === "yes" ? 1 : null });
+    w: t.website || t["contact:website"] || t.url || "", _wd: wdTags(t), wp, oh: t.opening_hours || "", in: indoor, fee: t.fee === "no" ? 0 : t.fee === "yes" ? 1 : null, ...(k === "boerse" ? { bt: "laden", in: 1 } : {}) });
 }
 // Von Hand recherchierte Ziele mit Quelle (collect/ausflug-extra.json): ergänzen einen gleichnamigen Eintrag oder kommen neu dazu
 let extra = []; try { extra = JSON.parse(readFileSync("collect/ausflug-extra.json", "utf8")); } catch (e) {}
@@ -77,6 +87,11 @@ for (const m of extra) {
   if (m.lat == null) continue;
   out.push({ g, k: m.k, n: m.n, lat: m.lat, lon: m.lon, d: "", w: m.w || "", wp: "", oh: "", in: m.in || 0, fee: m.fee ?? null, t: m.t, q: m.q || "", ok: 1, ...(m.gk ? { gk: 1 } : {}), ...(m.sz ? { sz: m.sz } : {}), ...(m.bt ? { bt: m.bt } : {}), ...(m.von ? { von: m.von, bis: m.bis } : {}) });
 }
+// Secondhand-Börsen: OSM-Eintrag weg, wenn ein recherchierter Eintrag (mit Quelle) im Umkreis von 150 m liegt
+{ const near = (a, b) => Math.hypot((a.lat - b.lat) * 111, (a.lon - b.lon) * 75) < 0.15;
+  const rec = out.filter(z => z.k === "boerse" && z.ok);
+  for (let i = out.length - 1; i >= 0; i--) { const z = out[i]; if (z.k === "boerse" && !z.ok && rec.some(r => near(r, z))) { console.log("boerse doppelt, OSM weg:", z.n); out.splice(i, 1); } }
+  out.filter(z => z.k === "boerse" && !z.ok).forEach(z => console.log("boerse OSM:", z.n, z.g)); }
 out.sort((a, b) => a.k.localeCompare(b.k) || a.n.localeCompare(b.n, "de"));
 const cnt = {}; out.forEach(x => cnt[x.k] = (cnt[x.k] || 0) + 1);
 console.log("ausflugsziele:", out.length, JSON.stringify(cnt));
