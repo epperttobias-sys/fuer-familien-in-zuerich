@@ -885,7 +885,7 @@ chk();document.addEventListener("visibilitychange",()=>{if(document.visibilitySt
 <script src="ferien.js"></script>
 <script src="gesundheit.js"></script>
 <script src="tipps.js"></script>
-<script src="basteln.js"></script>
+<script src="basteln.js"></script><script src="en-hand.js"></script>
 <script>
 const AGES=[[0,3],[4,6],[7,9],[10,12]];
 const TIMES=[["all","Alle Termine"],["today","Heute"],["we","Nächstes Wochenende"],["30","Nächste 30 Tage"]];
@@ -2132,7 +2132,7 @@ window.renderBasteln=function(){
     let L=orte.filter(z=>!codes.length||codes.includes(z.g));if(!L.length&&codes.length){box.append(node("p","note","In deiner Auswahl gibt es keinen Ort, hier alle im Kanton."));L=orte}
     const GMn=(window.FAMILIENAGENDA||{}).gemeinden||{},bic=z=>/kerze/i.test(z.n)?"🕯️":/keramik|töpfer|ceramic|creative caf/i.test(z.n+" "+(z.t||""))?"🏺":/werk|holz/i.test(z.n+" "+(z.t||""))?"🔨":"🎨";
     const pins=L.filter(z=>z.lat&&z.lon).map(z=>({lat:z.lat,lon:z.lon,n:z.n,_ic:bic(z),_pop:()=>{const bx=node("div","pop");bx.append(node("b","",z.n));
-      const g=(GMn[z.g]||(window.GEMEINDEN||{})[z.g]||{}).name;if(g)bx.append(node("div","note",g));if(z.t)bx.append(node("p","",z.t.length>140?z.t.slice(0,137)+"…":z.t));
+      const g=(GMn[z.g]||(window.GEMEINDEN||{})[z.g]||{}).name;if(g)bx.append(node("div","note",g));if(z.t)bx.append(node("p","",z.t));
       const ln=node("div","ln");[[z.w?"Website":"Quelle",z.w||z.q],["Route","https://www.google.com/maps/dir/?api=1&destination="+z.lat+","+z.lon]].forEach(([t,h])=>{if(!t||!h)return;const a=node("a","",t);a.href=h;a.target="_blank";a.rel="noopener";ln.append(a)});bx.append(ln);return bx}}));
     if(pins.length){const holder=node("div"),m=node("div","spmap");m.setAttribute("aria-label","Karte der Bastel-Orte");holder.append(m);box.append(holder);showMap(holder,pins,"")}
     L.forEach(z=>box.append(MERK.ac(z)));
