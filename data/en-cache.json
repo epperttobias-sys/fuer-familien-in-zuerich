@@ -559,6 +559,10 @@
 "e": "AquaKidz Mini – Parent-child swimming (from about 24 months) in Kilchberg",
 "p": "AquaKidz Mini – Eltern-Kind-Schwimmen (ab ca. 24 Monaten) in Kilchberg"
 },
+"AquaKidz Mini – Eltern-Kind-Schwimmen (ab ca. 36 Monaten) in Kilchberg": {
+"e": "AquaKidz Mini – Parent-child swimming (from about 36 months) in Kilchberg",
+"p": "AquaKidz Mini – Eltern-Kind-Schwimmen (ab ca. 36 Monaten) in Kilchberg"
+},
 "Aquarina Adventszauber": {
 "e": "Aquarina Advent Magic",
 "p": "Aquarina Adventszauber"
@@ -574,6 +578,10 @@
 "Aschenputtel": {
 "e": "Cinderella",
 "p": "Aschenputtel"
+},
+"Astronomischer Lehrpfad mit Informationen über das Sonnensystem im Massstab von 1:1 Mia. Nature trail with information about the solar system in scale of 1:1 bn.": {
+"e": "Astronomical nature trail with information about the solar system in scale of 1:1 Mia. Nature trail with information about the solar system in scale of 1:1 bn.",
+"p": "Astronomischer Lehrpfad mit Informationen über das Sonnensystem im Massstab von 1:1 Mia. Nature trail with information about the solar system in scale of 1:1 bn."
 },
 "Astronomischer Lehrpfad mit Informationen über das Sonnensystem.": {
 "e": "Astronomical nature trail with information about the solar system.",
@@ -950,6 +958,10 @@
 "Blockfeld ist heute offen": {
 "e": "Blockfield is open today",
 "p": "Blockfeld ist heute offen"
+},
+"Blockflötenkaraoke und Kerzenziehen": {
+"e": "Recorder karaoke and candle drawing",
+"p": "Blockflötenkaraoke und Kerzenziehen"
 },
 "Brauerei Museeum": {
 "e": "Museeum Brewery",
@@ -2575,6 +2587,10 @@
 "e": "Family Kafi and Mothers'/Father Counselling",
 "p": "Familienkafi und Mütter-/Väterberatung"
 },
+"Familienkonzert": {
+"e": "Family Concert",
+"p": "Familienkonzert"
+},
 "Familienkonzert Der kleine Prinz": {
 "e": "Family Concert The Little Prince",
 "p": "Familienkonzert Der kleine Prinz"
@@ -2766,6 +2782,10 @@
 "Fasnacht Wislig": {
 "e": "Carnival Wislig",
 "p": "Fasnacht Wislig"
+},
+"Fasnacht – Schöneggler Schnitzelbank": {
+"e": "Carnival – Schöneggler Schnitzelbank",
+"p": "Fasnacht – Schöneggler Schnitzelbank"
 },
 "Fasnachts-Gottesdienst mit": {
 "e": "Fasnacht's service with",
@@ -4251,6 +4271,10 @@
 "e": "Children's Coiffeuse",
 "p": "Kindercoiffeuse"
 },
+"Kinderdisco": {
+"e": "Children's disco",
+"p": "Kinderdisco"
+},
 "Kinderdisco Special Edition": {
 "e": "Children's Disco Special Edition",
 "p": "Kinderdisco Special Edition"
@@ -5083,6 +5107,10 @@
 "e": "Lotto - afternoon at the \"90i\"",
 "p": "Lotto - Nachmittag im \"90i\""
 },
+"Lotto Nachmittag für Familien und Geniesser": {
+"e": "Lotto afternoon for families and connoisseurs",
+"p": "Lotto Nachmittag für Familien und Geniesser"
+},
 "Lotto für Kids": {
 "e": "Lotto for Kids",
 "p": "Lotto für Kids"
@@ -5326,6 +5354,10 @@
 "Mittelalter Weihnachtsmarkt": {
 "e": "Medieval Christmas Market",
 "p": "Mittelalter Weihnachtsmarkt"
+},
+"Mittelstufe: Guetzli verzieren - GZ Leimbach": {
+"e": "Intermediate: Guetzli verzieren - GZ Leimbach",
+"p": "Mittelstufe: Guetzli verzieren - GZ Leimbach"
 },
 "Mittelstufentreff - Buttons herstellen": {
 "e": "Medium step hit - Create buttons",
@@ -5874,6 +5906,10 @@
 "Planetenweg": {
 "e": "Planetary path",
 "p": "Planetenweg"
+},
+"Planetenweg von der Sonne zum Neptun im Massstab 1:10⁹ in Luftlinie; Wanderzeit: 90min": {
+"e": "Planetary path from the Sun to Neptune in 1:109 scale in a straight line; hiking time: 90min",
+"p": "Planetenweg von der Sonne zum Neptun im Massstab 1:10⁹ in Luftlinie; Wanderzeit: 90min"
 },
 "Planetenweg von der Sonne zum Neptun im Massstab 1:10⁹ in Luftlinie; Wanderzeit: 90min. Pluto ist bei Eschenberg.": {
 "e": "Planetary path from the sun to Neptune in scale 1:109 in astrograde; hiking time: 90min. Pluto is near Eschenberg.",
@@ -6519,9 +6555,17 @@
 "e": "SciStay - Research, discovery & wonder for kids and teens.",
 "p": "SciStay - Forschen, Entdecken & Staunen für Kinder und Teens."
 },
+"Secondhand & Neues für Kinder": {
+"e": "Second hand & new for children",
+"p": "Secondhand & Neues für Kinder"
+},
 "Secondhand - alles fürs Kind": {
 "e": "Second hand - everything for the child",
 "p": "Secondhand - alles fürs Kind"
+},
+"Secondhand für Kinder": {
+"e": "Second hand for children",
+"p": "Secondhand für Kinder"
 },
 "Seebacher Adventsfenster - GZ Seebach": {
 "e": "Seebach Advent window - GZ Seebach",
@@ -6690,6 +6734,10 @@
 "Spielparadies": {
 "e": "Play paradise",
 "p": "Spielparadies"
+},
+"Spielparadies für Gross und Klein": {
+"e": "Play paradise for young and old",
+"p": "Spielparadies für Gross und Klein"
 },
 "Spielplatz": {
 "e": "Playground",
@@ -7930,6 +7978,10 @@
 "Wunsch-Schildkröten": {
 "e": "Wish-toads",
 "p": "Wunsch-Schildkröten"
+},
+"Wunschphase Ferienpass 2027": {
+"e": "Desired phase holiday pass 2027",
+"p": "Wunschphase Ferienpass 2027"
 },
 "Während Saison ab 19:00 gratis ohne Personal": {
 "e": "During season from 19:00 free without staff",
