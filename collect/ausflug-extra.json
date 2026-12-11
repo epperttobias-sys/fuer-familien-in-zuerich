@@ -351,5 +351,283 @@
   "w": "https://www.zuerich.com/de/informieren-planen/jahreszeiten-und-klima/zuerich-im-winter/zuercher-kerzenziehen",
   "t": "Traditionelles Kerzenziehen seit 1969, für alle Altersgruppen; jeweils in der Adventszeit, Daten auf der Website.",
   "q": "https://www.zuerich.com/de/informieren-planen/jahreszeiten-und-klima/zuerich-im-winter/zuercher-kerzenziehen"
+ },
+ {
+  "n": "GZ Affoltern (Atelier und Werkstatt)",
+  "k": "basteln",
+  "gn": "Zürich",
+  "ort": "Bodenacker 25 Zürich",
+  "in": 1,
+  "w": "https://gz-zh.ch/gz-affoltern/",
+  "t": "Atelier und Malatelier, in dem Kinder an der Wand auf grosse Blätter malen dürfen, dazu Bastelwerkstatt und Spielplatz. Zeiten und Kosten stehen auf der Website des GZ.",
+  "q": "https://gz-zh.ch/gz-affoltern/"
+ },
+ {
+  "n": "GZ Bachwiesen (Atelier und Werkstatt)",
+  "k": "basteln",
+  "gn": "Zürich",
+  "ort": "Bachwiesenstrasse 40 Zürich",
+  "in": 1,
+  "w": "https://gz-zh.ch/gz-bachwiesen/",
+  "t": "Quartierzentrum mit Atelier und Werkangeboten für Kinder. Zeiten und Kosten stehen auf der Website des GZ.",
+  "q": "https://gz-zh.ch/gz-bachwiesen/"
+ },
+ {
+  "n": "GZ Buchegg (Atelier und Werkstatt)",
+  "k": "basteln",
+  "gn": "Zürich",
+  "ort": "Bucheggstrasse 93 Zürich",
+  "in": 1,
+  "w": "https://gz-zh.ch/gz-buchegg/",
+  "t": "Atelier für Kinder ab 5 Jahren am Mittwochnachmittag, jeden ersten Mittwoch im Monat mit Ton, dazu eine Holzwerkstatt und Tiere. Zeiten und Kosten stehen auf der Website des GZ.",
+  "q": "https://gz-zh.ch/gz-buchegg/"
+ },
+ {
+  "n": "GZ Grünau (Atelier und Werkstatt)",
+  "k": "basteln",
+  "gn": "Zürich",
+  "ort": "Grünauring 18 Zürich",
+  "in": 1,
+  "w": "https://gz-zh.ch/gz-gruenau/",
+  "t": "Werken und Malen für Vorschulkinder und Atelierangebote für Schulkinder. Zeiten und Kosten stehen auf der Website des GZ.",
+  "q": "https://gz-zh.ch/gz-gruenau/"
+ },
+ {
+  "n": "GZ Heuried (Atelier und Werkstatt)",
+  "k": "basteln",
+  "gn": "Zürich",
+  "ort": "Döltschiweg 130 Zürich",
+  "in": 1,
+  "w": "https://gz-zh.ch/gz-heuried/",
+  "t": "Einer der ersten Robinsonspielplätze, mit Werkstatt und Bastelangeboten. Zeiten und Kosten stehen auf der Website des GZ.",
+  "q": "https://gz-zh.ch/gz-heuried/"
+ },
+ {
+  "n": "GZ Hirzenbach (Atelier und Werkstatt)",
+  "k": "basteln",
+  "gn": "Zürich",
+  "ort": "Helen-Keller-Strasse 55 Zürich",
+  "in": 1,
+  "w": "https://gz-zh.ch/gz-hirzenbach/",
+  "t": "Atelier, Werkstatt und Spielräume, am Mittwoch Kindertreff. Zeiten und Kosten stehen auf der Website des GZ.",
+  "q": "https://gz-zh.ch/gz-hirzenbach/"
+ },
+ {
+  "n": "GZ Höngg (Atelier und Werkstatt)",
+  "k": "basteln",
+  "gn": "Zürich",
+  "ort": "Limmattalstrasse 214 Zürich",
+  "in": 1,
+  "w": "https://gz-zh.ch/gz-hoengg/",
+  "t": "Quartierzentrum mit Atelier- und Werkangeboten für Kinder. Zeiten und Kosten stehen auf der Website des GZ.",
+  "q": "https://gz-zh.ch/gz-hoengg/"
+ },
+ {
+  "n": "GZ Hottingen (Atelier und Werkstatt)",
+  "k": "basteln",
+  "gn": "Zürich",
+  "ort": "Gemeindestrasse 54 Zürich",
+  "in": 1,
+  "w": "https://gz-zh.ch/gz-hottingen/",
+  "t": "Quartierzentrum mit Kreativ- und Werkangeboten für Kinder. Zeiten und Kosten stehen auf der Website des GZ.",
+  "q": "https://gz-zh.ch/gz-hottingen/"
+ },
+ {
+  "n": "GZ Leimbach (Atelier und Werkstatt)",
+  "k": "basteln",
+  "gn": "Zürich",
+  "ort": "Leimbachstrasse 200 Zürich",
+  "in": 1,
+  "w": "https://gz-zh.ch/gz-leimbach/",
+  "t": "Werkatelier mit Papier, Holz, Stoff, Karton und Metall, in den Schulferien oft gratis und ohne Anmeldung. Zeiten und Kosten stehen auf der Website des GZ.",
+  "q": "https://gz-zh.ch/gz-leimbach/"
+ },
+ {
+  "n": "GZ Loogarten (Atelier und Werkstatt)",
+  "k": "basteln",
+  "gn": "Zürich",
+  "ort": "Salzweg 1 Zürich",
+  "in": 1,
+  "w": "https://gz-zh.ch/gz-loogarten/",
+  "t": "Quartierzentrum mit Atelier, Werkstatt und Spielplatz. Zeiten und Kosten stehen auf der Website des GZ.",
+  "q": "https://gz-zh.ch/gz-loogarten/"
+ },
+ {
+  "n": "GZ Oerlikon (Atelier und Werkstatt)",
+  "k": "basteln",
+  "gn": "Zürich",
+  "ort": "Gubelstrasse 10 Zürich",
+  "in": 1,
+  "w": "https://gz-zh.ch/gz-oerlikon/",
+  "t": "Grosses Spielzimmer, Café und Kreativangebote für Kinder. Zeiten und Kosten stehen auf der Website des GZ.",
+  "q": "https://gz-zh.ch/gz-oerlikon/"
+ },
+ {
+  "n": "GZ Riesbach (Atelier und Werkstatt)",
+  "k": "basteln",
+  "gn": "Zürich",
+  "ort": "Seefeldstrasse 93 Zürich",
+  "in": 1,
+  "w": "https://gz-zh.ch/gz-riesbach/",
+  "t": "Werkatelier für Kinder am Mittwoch und Samstag. Für die Werkstatt braucht es zuerst einen Einführungskurs. Zeiten und Kosten stehen auf der Website des GZ.",
+  "q": "https://gz-zh.ch/gz-riesbach/"
+ },
+ {
+  "n": "GZ Schindlergut (Atelier und Werkstatt)",
+  "k": "basteln",
+  "gn": "Zürich",
+  "ort": "Kronenstrasse 12 Zürich",
+  "in": 1,
+  "w": "https://gz-zh.ch/gz-schindlergut/",
+  "t": "Quartierzentrum im Park mit Kreativ- und Werkangeboten für Kinder. Zeiten und Kosten stehen auf der Website des GZ.",
+  "q": "https://gz-zh.ch/gz-schindlergut/"
+ },
+ {
+  "n": "GZ Seebach (Atelier und Werkstatt)",
+  "k": "basteln",
+  "gn": "Zürich",
+  "ort": "Hertensteinstrasse 20 Zürich",
+  "in": 1,
+  "w": "https://gz-zh.ch/gz-seebach/",
+  "t": "Günstige Werkstatt- und Atelierangebote, zum Beispiel «Sägen, raspeln, leimen, nageln» für Kinder von 5 bis 12 Jahren am Mittwoch. Zeiten und Kosten stehen auf der Website des GZ.",
+  "q": "https://gz-zh.ch/gz-seebach/"
+ },
+ {
+  "n": "GZ Wipkingen (Atelier und Werkstatt)",
+  "k": "basteln",
+  "gn": "Zürich",
+  "ort": "Breitensteinstrasse 19a Zürich",
+  "in": 1,
+  "w": "https://gz-zh.ch/gz-wipkingen/",
+  "t": "Der erste Robinsonspielplatz Zürichs, mit Werkstatt und Bastelangeboten an der Limmat. Zeiten und Kosten stehen auf der Website des GZ.",
+  "q": "https://gz-zh.ch/gz-wipkingen/"
+ },
+ {
+  "n": "GZ Witikon (Atelier und Werkstatt)",
+  "k": "basteln",
+  "gn": "Zürich",
+  "ort": "Witikonerstrasse 405 Zürich",
+  "in": 1,
+  "w": "https://gz-zh.ch/gz-witikon/",
+  "t": "Quartierzentrum mit Atelier und Bastelangeboten für Kinder. Zeiten und Kosten stehen auf der Website des GZ.",
+  "q": "https://gz-zh.ch/gz-witikon/"
+ },
+ {
+  "n": "GZ Wollishofen (Atelier und Werkstatt)",
+  "k": "basteln",
+  "gn": "Zürich",
+  "ort": "Bachstrasse 7 Zürich",
+  "in": 1,
+  "w": "https://gz-zh.ch/gz-wollishofen/",
+  "t": "Offenes Werken für Kinder in Begleitung und Erwachsene, mit Laser-Cutter-Werkstatt und Seesicht. Zeiten und Kosten stehen auf der Website des GZ.",
+  "q": "https://gz-zh.ch/gz-wollishofen/"
+ },
+ {
+  "n": "Freizeitanlage Chrüzacher",
+  "k": "basteln",
+  "gn": "Dietikon",
+  "ort": "Holzmattstrasse 6 Dietikon",
+  "in": 1,
+  "w": "https://www.dietikon.ch/freizeitanlage-chruezacher",
+  "t": "Offenes Malatelier (ab 2½ Jahren in Begleitung), offenes Werkatelier ab 7 Jahren und Eltern-Kind-Werkstatt, ohne Anmeldung, CHF 7 pro Nachmittag.",
+  "q": "https://www.guidle.com/de/8rDEvF"
+ },
+ {
+  "n": "Kerzenziehen Chrüzacher Dietikon",
+  "k": "basteln",
+  "gn": "Dietikon",
+  "ort": "Holzmattstrasse 6 Dietikon",
+  "in": 1,
+  "w": "https://www.dietikon.ch/freizeitanlage-chruezacher",
+  "bis": "2026-12-13",
+  "sz": "advent",
+  "t": "Kerzenziehen bis 13. Dezember, Mittwoch und am Wochenende 13.30 bis 17.30 Uhr, ohne Anmeldung, Preis nach Gewicht.",
+  "q": "https://www.guidle.com/de/museen/kinder/veranstaltungen/dietikon/kerzenziehen_AJAprY4"
+ },
+ {
+  "n": "MAXIM Theater: BUNT offenes Malatelier",
+  "k": "basteln",
+  "gn": "Zürich",
+  "ort": "Ernastrasse 20 Zürich",
+  "in": 1,
+  "fee": 0,
+  "w": "https://www.maximtheater.ch",
+  "t": "Offenes Malatelier für Kinder von 6 bis 12 Jahren, 14 bis 16 Uhr, freier Beitrag.",
+  "q": "https://www.guidle.com/de/veranstaltungen/dies-das/zuerich/bunt-offenes-malatelier-fuer-6-bis-12-j_AmxjRtT"
+ },
+ {
+  "n": "Museum für Gestaltung: Offenes Atelier",
+  "k": "basteln",
+  "gn": "Zürich",
+  "ort": "Ausstellungsstrasse 60 Zürich",
+  "in": 1,
+  "w": "https://museum-gestaltung.ch",
+  "t": "Kreative Projekte zu den Ausstellungen, für alle Altersstufen, ohne Anmeldung. CHF 5, unter 4 Jahren gratis; Kinder bis 10 nur mit Erwachsenen. Daten auf der Website.",
+  "q": "https://www.guidle.com/de/veranstaltungen/klassisch/zuerich/offenes-atelier-fuer-alle_AFQ5Qwh"
+ },
+ {
+  "n": "LOKAL Quartiertreff Fluntern",
+  "k": "basteln",
+  "gn": "Zürich",
+  "ort": "Voltastrasse 58 Zürich",
+  "in": 1,
+  "w": "https://famigros.migros.ch/de/ausfluege-und-freizeit/ausflugsziele/lokal-quartiertreff-fluntern-zuerich",
+  "t": "Offenes Bastellabor für Kinder, dazu Gschichtä-Chischte und Reparatur-Werkstatt.",
+  "q": "https://famigros.migros.ch/de/ausfluege-und-freizeit/ausflugsziele/lokal-quartiertreff-fluntern-zuerich"
+ },
+ {
+  "n": "Malatelier Judith Peters",
+  "k": "basteln",
+  "gn": "Zürich",
+  "ort": "Stampfenbrunnenstrasse 3 Zürich",
+  "in": 1,
+  "t": "Malatelier für kleine Kinder ab 1½ Jahren: malen, zeichnen, mit Ton und Gips formen. Kurse mit Anmeldung.",
+  "q": "https://www.guidle.com/de/museen/barrierefrei/kurse/zuerich/malatelier-judith-peters_A4XQb1i"
+ },
+ {
+  "n": "Töpferei Rundwerk (Keramik bemalen)",
+  "k": "basteln",
+  "gn": "Winterthur",
+  "ort": "Ida-Sträuli-Strasse 73c Winterthur",
+  "in": 1,
+  "t": "Keramik bemalen an Nachmittagen und am Wochenende, Termine über Eventfrog buchen.",
+  "q": "https://eventfrog.ch/en/p/courses-seminars/leisure-hobby/keramik-bemalen-und-kaffeeklatsch-7367788254291044494.html"
+ },
+ {
+  "n": "Pinselstrich Ceramic-Café",
+  "k": "basteln",
+  "gn": "Rüti",
+  "ort": "Dorfstrasse 48 Rüti",
+  "in": 1,
+  "w": "https://www.pinselstrich.ch/",
+  "t": "Seit über 25 Jahren: eigenes Geschirr und vieles mehr selber bemalen, in gemütlicher Atmosphäre.",
+  "q": "https://www.rueti.ch/rueti/gewerbeverzeichnis.html/14/company/123/print/pdf"
+ },
+ {
+  "n": "Creative You Keramik Studio",
+  "k": "basteln",
+  "gn": "Thalwil",
+  "ort": "Alte Landstrasse 144 Thalwil",
+  "in": 1,
+  "t": "Keramik bemalen für Kinder und Erwachsene, mit Kuchen, auch Workshops und «Art Date» mit Mami oder Papi.",
+  "q": "https://www.kindaling.de/anbieter/creative-you"
+ },
+ {
+  "n": "Krea-Box",
+  "k": "basteln",
+  "gn": "Thalwil",
+  "ort": "Gotthardstrasse 34 Thalwil",
+  "in": 1,
+  "t": "Bastelnachmittage für Kinder von 5 bis 12 Jahren, eine Minute vom Bahnhof Thalwil.",
+  "q": "https://www.kindaling.de/anbieter/krea-box"
+ },
+ {
+  "n": "Keramikum Dübendorf (Keramik bemalen)",
+  "k": "basteln",
+  "gn": "Dübendorf",
+  "ort": "Riedgarten 3 Dübendorf",
+  "in": 1,
+  "t": "Keramik-Malstudio mit Workshops zum Bemalen, Termine über Eventfrog.",
+  "q": "https://eventfrog.ch/en/p/art-exhibitions/other-art-events/ceramic-painting-workshop-7440091383342316126.html"
  }
 ]
