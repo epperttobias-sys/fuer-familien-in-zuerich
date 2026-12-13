@@ -143,6 +143,10 @@
 "e": "Advent Bastels in the Library",
 "p": "Adventsbasteln in der Bibliothek"
 },
+"ALLES FAMILIE": {
+"e": "All Family",
+"p": "Alles familie"
+},
 "Abenteuer Turnhalle": {
 "e": "Adventure gym",
 "p": "Abenteuer Turnhalle"
@@ -554,6 +558,10 @@
 "AquaBaby – Babyschwimmen (ca. 12 Monate) in Kilchberg": {
 "e": "AquaBaby – Baby swimming (approx. 12 months) in Kilchberg",
 "p": "AquaBaby – Babyschwimmen (ca. 12 Monate) in Kilchberg"
+},
+"AquaBaby – Babyschwimmen (ca. 15 Monate) in Kilchberg": {
+"e": "AquaBaby – Baby swimming (about 15 months) in Kilchberg",
+"p": "AquaBaby – Babyschwimmen (ca. 15 Monate) in Kilchberg"
 },
 "AquaKidz Mini – Eltern-Kind-Schwimmen (ab ca. 24 Monaten)": {
 "e": "AquaKidz Mini – Parent-child swimming (from about 24 months)",
@@ -4062,6 +4070,10 @@
 "Kerzenziehen in der Bäckeranlage": {
 "e": "Candle-drawing in the bakery",
 "p": "Kerzenziehen in der Bäckeranlage"
+},
+"Kerzenziehen in der Enge": {
+"e": "Candle-drawing in the narrow",
+"p": "Kerzenziehen in der Enge"
 },
 "Kerzenziehen in der Glasi": {
 "e": "Candle-drawing in the glass",
