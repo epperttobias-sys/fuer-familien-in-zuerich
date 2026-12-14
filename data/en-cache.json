@@ -683,6 +683,10 @@
 "e": "B-Ängeli-Treff",
 "p": "B-Ängeli-Treff"
 },
+"BAUEN - BAUEN": {
+"e": "Building - building",
+"p": "Bauen - bauen"
+},
 "BGF-Siedlung Affoltern": {
 "e": "BGF settlement Affoltern",
 "p": "BGF-Siedlung Affoltern"
@@ -1295,6 +1299,10 @@
 "e": "Kirmes Dällikon 2027",
 "p": "Kirmes Dällikon 2027"
 },
+"Chilbi Wädenswil 2027": {
+"e": "Kirmes Wädenswil 2027",
+"p": "Kirmes Wädenswil 2027"
+},
 "Child'Space-Kurs": {
 "e": "Child'Space course",
 "p": "Child'Space-Kurs"
@@ -1434,6 +1442,10 @@
 "Chliichind-Fiir": {
 "e": "Toddler's celebration",
 "p": "Kleinkind-Feier"
+},
+"Chnöpflifiir - Chäferburg": {
+"e": "Chnopflifiir - Chäferburg",
+"p": "Chnöpflifiir - Chäferburg"
 },
 "Chrabbel- & Spieltreff": {
 "e": "Krabbel- & Spieltreff",
@@ -1883,6 +1895,10 @@
 "e": "Eia Popeia Bookstart Treff",
 "p": "Eia Popeia Buchstart-Treff"
 },
+"Eierfärben mit der MiKi*": {
+"e": "Egg dyeing with the MiKi*",
+"p": "Eierfärben mit der MiKi*"
+},
 "Eigenes Spielzimmer beim Sonntagsbrunch": {
 "e": "Own playroom at Sunday brunch",
 "p": "Eigenes Spielzimmer beim Sonntagsbrunch"
@@ -1970,6 +1986,10 @@
 "ElKi-Treff Oberrieden": {
 "e": "ElKi-Treff Oberrieden",
 "p": "ElKi-Treff Oberrieden"
+},
+"ElKi-Treff: Dreikönigskuchen backen": {
+"e": "ElKi-Treff: Bake three-king cake",
+"p": "ElKi-Treff: Dreikönigskuchen backen"
 },
 "Elki-Treff": {
 "e": "Elki-Treff",
@@ -2283,6 +2303,10 @@
 "e": "Family service",
 "p": "Familien-Gottesdienst"
 },
+"Familien-Gottesdienst Gründonnerstag": {
+"e": "Family service Holy Thursday",
+"p": "Familien-Gottesdienst Gründonnerstag"
+},
 "Familien-Gottesdienst Palmsonntag": {
 "e": "Family service Palm Sunday",
 "p": "Familien-Gottesdienst Palmsonntag"
@@ -2483,9 +2507,17 @@
 "e": "Family service Christmas",
 "p": "Familiengottesdienst Weihnachten"
 },
+"Familiengottesdienst als HGU-Dankgottesdienst": {
+"e": "Family service as HGU thank you service",
+"p": "Familiengottesdienst als HGU-Dankgottesdienst"
+},
 "Familiengottesdienst am 1. Adventssonntag": {
 "e": "Family service on the 1st Sunday of Advent",
 "p": "Familiengottesdienst am 1. Adventssonntag"
+},
+"Familiengottesdienst am Palmsonntag": {
+"e": "Family service on Palm Sunday",
+"p": "Familiengottesdienst am Palmsonntag"
 },
 "Familiengottesdienst an Heiligabend": {
 "e": "Family service on Christmas Eve",
@@ -2583,6 +2615,10 @@
 "e": "Family service to Saint Nicholas",
 "p": "Familiengottesdienst zum Sankt Nikolaus"
 },
+"Familiengottesdienst zum Vater-Unser-Gebet": {
+"e": "Family service to the Father-Our-Prayer",
+"p": "Familiengottesdienst zum Vater-Unser-Gebet"
+},
 "Familiengottesdienst zur HGU-Eröffnung": {
 "e": "Family service for the opening of the HGU",
 "p": "Familiengottesdienst zur HGU-Eröffnung"
@@ -2630,6 +2666,10 @@
 "Familienkonzert: Silberbüx – Mit Knall und Tätsch": {
 "e": "Family concert: Silberbüx – with bang and tätsch",
 "p": "Familienkonzert: Silberbüx – Mit Knall und Tätsch"
+},
+"Familienkreuzweg": {
+"e": "Family Crossroad",
+"p": "Familienkreuzweg"
 },
 "Familiennachmittag 3. Klasse": {
 "e": "Family afternoon 3rd grade",
@@ -3062,6 +3102,10 @@
 "Fund. Real Madrid Fussballcamp in Glattbrugg / Opfikon": {
 "e": "Fund. Real Madrid Football Camp in Glattbrugg / Oppikon",
 "p": "Fund. Real Madrid Fussballcamp in Glattbrugg / Opfikon"
+},
+"Funke Samstig": {
+"e": "Spark Samstig",
+"p": "Funke Samstig"
 },
 "Funkesamschtig": {
 "e": "Spark-powerful",
@@ -3602,6 +3646,10 @@
 "Hochzeit": {
 "e": "Wedding",
 "p": "Hochzeit"
+},
+"Hoher Donnerstag": {
+"e": "High Thursday",
+"p": "Hoher Donnerstag"
 },
 "Holzboot zum Spielen": {
 "e": "Wooden boat to play with",
@@ -4215,6 +4263,10 @@
 "e": "Children's flea market",
 "p": "Kinder-Flohmarkt"
 },
+"Kinder-Karfreitagsfeier": {
+"e": "Children's Car Friday party",
+"p": "Kinder-Karfreitagsfeier"
+},
 "Kinder-Kino": {
 "e": "Children's cinema",
 "p": "Kinder-Kino"
@@ -4247,6 +4299,10 @@
 "e": "Children's Articles Exchange",
 "p": "Kinderartikelbörse"
 },
+"Kinderartikelbörse Adliswil": {
+"e": "Children's goods exchange Adliswil",
+"p": "Kinderartikelbörse Adliswil"
+},
 "Kinderartikelbörse Frühling/Sommer": {
 "e": "Children's Shop Spring/Summer",
 "p": "Kinderartikelbörse Frühling/Sommer"
@@ -4262,6 +4318,14 @@
 "Kinderballett - Pre-Ballet für 4- bis 5-Jährige - Weihnachtszauber": {
 "e": "Children's Ballet - Pre-Ballet for 4- to 5-year-olds - Christmas magic",
 "p": "Kinderballett - Pre-Ballet für 4- bis 5-Jährige - Weihnachtszauber"
+},
+"Kinderballett - Pre-Ballet für 4- bis 5-Jährige mit Mami - Weihnachtszauber": {
+"e": "Children's Ballet - Pre-Ballet for 4- to 5-year-olds with Mommy - Christmas magic",
+"p": "Kinderballett - Pre-Ballet für 4- bis 5-Jährige mit Mami - Weihnachtszauber"
+},
+"Kinderballett - Pre-Ballet für 4- bis 5-Jährige mit ihrem Mami - Weihnachtszauber": {
+"e": "Kinderballett - Pre-Ballet for 4- to 5-year-olds with their mommy - Christmas magic",
+"p": "Kinderballett - Pre-Ballet für 4- bis 5-Jährige mit ihrem Mami - Weihnachtszauber"
 },
 "Kinderballett Nussknacker": {
 "e": "Children's Ballet Nutcracker",
@@ -4567,6 +4631,10 @@
 "e": "Children's Theatre: Peter Pan at Riedhus Russikon!",
 "p": "Kindertheater: Peter Pan im Riedhus Russikon!"
 },
+"Kindertheater: Zeitfresser - GZ Oerlikon": {
+"e": "Children's theatre: Zeitfresser - GZ Oerlikon",
+"p": "Kindertheater: Zeitfresser - GZ Oerlikon"
+},
 "Kindertheater: «Geisterbahn!»": {
 "e": "Children's Theatre: «Ghost Railway!»",
 "p": "Kindertheater: «Geisterbahn!»"
@@ -4867,6 +4935,10 @@
 "e": "Creative children's dancing 4- to 5-year-olds - Christmas magic",
 "p": "Kreatives Kindertanzen 4- bis 5-Jährige - Weihnachtszauber"
 },
+"Kreatives Kindertanzen 4- bis 5-Jährige - Winterspass": {
+"e": "Creative children's dancing 4- to 5-year-olds - Winter fun",
+"p": "Kreatives Kindertanzen 4- bis 5-Jährige - Winterspass"
+},
 "Kreatives Malen": {
 "e": "Creative painting",
 "p": "Kreatives Malen"
@@ -4886,6 +4958,10 @@
 "Kreise": {
 "e": "Circles",
 "p": "Kreise"
+},
+"Kreuzweg zu Karfreitag und Kreuzverehrung": {
+"e": "Way of the Cross to Good Friday and Veneration of the Cross",
+"p": "Kreuzweg zu Karfreitag und Kreuzverehrung"
 },
 "Krimihörspiel «Die drei ???»": {
 "e": "The three of them???",
@@ -4982,6 +5058,10 @@
 "Küss den Frosch ein Märchen auf Rollschuhen": {
 "e": "Kiss the frog a fairy tale on roller skates",
 "p": "Küss den Frosch ein Märchen auf Rollschuhen"
+},
+"LATERNENWEG": {
+"e": "Lantern path",
+"p": "Laternenweg"
 },
 "LINAZ «SAMMELSURIUM»": {
 "e": "Linaz «collective surium»",
@@ -5246,6 +5326,14 @@
 "Meitlitreff Veltheim": {
 "e": "Meitlitreff Veltheim",
 "p": "Meitlitreff Veltheim"
+},
+"Messfeier Osternacht": {
+"e": "Mass celebration Easter night",
+"p": "Messfeier Osternacht"
+},
+"Messfeier zu Ostern": {
+"e": "Mass celebration at Easter",
+"p": "Messfeier zu Ostern"
 },
 "MiKi* - Mitmachkirche für Kinder": {
 "e": "MiKi* - Church for children",
@@ -5539,6 +5627,10 @@
 "e": "Mice meeting",
 "p": "Mäusetreff"
 },
+"NEUJAHRS-FEIER": {
+"e": "New Year's celebration",
+"p": "Neujahrs-feier"
+},
 "NLA Unihockey: UHC Uster - Floorball Köniz Bern": {
 "e": "NLA Unihockey: UHC Uster - Floorball Köniz Bern",
 "p": "NLA Unihockey: UHC Uster - Floorball Köniz Bern"
@@ -5823,6 +5915,14 @@
 "e": "Easter cakes in the Bibi",
 "p": "Osterbasteln in der Bibi"
 },
+"Osterfeuer bewachen": {
+"e": "Guarding Easter Fire",
+"p": "Osterfeuer bewachen"
+},
+"Ostergottesdienst": {
+"e": "Easter service",
+"p": "Ostergottesdienst"
+},
 "Osterweg": {
 "e": "Easter Trail",
 "p": "Osterweg"
@@ -5894,6 +5994,10 @@
 "Perlenzauber-Werkstatt": {
 "e": "Perlenzauber workshop",
 "p": "Perlenzauber-Werkstatt"
+},
+"Pessachmahl für Kinder": {
+"e": "Pessach meal for children",
+"p": "Pessachmahl für Kinder"
 },
 "Pfadi Aktivität": {
 "e": "Pathi Activity",
@@ -6271,6 +6375,10 @@
 "e": "Substance",
 "p": "Stoff"
 },
+"SWISS Band Swing & more @ Winkel 2027": {
+"e": "Swiss Band Swing & more @ Winkel 2027",
+"p": "Swiss Band Swing & more @ Winkel 2027"
+},
 "SaNa-Kurs": {
 "e": "SaNa course",
 "p": "SaNa-Kurs"
@@ -6555,6 +6663,10 @@
 "e": "Schubert Theater Wien «Circus Archetypus»",
 "p": "Schubert Theater Wien «Circus Archetypus»"
 },
+"Schulsilvester Brunch im Familienzentrum": {
+"e": "Schulsilvester Brunch in the family center",
+"p": "Schulsilvester Brunch im Familienzentrum"
+},
 "Schulsilvester Zmorge im Familienzentrum": {
 "e": "Schulsilvester breakfast in the family center",
 "p": "Schulsilvester Frühstück im Familienzentrum"
@@ -6690,6 +6802,10 @@
 "Spiel- und Liegewiese": {
 "e": "Playground and sunbathing area",
 "p": "Spiel- und Liegewiese"
+},
+"Spiel-Treff - Wir öffnen wieder!": {
+"e": "Game Treff - We'll open again!",
+"p": "Spiel-Treff - Wir öffnen wieder!"
 },
 "Spielangebote und eigene Kinderdisco": {
 "e": "Games and own children's disco",
@@ -7051,6 +7167,10 @@
 "e": "Swiss Allstar Basketball Camp: Day Camp Affoltern at the Albis",
 "p": "Swiss Allstar Basketball Camp: Tagescamp Affoltern am Albis"
 },
+"Szenografie-Workshop: Mein Ort. Mein Museum. Mit Stephanie Müller": {
+"e": "Scenography workshop: My place. My museum. With Stephanie Müller",
+"p": "Szenografie-Workshop: Mein Ort. Mein Museum. Mit Stephanie Müller"
+},
 "Südöstlich des Bäntales auf steilem, bewaldetem Burghügel spärliche Mauerreste erkennbar. Sitz der Schad, einem Zweig der Familie von Liebenberg (12. Jh.). (Quelle: Burgenverein.ch)": {
 "e": "South-east of the Bäntal on steep, wooded castle hills sparse remains of the wall. Seat of the Schad, a branch of the Liebenberg family (12th century). (Source: Burgenverein.ch)",
 "p": "Südöstlich des Bäntales auf steilem, bewaldetem Burghügel spärliche Mauerreste erkennbar. Sitz der Schad, einem Zweig der Familie von Liebenberg (12. Jh.). (Quelle: Burgenverein.ch)"
@@ -7410,6 +7530,10 @@
 "WER HAT ANGST VOR EMILIA GALOTTI?": {
 "e": "Who's afraid of emilia galotti?",
 "p": "Wer hat angst vor emilia galotti?"
+},
+"WINTER-OLYMPIADE": {
+"e": "Winter olympiade",
+"p": "Winter-olympiade"
 },
 "WOW! Profesora und Professor Bummbastic": {
 "e": "WOW! Profesora and Professor Bummbastic",
@@ -8174,6 +8298,10 @@
 "Zuricrit": {
 "e": "Zuricrit",
 "p": "Zuricrit"
+},
+"Zwei Engel schlagen zurück": {
+"e": "Two Angels Beat Back",
+"p": "Zwei Engel schlagen zurück"
 },
 "Zwei Spielplätze beim Hotel": {
 "e": "Two playgrounds at the hotel",
