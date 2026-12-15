@@ -147,6 +147,10 @@
 "e": "All Family",
 "p": "Alles familie"
 },
+"ASCOP? Was ist das?": {
+"e": "Ascop, what is this?",
+"p": "Ascop? Was ist das?"
+},
 "Abenteuer Turnhalle": {
 "e": "Adventure gym",
 "p": "Abenteuer Turnhalle"
@@ -1271,6 +1275,10 @@
 "e": "Caritas Christmas 2026",
 "p": "Caritas-Weihnacht 2026"
 },
+"Cevi Familienanlass": {
+"e": "Cevi Family cause",
+"p": "Cevi Familienanlass"
+},
 "Cevi Fröschli": {
 "e": "Cevi Frogs (Yungshar)",
 "p": "Cevi Frösche (Jungschar)"
@@ -1278,6 +1286,10 @@
 "Cevi-Fröschli": {
 "e": "Cevi frogs (Yungshar)",
 "p": "Cevi-Frösche (Jungschar)"
+},
+"Cevi-Luft schnuppern": {
+"e": "Sniffing Cevi Air",
+"p": "Cevi-Luft schnuppern"
 },
 "Chaschperli im Advent": {
 "e": "Chaschperli in Advent",
@@ -1471,6 +1483,10 @@
 "e": "Christmas tree shredders",
 "p": "Christbaumschredderete"
 },
+"Christbaumverbrännete": {
+"e": "Christmas tree-burning",
+"p": "Christbaumverbrännete"
+},
 "Christchindli-Märt Greifensee": {
 "e": "Christchindli-Mart Greifensee",
 "p": "Christchindli-Märt Greifensee"
@@ -1530,6 +1546,10 @@
 "Circus Monti - Poussière d'étoiles": {
 "e": "Circus Monti - Poussière d'étoiles",
 "p": "Circus Monti - Poussière d'étoiles"
+},
+"Comiczeichnen": {
+"e": "Drawing Comics",
+"p": "Comiczeichnen"
 },
 "Coolen Adventskalender selber machen": {
 "e": "Make Cool Advent Calendar Your Own",
@@ -2859,6 +2879,10 @@
 "e": "Carnival bar Chliriethalle Damenriege Oberglatt from 7 pm",
 "p": "Fasnachtsbar Chliriethalle Damenriege Oberglatt ab 19 Uhr"
 },
+"Fasnachtsmontag mit dem Trio Martin Nauer": {
+"e": "Carnival Monday with the trio Martin Nauer",
+"p": "Fasnachtsmontag mit dem Trio Martin Nauer"
+},
 "Fasnachtsparty": {
 "e": "Carnival party",
 "p": "Fasnachtsparty"
@@ -2918,6 +2942,10 @@
 "Fiire mit de Chliine - Tauferinnerungsfeier": {
 "e": "Celebrations with the little ones - Baptism Celebration",
 "p": "Feiern mit den Kleinen - Tauferinnerungsfeier"
+},
+"Fiire mit de Chliine - Weihnachtsfeier": {
+"e": "Celebrating with the little ones - Christmas party",
+"p": "Feiern mit den Kleinen - Weihnachtsfeier"
 },
 "Fiire mit de Chliine Familienweihnacht": {
 "e": "Celebrating with the Little Family Christmas",
@@ -3335,6 +3363,10 @@
 "e": "Story lesson for the little ones",
 "p": "Geschichtenstunde für die Kleinen"
 },
+"Geschichtentreff für Bücherzwerge": {
+"e": "Story meeting for book gnomes",
+"p": "Geschichtentreff für Bücherzwerge"
+},
 "Geschichtenzeit": {
 "e": "Storytime",
 "p": "Geschichtenzeit"
@@ -3342,6 +3374,10 @@
 "Geschichtenzeit (Kinder ab 4 Jahren)": {
 "e": "Story time (children from 4 years)",
 "p": "Geschichtenzeit (Kinder ab 4 Jahren)"
+},
+"Geschichtenzeit - mit Leseanimatorin Marlies Mertl": {
+"e": "Storytime - with reading animation artist Marlies Mertl",
+"p": "Geschichtenzeit - mit Leseanimatorin Marlies Mertl"
 },
 "Gespräche und Kaffee": {
 "e": "Conversations and coffee",
@@ -4547,6 +4583,10 @@
 "e": "Children's mask ball",
 "p": "Kindermaskenball"
 },
+"Kindermaskenball Dürnten": {
+"e": "Children's mask ball Dürnten",
+"p": "Kindermaskenball Dürnten"
+},
 "Kindermenü mit Glace, Malsachen": {
 "e": "Children's Menu with Glace, Paintings",
 "p": "Kindermenü mit Glace, Malsachen"
@@ -4730,6 +4770,10 @@
 "Klangmeditation alte Badi Robenhausen - draussen unter Dach": {
 "e": "Sound meditation old Badi Robenhausen - outside under roof",
 "p": "Klangmeditation alte Badi Robenhausen - draussen unter Dach"
+},
+"Klangvolle Geschichten - GZ Oerlikon": {
+"e": "Soundful Stories - GZ Oerlikon",
+"p": "Klangvolle Geschichten - GZ Oerlikon"
 },
 "Klassikfestival Küsnacht": {
 "e": "Klassikfestival Küsnacht",
@@ -5238,6 +5282,10 @@
 "MINI-TURNEN": {
 "e": "Mini gymnastics",
 "p": "Mini-turnen"
+},
+"MIR Kreativ Atelier": {
+"e": "MIR Creative Studio",
+"p": "MIR Kreativ Atelier"
 },
 "MIR Offene Turnhalle": {
 "e": "MIR Open Gym",
@@ -5923,6 +5971,10 @@
 "e": "Easter service",
 "p": "Ostergottesdienst"
 },
+"Ostermärt Greifensee und Internationale Ostereierausstellung im Schloss": {
+"e": "Ostermärt Greifensee and International Easter Egg Exhibition in the Castle",
+"p": "Ostermärt Greifensee und Internationale Ostereierausstellung im Schloss"
+},
 "Osterweg": {
 "e": "Easter Trail",
 "p": "Osterweg"
@@ -6014,6 +6066,10 @@
 "Pfaffhauser Sommerfest": {
 "e": "Pfaffhauser Summer Festival",
 "p": "Pfaffhauser Sommerfest"
+},
+"Pfarrei-Fasnacht «ZIRKUS»": {
+"e": "Parish-Fasnacht «Circus»",
+"p": "Pfarrei-Fasnacht «Zirkus»"
 },
 "Pflanzentag": {
 "e": "Plant Day",
@@ -6607,6 +6663,10 @@
 "e": "Chess Treff for children, teenagers and adults",
 "p": "Schach-Treff für Kinder, Jugendliche und Erwachsene"
 },
+"Schachtelspiel-Morgen": {
+"e": "Box game morning",
+"p": "Schachtelspiel-Morgen"
+},
 "Schaukel, Gigampfi, Cheminee und Tisch, Rutschbahn": {
 "e": "Swing, seesaw, cheminee and table, slide",
 "p": "Schaukel, Wippe, Cheminee und Tisch, Rutschbahn"
@@ -7163,6 +7223,10 @@
 "e": "Sunntigsfiir",
 "p": "Sunntigsfiir"
 },
+"Suppenzmittag": {
+"e": "Soup lunch",
+"p": "Suppenzmittag"
+},
 "Swiss Allstar Basketball Camp: Tagescamp Affoltern am Albis": {
 "e": "Swiss Allstar Basketball Camp: Day Camp Affoltern at the Albis",
 "p": "Swiss Allstar Basketball Camp: Tagescamp Affoltern am Albis"
@@ -7298,6 +7362,10 @@
 "Tiger im Tank": {
 "e": "Tiger in the tank",
 "p": "Tiger im Tank"
+},
+"Tonwerkstatt": {
+"e": "Sound workshop",
+"p": "Tonwerkstatt"
 },
 "Treffpunktnachmittag": {
 "e": "Meeting point afternoon",
@@ -7555,6 +7623,10 @@
 "e": "Forest husi",
 "p": "Waldhüsli"
 },
+"Waldumgang": {
+"e": "Forest bypass",
+"p": "Waldumgang"
+},
 "Walliseller Adventsmarkt": {
 "e": "Wallis Advent Market",
 "p": "Walliseller Adventsmarkt"
@@ -7750,6 +7822,10 @@
 "Weihnachtsgeschenke basteln: 3 Korkuntersetzer herstellen": {
 "e": "Make Christmas gifts: make 3 cork coasters",
 "p": "Weihnachtsgeschenke basteln: 3 Korkuntersetzer herstellen"
+},
+"Weihnachtsgeschenke-Werkstatt - GZ Oerlikon": {
+"e": "Christmas Gifts Workshop - GZ Oerlikon",
+"p": "Weihnachtsgeschenke-Werkstatt - GZ Oerlikon"
 },
 "Weihnachtsgeschichten": {
 "e": "Christmas Stories",
