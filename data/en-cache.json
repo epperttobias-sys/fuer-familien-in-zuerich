@@ -83,6 +83,10 @@
 "e": "3rd class (preparation for first communion)",
 "p": "3.Klasse (Erstkommunionvorbereitung)"
 },
+"3.Klasse (Erstkommunionvorbereitung) Eltern-Kind-Anlass": {
+"e": "3rd class (first communion preparation) Parent-child-initiation",
+"p": "3.Klasse (Erstkommunionvorbereitung) Eltern-Kind-Anlass"
+},
 "30 Jahre Freizyti Wangen-Brüttisellen": {
 "e": "30 years Freizyti Wangen-Brüttisellen",
 "p": "30 Jahre Freizyti Wangen-Brüttisellen"
@@ -706,6 +710,10 @@
 "Baby- & Kleinkinderschwimmen mit Aquakidz": {
 "e": "Baby & toddler swimming with Aquakidz",
 "p": "Baby- & Kleinkinderschwimmen mit Aquakidz"
+},
+"Baby- und Kinderkleiderbörse": {
+"e": "Baby and children's clothing fair",
+"p": "Baby- und Kinderkleiderbörse"
 },
 "BabyTreff mit Mütter- und Väterberatung": {
 "e": "BabyTreff with Mother and Father Counselling",
@@ -1822,6 +1830,10 @@
 "Dreikönigstag": {
 "e": "Three King's Day",
 "p": "Dreikönigstag"
+},
+"Drohnen Zoo": {
+"e": "Drones Zoo",
+"p": "Drohnen Zoo"
 },
 "Duftende Weihnachtsgeschenke selber machen": {
 "e": "Make yourself fragrant Christmas gifts",
@@ -4523,6 +4535,10 @@
 "e": "Children's cinema on tour! - GZ Höngg",
 "p": "Kinderkino on Tour! - GZ Höngg"
 },
+"Kinderkino | Willkommen im Wunderpark": {
+"e": "Children's Cinema Welcome to the Miracle Park",
+"p": "Kinderkino | Willkommen im Wunderpark"
+},
 "Kinderklassik Konzert \"Der Nussknacker und der Mäusekönig\"": {
 "e": "Children's Classics Concert \"The Nutcracker and the Mouse King\"",
 "p": "Kinderklassik Konzert \"Der Nussknacker und der Mäusekönig\""
@@ -4723,6 +4739,10 @@
 "e": "Cinema for all - English",
 "p": "Kino für alle - englisch"
 },
+"Kino für alle: Gratis-Kinoabend im Openair Kino Richterswil": {
+"e": "Cinema for everyone: Free cinema evening at the Openair Kino Richterswil",
+"p": "Kino für alle: Gratis-Kinoabend im Openair Kino Richterswil"
+},
 "Kino im Stadthaussaal.ch: Calle Málaga": {
 "e": "Cinema in the Stadthaussaal.ch: Calle Málaga",
 "p": "Kino im Stadthaussaal.ch: Calle Málaga"
@@ -4782,6 +4802,10 @@
 "Klassizist. Bau mit Mittelrisalit. Ehemalige Burgstelle der Herren v. Altikon (erwiesen 1122), im 16. Jh. überbaut (Altes Schloss), 1791-93 durch Neues Schloss für den Zürcher Obervogt Felix Vögeli er": {
 "e": "Classicist. Construction with Mittelrisalite. Former castle of the Lords of Altikon (province 1122), built in the 16th century (Old Castle), 1791-93 by New Castle for the Zurich Upper Vogt Felix Vögeli he",
 "p": "Klassizist. Bau mit Mittelrisalit. Ehemalige Burgstelle der Herren v. Altikon (erwiesen 1122), im 16. Jh. überbaut (Altes Schloss), 1791-93 durch Neues Schloss für den Zürcher Obervogt Felix Vögeli er"
+},
+"Klavierissimo 2027 - Das Klavierfestival in Wetzikon": {
+"e": "Pianoissimo 2027 - The Piano Festival in Wetzikon",
+"p": "Klavierissimo 2027 - Das Klavierfestival in Wetzikon"
 },
 "Klaviertage Region Dübendorf 2027": {
 "e": "Piano Days Region Dübendorf 2027",
@@ -5939,6 +5963,10 @@
 "e": "OpenSunday",
 "p": "OpenSunday"
 },
+"Openair Kino Richterswil 2027": {
+"e": "Openair cinema Richterswil 2027",
+"p": "Openair Kino Richterswil 2027"
+},
 "Oratorio per bambini": {
 "e": "Oratorio per bambini",
 "p": "Oratorio per bambini"
@@ -6234,6 +6262,10 @@
 "Ref. Kirche: Treffpunkt Fiirabig-Apéro": {
 "e": "Ref. Church: Meeting point Fiirabig-Apéro",
 "p": "Ref. Kirche: Treffpunkt Fiirabig-Apéro"
+},
+"Regenbogen & Co. / Zeichnen, Malen, Gestalten für Kinder": {
+"e": "Rainbow & Co. / Drawing, Painting, Designing for Children",
+"p": "Regenbogen & Co. / Zeichnen, Malen, Gestalten für Kinder"
 },
 "Regenwaldnachmittag": {
 "e": "Rainforest afternoon",
@@ -8358,6 +8390,10 @@
 "Zauberpark mit Znüniband": {
 "e": "Magic Park with Znüniband",
 "p": "Zauberpark mit Znüniband"
+},
+"Zeichnen, Malen, Gestalten für Jugendliche": {
+"e": "Drawing, painting, design for young people",
+"p": "Zeichnen, Malen, Gestalten für Jugendliche"
 },
 "Zeltner Wiehnacht": {
 "e": "Tentner Wiehnacht",
