@@ -1,12 +1,12 @@
 {
- "stand": "2026-12-21",
+ "stand": "2026-12-22",
  "gemeinden": {
   "affolternamalbis": {
    "name": "Affoltern am Albis",
    "bezirk": "Affoltern",
    "domain": "www.stadtaffoltern.ch",
    "ok": true,
-   "count": 30
+   "count": 34
   },
   "bonstetten": {
    "name": "Bonstetten",
@@ -118,7 +118,7 @@
    "bezirk": "Andelfingen",
    "domain": "www.stammheim.ch",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   "truttikon": {
    "name": "Truttikon",
@@ -160,7 +160,7 @@
    "bezirk": "Bülach",
    "domain": "www.buelach.ch",
    "ok": true,
-   "count": 204
+   "count": 203
   },
   "embrach": {
    "name": "Embrach",
@@ -356,7 +356,7 @@
    "bezirk": "Dietikon",
    "domain": "www.urdorf.ch",
    "ok": true,
-   "count": 51
+   "count": 50
   },
   "weiningen": {
    "name": "Weiningen",
@@ -671,7 +671,7 @@
    "bezirk": "Hinwil",
    "domain": "www.bubikon.ch",
    "ok": true,
-   "count": 16
+   "count": 13
   },
   "baeretswil": {
    "name": "Bäretswil",
@@ -692,7 +692,7 @@
    "bezirk": "Hinwil",
    "domain": "www.hinwil.ch",
    "ok": true,
-   "count": 7
+   "count": 9
   },
   "sg": {
    "name": "Seegräben",
@@ -741,7 +741,7 @@
    "bezirk": "Horgen",
    "domain": "www.langnauamalbis.ch",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   "richterswil": {
    "name": "Richterswil",
@@ -762,7 +762,7 @@
    "bezirk": "Horgen",
    "domain": "www.thalwil.ch",
    "ok": true,
-   "count": 159
+   "count": 160
   },
   "waedenswil": {
    "name": "Wädenswil",
@@ -839,7 +839,7 @@
    "bezirk": "Pfäffikon",
    "domain": "www.fehraltorf.ch",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   "hi": {
    "name": "Hittnau",
@@ -867,7 +867,7 @@
    "bezirk": "Pfäffikon",
    "domain": "www.pfaeffikon.ch",
    "ok": true,
-   "count": 101
+   "count": 109
   },
   "rs": {
    "name": "Russikon",
@@ -937,7 +937,7 @@
    "bezirk": "Uster",
    "domain": "www.uster.ch",
    "ok": true,
-   "count": 74
+   "count": 78
   },
   "wb": {
    "name": "Wangen-Brüttisellen",
@@ -972,7 +972,7 @@
    "bezirk": "Winterthur",
    "domain": "www.elsau.ch",
    "ok": true,
-   "count": 39
+   "count": 94
   },
   "hettlingen": {
    "name": "Hettlingen",
@@ -1000,7 +1000,7 @@
    "bezirk": "Winterthur",
    "domain": "www.rickenbach-zh.ch",
    "ok": true,
-   "count": 55
+   "count": 53
   },
   "seuzach": {
    "name": "Seuzach",
@@ -1035,7 +1035,7 @@
    "bezirk": "Zürich",
    "domain": "www.stadt-zuerich.ch",
    "ok": false,
-   "count": 183
+   "count": 180
   }
  },
  "quellen": {
@@ -1051,7 +1051,7 @@
    "bezirk": "Quellen",
    "domain": "www.forum-magazin.ch",
    "ok": true,
-   "count": 338
+   "count": 341
   },
   "q-zauberlaterne": {
    "name": "Zauberlaterne",
@@ -1107,7 +1107,7 @@
    "bezirk": "Quellen",
    "domain": "www.localcities.ch",
    "ok": true,
-   "count": 60
+   "count": 57
   },
   "q-kindaling": {
    "name": "kindaling (Familienanlässe privater Anbieter)",
@@ -1121,14 +1121,14 @@
    "bezirk": "Quellen",
    "domain": "www.waldhofguldenen.ch",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   "q-weinland": {
    "name": "Zürcher Weinland (Regionalagenda)",
    "bezirk": "Quellen",
    "domain": "www.zuercher-weinland.ch",
    "ok": true,
-   "count": 45
+   "count": 42
   },
   "q-kinderthur": {
    "name": "kinderthur.ch (Winterthur)",
@@ -1324,496 +1324,6 @@
   },
   {
    "gemeinden": [
-    "urdorf"
-   ],
-   "id": "urdorf-lc4901225",
-   "q": "q-localcities",
-   "name": "21. Adventsfenster 2026",
-   "von": "2026-12-21",
-   "bis": "2026-12-21",
-   "ort": "8902 Urdorf",
-   "veranstalter": "",
-   "time": "18.00",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/urdorf/617/4901225"
-  },
-  {
-   "gemeinden": [
-    "andelfingen"
-   ],
-   "id": "andelfingen-gtNwiu2V--202612211700",
-   "q": "q-weinland",
-   "name": "Andelfinger Adventsfenster 2026",
-   "von": "2026-12-21",
-   "bis": "2026-12-21",
-   "ort": "Andelfingen",
-   "veranstalter": "",
-   "time": "17.00 - 22.00",
-   "age": null,
-   "url": "https://www.zuercher-weinland.ch/veranstaltung/Nwiu2V--202612211700/"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-auf-kaktus-safari--im-rahmen-des-fereinplauschprogramm-21-22",
-   "name": "Auf Kaktus-Safari mit Sara Dorn",
-   "von": "2026-12-21",
-   "bis": "2026-12-21",
-   "ort": "Sukkulenten-Sammlung Zürich",
-   "veranstalter": "",
-   "time": "09.00 - 16.30",
-   "age": null,
-   "url": "https://www.stadt-zuerich.ch/de/aktuell/veranstaltungen/umwelt-und-energie/gruenagenda/auf-kaktus-safari--im-rahmen-des-fereinplauschprogramm-21.html?calentry=22"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-vernetzte-natur-lebenswerte-stadt-292",
-   "name": "Ausstellung: Vernetzte Natur – Lebenswerte Stadt",
-   "von": "2026-12-21",
-   "bis": "2026-12-21",
-   "ort": "Stadtgärtnerei - Zentrum für Pflanzen und Bildung",
-   "veranstalter": "",
-   "time": "09.00 - 17.30",
-   "age": null,
-   "url": "https://www.stadt-zuerich.ch/de/aktuell/veranstaltungen/umwelt-und-energie/gruenagenda/vernetzte-natur-lebenswerte-stadt.html?calentry=292"
-  },
-  {
-   "gemeinden": [
-    "urdorf"
-   ],
-   "id": "urdorf-7215752",
-   "name": "BabyTreff mit Mütter- und Väterberatung",
-   "von": "2026-12-21",
-   "bis": "2026-12-21",
-   "ort": "Familienzentrum",
-   "veranstalter": "Familienverein Urdorf",
-   "time": "14.30 - 16.30",
-   "age": {
-    "min": 0,
-    "max": 2,
-    "label": "Babys"
-   },
-   "url": "https://www.urdorf.ch/_rte/anlass/7215752",
-   "w": "https://che01.safelinks.protection.outlook.com/?url=http%3A%2F%2Fwww.favu.ch%2Fangebote%2Fregelmaessige-treffs&data=05%7C02%7Crita.stefani%40urdorf.ch%7C32210fdee7ba4613f4c608deb4c5e109%7C4683b8d5037c4142b39a268889ffb016%7C0%7C0%7C639146959161157992%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=CZoeKugHDbL19qBg5n8ENaHF6bfyzQmJfL4qK2pMEB0%3D&reserved=0"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-lc4764069",
-   "q": "q-localcities",
-   "name": "Circus Conelli 2026 - Das Original",
-   "von": "2026-12-21",
-   "bis": "2026-12-31",
-   "ort": "Restaurant Bauschänzli, 8001 Zürich",
-   "veranstalter": "",
-   "time": "14.00",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4764069",
-   "w": "https://www.ticketcorner.ch/artist/circus-conelli/?affiliate=GUI&utm_source=GUI&utm_medium=dp&utm_campaign=guidle"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-lc4700737",
-   "q": "q-localcities",
-   "name": "Der Geist der Weihnacht",
-   "von": "2026-12-21",
-   "bis": "2026-12-27",
-   "ort": "Theater 11, 8050 Zürich",
-   "veranstalter": "",
-   "time": "19.30",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4700737",
-   "w": "https://www.ticketcorner.ch/artist/der-geist-der-weihnacht-das-musical/?affiliate=FBM&referer_info=fbm_guidle"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-lc4769175",
-   "q": "q-localcities",
-   "name": "Der Zauberer von Oz",
-   "von": "2026-12-21",
-   "bis": "2027-01-16",
-   "ort": "Schauspielhaus Pfauen, 8001 Zürich",
-   "veranstalter": "",
-   "time": "20.00",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4769175",
-   "w": "https://www.schauspielhaus.ch/de/spielplan/38226/der-zauberer-von-oz"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-lc4788551",
-   "q": "q-localcities",
-   "name": "Die Zauberorgel",
-   "von": "2026-12-21",
-   "bis": "2027-01-24",
-   "ort": "Theater am Hechtplatz, 8001 Zürich",
-   "veranstalter": "",
-   "time": "15.30",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4788551",
-   "w": "https://theaterhechtplatz.ch/produktionen/zauberorgel/"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-lc4934563",
-   "q": "q-localcities",
-   "name": "Kerzenziehen an der Zürcher Weihnachtsallee",
-   "von": "2026-12-21",
-   "bis": "2026-12-23",
-   "ort": "8004 Zürich",
-   "veranstalter": "",
-   "time": "16.00 - 22.00",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4934563",
-   "w": "https://www.weihnachtsallee.ch/"
-  },
-  {
-   "gemeinden": [
-    "bb"
-   ],
-   "id": "bb-7816591",
-   "name": "Kinderballett - Pre-Ballet für 4- bis 5-Jährige mit Mami - Weihnachtszauber",
-   "von": "2026-12-21",
-   "bis": "2026-12-21",
-   "ort": "Familienforum Bubikon-Wolfhausen",
-   "veranstalter": "Gabriela Glaus",
-   "time": "15.20 - 16.00",
-   "age": {
-    "min": 4,
-    "max": 5,
-    "label": "4 bis 5 Jahre"
-   },
-   "url": "https://www.bubikon.ch/_rte/anlass/7816591",
-   "w": "http://www.gabrielaglaus.com/kinderballett-bubikon-wolfhausen"
-  },
-  {
-   "gemeinden": [
-    "bb"
-   ],
-   "id": "bb-7817578",
-   "name": "Kreatives Kindertanzen 4- bis 5-Jährige - Weihnachtszauber",
-   "von": "2026-12-21",
-   "bis": "2026-12-21",
-   "ort": "Familienforum Bubikon-Wolfhausen",
-   "veranstalter": "Gabriela Glaus - Musik, Singen & Kindertanzen Bubikon-Wolfhausen",
-   "time": "14.00 - 14.40",
-   "age": {
-    "min": 4,
-    "max": 5,
-    "label": "4 bis 5 Jahre"
-   },
-   "url": "https://www.bubikon.ch/_rte/anlass/7817578",
-   "w": "https://www.gabrielaglaus.com/familienforum-bubikon-wolfhausen"
-  },
-  {
-   "gemeinden": [
-    "du"
-   ],
-   "id": "du-lc4879115",
-   "q": "q-localcities",
-   "name": "Meiers Weihnachtszauber",
-   "von": "2026-12-21",
-   "bis": "2026-12-24",
-   "ort": "Garten-Center Meier, 8635 Dürnten",
-   "veranstalter": "",
-   "time": "09.00 - 17.00",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/duernten/329/4879115",
-   "w": "https://www.gartencenter-meier.ch/event/1062/meiers-weihnachtszauber"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-lc4923979",
-   "q": "q-localcities",
-   "name": "Musikalischer Adventskalender",
-   "von": "2026-12-21",
-   "bis": "2026-12-23",
-   "ort": "Eingangsfoyer, 8001 Zürich",
-   "veranstalter": "",
-   "time": "17.30 - 17.45",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4923979",
-   "w": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-lc4925391",
-   "q": "q-localcities",
-   "name": "Polarzauber",
-   "von": "2026-12-21",
-   "bis": "2026-12-24",
-   "ort": "Hauptbahnhof Zürich, 8001 Zürich",
-   "veranstalter": "",
-   "time": "",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4925391",
-   "w": "https://polarzauber.ch/de/"
-  },
-  {
-   "gemeinden": [
-    "langnauamalbis"
-   ],
-   "id": "langnauamalbis-7859710",
-   "name": "Popcorn Kino",
-   "von": "2026-12-21",
-   "bis": "2026-12-21",
-   "ort": "Bibliothek",
-   "veranstalter": "Bibliothek",
-   "time": "17.00 - 18.30",
-   "age": {
-    "min": 6,
-    "max": 12,
-    "label": "ab 6 Jahren"
-   },
-   "url": "https://www.langnauamalbis.ch/_rte/anlass/7859710"
-  },
-  {
-   "gemeinden": [
-    "dachsen"
-   ],
-   "id": "dachsen-gtwFicXA--202612211300",
-   "q": "q-weinland",
-   "name": "Rentier- Adventsweg",
-   "von": "2026-12-21",
-   "bis": "2026-12-21",
-   "ort": "Dachsen, Mühlenbachhof",
-   "veranstalter": "",
-   "time": "13.00 - 22.00",
-   "age": null,
-   "url": "https://www.zuercher-weinland.ch/veranstaltung/wFicXA--202612211300/"
-  },
-  {
-   "gemeinden": [
-    "buelach"
-   ],
-   "id": "buelach-7919890",
-   "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
-   "von": "2026-12-21",
-   "bis": "2026-12-21",
-   "ort": "",
-   "veranstalter": "CityQuest-Games",
-   "time": "23.59",
-   "age": {
-    "min": 4,
-    "max": 10,
-    "label": "4 bis 10 Jahre"
-   },
-   "url": "https://www.buelach.ch/_rte/anlass/7919890",
-   "w": "https://eventfrog.ch/de/p/freizeit-ausfluege/gruppen-spiele/rettet-zauberschueler-elian-das-magische-kinder-abenteuer-buelach-7539134260537515161.html"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-2026-12-rosenbingo-1",
-   "name": "Rosenbingo in der Dorflinde",
-   "von": "2026-12-21",
-   "bis": "2026-12-21",
-   "ort": "Gesundheitszentrum für das Alter Dorflinde",
-   "veranstalter": "",
-   "time": "14.30 - 15.30",
-   "age": null,
-   "url": "https://www.stadt-zuerich.ch/gesundheitszentren/de/ueber-uns/veranstaltungen/quartier/dorflinde/2026-12-rosenbingo.html?calentry=1"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-lc4643669",
-   "q": "q-localcities",
-   "name": "The Singing Christmas Tree und «Wiehnachtsmärt»",
-   "von": "2026-12-21",
-   "bis": "2026-12-23",
-   "ort": "8001 Zürich",
-   "veranstalter": "",
-   "time": "16.00 - 21.00",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4643669",
-   "w": "https://singingchristmastree.ch/"
-  },
-  {
-   "gemeinden": [
-    "urdorf"
-   ],
-   "id": "urdorf-lc4825023",
-   "q": "q-localcities",
-   "name": "Urdorfer Adventsfenster 2026",
-   "von": "2026-12-21",
-   "bis": "2027-01-06",
-   "ort": "Gem&auml;ss &Uuml;bersichtsplan auf dem Flyer, 8902 Urdorf",
-   "veranstalter": "",
-   "time": "18.00",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/urdorf/617/4825023",
-   "w": "http://www.urdorf.ch"
-  },
-  {
-   "gemeinden": [
-    "r"
-   ],
-   "id": "r-/2026-12-21Waldhof Gu",
-   "q": "q-guldenen",
-   "name": "Waldhof Guldenen",
-   "von": "2026-12-21",
-   "bis": "2026-12-21",
-   "ort": "Waldhof Guldenen, Hinter Guldenen 3, Forch",
-   "veranstalter": "Waldhof Guldenen",
-   "time": "",
-   "age": null,
-   "url": "https://www.waldhofguldenen.ch/"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-lc4893671",
-   "q": "q-localcities",
-   "name": "Weihnachten & Krippen - Winterlicht im Glas",
-   "von": "2026-12-21",
-   "bis": "2026-12-21",
-   "ort": "Landesmuseum Zürich, 8001 Zürich",
-   "veranstalter": "",
-   "time": "10.30 - 12.30",
-   "age": {
-    "min": 5,
-    "max": 12,
-    "label": "ab 5 Jahren"
-   },
-   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4893671",
-   "w": "https://www.landesmuseum.ch"
-  },
-  {
-   "gemeinden": [
-    "winterthur"
-   ],
-   "id": "winterthur-lc4851809",
-   "q": "q-localcities",
-   "name": "Weihnachtsmarkt Winterthur 2026",
-   "von": "2026-12-21",
-   "bis": "2026-12-23",
-   "ort": "8400 Winterthur",
-   "veranstalter": "",
-   "time": "11.00 - 20.00",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/winterthur/585/4851809",
-   "w": "https://www.weihnachtinwinterthur.ch"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-lc4928353",
-   "q": "q-localcities",
-   "name": "Weihnachtsmenü im Zunfthaus zur Zimmerleuten",
-   "von": "2026-12-21",
-   "bis": "2026-12-26",
-   "ort": "Zunfthaus zur Zimmerleuten, 8001 Zürich",
-   "veranstalter": "",
-   "time": "11.30 - 14.00",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4928353",
-   "w": "https://zunfthaus-zimmerleuten.ch/weihnachten/"
-  },
-  {
-   "gemeinden": [
-    "pfungen"
-   ],
-   "id": "pfungen-fa380876",
-   "q": "q-kath",
-   "name": "Weihnachtsspiel-Generalprobe",
-   "von": "2026-12-21",
-   "bis": "2026-12-21",
-   "ort": "Pfarrhaus Dorfstrasse 4",
-   "veranstalter": "Kath. Pfarrei St. Pirminius",
-   "time": "10.00",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/pfungen/agenda/20261221-weihnachtsspiel-generalprobe-380876/"
-  },
-  {
-   "gemeinden": [
-    "dietikon"
-   ],
-   "id": "dietikon-lc4910105",
-   "q": "q-localcities",
-   "name": "Winter Dance Days für Kinder (6–12 Jahre)",
-   "von": "2026-12-21",
-   "bis": "2026-12-23",
-   "ort": "the ground Tanzschule, 8953 Dietikon",
-   "veranstalter": "",
-   "time": "09.30 - 16.00",
-   "age": {
-    "min": 6,
-    "max": 12,
-    "label": "6 bis 12 Jahre"
-   },
-   "url": "https://www.localcities.ch/de/veranstaltungen/dietikon/629/4910105",
-   "w": "https://www.thegrounddance.ch/feriencamps"
-  },
-  {
-   "gemeinden": [
-    "winterthur"
-   ],
-   "id": "winterthur-lc4604289",
-   "q": "q-localcities",
-   "name": "Winterthurer Wintermarkt",
-   "von": "2026-12-21",
-   "bis": "2026-12-23",
-   "ort": "Winterthurer Wintermarkt, 8400 Winterthur",
-   "veranstalter": "",
-   "time": "16.00 - 22.00",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/winterthur/585/4604289",
-   "w": "https://www.winterthurerwintermarkt.ch/"
-  },
-  {
-   "gemeinden": [
-    "dachsen"
-   ],
-   "id": "dachsen-gti4YED2--202612211200",
-   "q": "q-weinland",
-   "name": "Winterzauber",
-   "von": "2026-12-21",
-   "bis": "2026-12-21",
-   "ort": "Dachsen, Schloss Laufen am Rheinfall",
-   "veranstalter": "",
-   "time": "12.00 - 18.00",
-   "age": null,
-   "url": "https://www.zuercher-weinland.ch/veranstaltung/i4YED2--202612211200/"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-lc4928221",
-   "q": "q-localcities",
-   "name": "Zürcher Weihnachtsallee",
-   "von": "2026-12-21",
-   "bis": "2026-12-23",
-   "ort": "8004 Zürich",
-   "veranstalter": "",
-   "time": "11.00 - 22.00",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4928221",
-   "w": "https://www.weihnachtsallee.ch/"
-  },
-  {
-   "gemeinden": [
     "zuerich"
    ],
    "id": "zuerich-fa380904",
@@ -1872,6 +1382,22 @@
   },
   {
    "gemeinden": [
+    "zuerich"
+   ],
+   "id": "zuerich-lc4764069",
+   "q": "q-localcities",
+   "name": "Circus Conelli 2026 - Das Original",
+   "von": "2026-12-22",
+   "bis": "2026-12-31",
+   "ort": "Restaurant Bauschänzli, 8001 Zürich",
+   "veranstalter": "",
+   "time": "14.00",
+   "age": null,
+   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4764069",
+   "w": "https://www.ticketcorner.ch/artist/circus-conelli/?affiliate=GUI&utm_source=GUI&utm_medium=dp&utm_campaign=guidle"
+  },
+  {
+   "gemeinden": [
     "winterthur"
    ],
    "id": "winterthur-kt33483-0",
@@ -1883,6 +1409,22 @@
    "time": "14.00 - 16.30",
    "age": null,
    "url": "https://www.kinderthur.ch/events/das-roesslitram-im-advent-3/"
+  },
+  {
+   "gemeinden": [
+    "zuerich"
+   ],
+   "id": "zuerich-lc4700737",
+   "q": "q-localcities",
+   "name": "Der Geist der Weihnacht",
+   "von": "2026-12-22",
+   "bis": "2026-12-27",
+   "ort": "Theater 11, 8050 Zürich",
+   "veranstalter": "",
+   "time": "19.30",
+   "age": null,
+   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4700737",
+   "w": "https://www.ticketcorner.ch/artist/der-geist-der-weihnacht-das-musical/?affiliate=FBM&referer_info=fbm_guidle"
   },
   {
    "gemeinden": [
@@ -1902,13 +1444,29 @@
   },
   {
    "gemeinden": [
+    "zuerich"
+   ],
+   "id": "zuerich-lc4788551",
+   "q": "q-localcities",
+   "name": "Die Zauberorgel",
+   "von": "2026-12-22",
+   "bis": "2027-01-24",
+   "ort": "Theater am Hechtplatz, 8001 Zürich",
+   "veranstalter": "",
+   "time": "15.30",
+   "age": null,
+   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4788551",
+   "w": "https://theaterhechtplatz.ch/produktionen/zauberorgel/"
+  },
+  {
+   "gemeinden": [
     "kilchberg"
    ],
    "id": "kilchberg-lc4618663",
    "q": "q-localcities",
    "name": "Familie Mann-Zimmer",
    "von": "2026-12-22",
-   "bis": "2027-01-02",
+   "bis": "2027-01-03",
    "ort": "Conrad Ferdinand Meyer-Haus, 8802 Kilchberg ZH",
    "veranstalter": "",
    "time": "14.00 - 17.00",
@@ -1939,18 +1497,67 @@
   },
   {
    "gemeinden": [
-    "v"
+    "zuerich"
    ],
-   "id": "v-fa399346",
-   "q": "q-kath",
-   "name": "Hauptprobe Krippenspiel",
+   "id": "zuerich-lc4934563",
+   "q": "q-localcities",
+   "name": "Kerzenziehen an der Zürcher Weihnachtsallee",
    "von": "2026-12-22",
-   "bis": "2026-12-22",
-   "ort": "Feldhofstrasse 25",
-   "veranstalter": "Kath. Pfarrei Bruder Klaus",
-   "time": "09.30",
+   "bis": "2026-12-23",
+   "ort": "8004 Zürich",
+   "veranstalter": "",
+   "time": "16.00 - 22.00",
    "age": null,
-   "url": "https://www.forum-magazin.ch/volketswil/agenda/20261222-hauptprobe-krippenspiel-399346/"
+   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4934563",
+   "w": "https://www.weihnachtsallee.ch/"
+  },
+  {
+   "gemeinden": [
+    "du"
+   ],
+   "id": "du-lc4879115",
+   "q": "q-localcities",
+   "name": "Meiers Weihnachtszauber",
+   "von": "2026-12-22",
+   "bis": "2026-12-24",
+   "ort": "Garten-Center Meier, 8635 Dürnten",
+   "veranstalter": "",
+   "time": "09.00 - 17.00",
+   "age": null,
+   "url": "https://www.localcities.ch/de/veranstaltungen/duernten/329/4879115",
+   "w": "https://www.gartencenter-meier.ch/event/1062/meiers-weihnachtszauber"
+  },
+  {
+   "gemeinden": [
+    "zuerich"
+   ],
+   "id": "zuerich-lc4923979",
+   "q": "q-localcities",
+   "name": "Musikalischer Adventskalender",
+   "von": "2026-12-22",
+   "bis": "2026-12-23",
+   "ort": "Eingangsfoyer, 8001 Zürich",
+   "veranstalter": "",
+   "time": "17.30 - 17.45",
+   "age": null,
+   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4923979",
+   "w": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
+  },
+  {
+   "gemeinden": [
+    "zuerich"
+   ],
+   "id": "zuerich-lc4925391",
+   "q": "q-localcities",
+   "name": "Polarzauber",
+   "von": "2026-12-22",
+   "bis": "2026-12-24",
+   "ort": "Hauptbahnhof Zürich, 8001 Zürich",
+   "veranstalter": "",
+   "time": "",
+   "age": null,
+   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4925391",
+   "w": "https://polarzauber.ch/de/"
   },
   {
    "gemeinden": [
@@ -1975,7 +1582,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2026-12-22",
    "bis": "2026-12-22",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -1985,6 +1592,106 @@
    },
    "url": "https://www.buelach.ch/_rte/anlass/7919893",
    "w": "https://eventfrog.ch/de/p/freizeit-ausfluege/gruppen-spiele/rettet-zauberschueler-elian-das-magische-kinder-abenteuer-buelach-7539134260600429873.html"
+  },
+  {
+   "gemeinden": [
+    "zuerich"
+   ],
+   "id": "zuerich-lc4643669",
+   "q": "q-localcities",
+   "name": "The Singing Christmas Tree und «Wiehnachtsmärt»",
+   "von": "2026-12-22",
+   "bis": "2026-12-23",
+   "ort": "8001 Zürich",
+   "veranstalter": "",
+   "time": "16.00 - 21.00",
+   "age": null,
+   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4643669",
+   "w": "https://singingchristmastree.ch/"
+  },
+  {
+   "gemeinden": [
+    "urdorf"
+   ],
+   "id": "urdorf-lc4825023",
+   "q": "q-localcities",
+   "name": "Urdorfer Adventsfenster 2026",
+   "von": "2026-12-22",
+   "bis": "2027-01-06",
+   "ort": "Gem&auml;ss &Uuml;bersichtsplan auf dem Flyer, 8902 Urdorf",
+   "veranstalter": "",
+   "time": "18.00",
+   "age": null,
+   "url": "https://www.localcities.ch/de/veranstaltungen/urdorf/617/4825023",
+   "w": "http://www.urdorf.ch"
+  },
+  {
+   "gemeinden": [
+    "winterthur"
+   ],
+   "id": "winterthur-lc4851809",
+   "q": "q-localcities",
+   "name": "Weihnachtsmarkt Winterthur 2026",
+   "von": "2026-12-22",
+   "bis": "2026-12-23",
+   "ort": "8400 Winterthur",
+   "veranstalter": "",
+   "time": "11.00 - 20.00",
+   "age": null,
+   "url": "https://www.localcities.ch/de/veranstaltungen/winterthur/585/4851809",
+   "w": "https://www.weihnachtinwinterthur.ch"
+  },
+  {
+   "gemeinden": [
+    "zuerich"
+   ],
+   "id": "zuerich-lc4928353",
+   "q": "q-localcities",
+   "name": "Weihnachtsmenü im Zunfthaus zur Zimmerleuten",
+   "von": "2026-12-22",
+   "bis": "2026-12-26",
+   "ort": "Zunfthaus zur Zimmerleuten, 8001 Zürich",
+   "veranstalter": "",
+   "time": "11.30 - 14.00",
+   "age": null,
+   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4928353",
+   "w": "https://zunfthaus-zimmerleuten.ch/weihnachten/"
+  },
+  {
+   "gemeinden": [
+    "dietikon"
+   ],
+   "id": "dietikon-lc4910105",
+   "q": "q-localcities",
+   "name": "Winter Dance Days für Kinder (6–12 Jahre)",
+   "von": "2026-12-22",
+   "bis": "2026-12-23",
+   "ort": "the ground Tanzschule, 8953 Dietikon",
+   "veranstalter": "",
+   "time": "09.30 - 16.00",
+   "age": {
+    "min": 6,
+    "max": 12,
+    "label": "6 bis 12 Jahre"
+   },
+   "url": "https://www.localcities.ch/de/veranstaltungen/dietikon/629/4910105",
+   "w": "https://www.thegrounddance.ch/feriencamps"
+  },
+  {
+   "gemeinden": [
+    "winterthur"
+   ],
+   "id": "winterthur-lc4604289",
+   "q": "q-localcities",
+   "name": "Winterthurer Wintermarkt",
+   "von": "2026-12-22",
+   "bis": "2026-12-23",
+   "ort": "Winterthurer Wintermarkt, 8400 Winterthur",
+   "veranstalter": "",
+   "time": "16.00 - 22.00",
+   "age": null,
+   "url": "https://www.localcities.ch/de/veranstaltungen/winterthur/585/4604289",
+   "w": "https://www.winterthurerwintermarkt.ch/"
   },
   {
    "gemeinden": [
@@ -2000,6 +1707,22 @@
    "time": "12.00 - 18.00",
    "age": null,
    "url": "https://www.zuercher-weinland.ch/veranstaltung/i4YED2--202612221200/"
+  },
+  {
+   "gemeinden": [
+    "zuerich"
+   ],
+   "id": "zuerich-lc4928221",
+   "q": "q-localcities",
+   "name": "Zürcher Weihnachtsallee",
+   "von": "2026-12-22",
+   "bis": "2026-12-23",
+   "ort": "8004 Zürich",
+   "veranstalter": "",
+   "time": "11.00 - 22.00",
+   "age": null,
+   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4928221",
+   "w": "https://www.weihnachtsallee.ch/"
   },
   {
    "gemeinden": [
@@ -2224,7 +1947,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2026-12-23",
    "bis": "2026-12-23",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -3526,7 +3249,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2026-12-24",
    "bis": "2026-12-24",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -3600,6 +3323,25 @@
    "time": "16.30",
    "age": null,
    "url": "https://www.forum-magazin.ch/zuerich-wipkingen/agenda/20261224-weihnachts-krippenspiel-403001/"
+  },
+  {
+   "gemeinden": [
+    "stammheim"
+   ],
+   "id": "stammheim-7928353",
+   "name": "Weihnachtsfeier für Familien",
+   "von": "2026-12-24",
+   "bis": "2026-12-24",
+   "ort": "Ref. Kirche Unterstammheim",
+   "veranstalter": "Ref. Kirche Stammheim",
+   "time": "17.00 - 18.00",
+   "age": {
+    "min": 0,
+    "max": 12,
+    "label": "Familien, alle Alter"
+   },
+   "url": "https://www.stammheim.ch/_rte/anlass/7928353",
+   "w": "https://www.kirche-stammheim.ch/angebote/gottesdienste/"
   },
   {
    "gemeinden": [
@@ -3973,7 +3715,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2026-12-25",
    "bis": "2026-12-25",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -4215,20 +3957,6 @@
   },
   {
    "gemeinden": [
-    "rickenbach"
-   ],
-   "id": "rickenbach-1494-2026-12-26",
-   "name": "Pfadi Orion",
-   "von": "2026-12-26",
-   "bis": "2026-12-26",
-   "ort": "",
-   "veranstalter": "",
-   "time": "",
-   "age": null,
-   "url": "https://www.rickenbach-zh.ch/de/veranstaltungen/detail/detail.php?i=1494"
-  },
-  {
-   "gemeinden": [
     "wiesendangen"
    ],
    "id": "wiesendangen-7406515",
@@ -4265,7 +3993,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2026-12-26",
    "bis": "2026-12-26",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -4395,6 +4123,22 @@
    "time": "09.00 - 17.30",
    "age": null,
    "url": "https://www.stadt-zuerich.ch/de/aktuell/veranstaltungen/umwelt-und-energie/gruenagenda/vernetzte-natur-lebenswerte-stadt.html?calentry=298"
+  },
+  {
+   "gemeinden": [
+    "zuerich"
+   ],
+   "id": "zuerich-lc4769175",
+   "q": "q-localcities",
+   "name": "Der Zauberer von Oz",
+   "von": "2026-12-27",
+   "bis": "2027-01-16",
+   "ort": "Schauspielhaus Pfauen, 8001 Zürich",
+   "veranstalter": "",
+   "time": "18.00",
+   "age": null,
+   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4769175",
+   "w": "https://www.schauspielhaus.ch/de/spielplan/38226/der-zauberer-von-oz"
   },
   {
    "gemeinden": [
@@ -4567,7 +4311,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2026-12-27",
    "bis": "2026-12-27",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -4765,7 +4509,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2026-12-28",
    "bis": "2026-12-28",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -4907,7 +4651,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2026-12-29",
    "bis": "2026-12-29",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -5102,7 +4846,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2026-12-30",
    "bis": "2026-12-30",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -5301,7 +5045,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2026-12-31",
    "bis": "2026-12-31",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -5592,7 +5336,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-01-01",
    "bis": "2027-01-01",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -5809,20 +5553,6 @@
   },
   {
    "gemeinden": [
-    "rickenbach"
-   ],
-   "id": "rickenbach-1495-2027-01-02",
-   "name": "Pfadi Orion",
-   "von": "2027-01-02",
-   "bis": "2027-01-02",
-   "ort": "",
-   "veranstalter": "",
-   "time": "",
-   "age": null,
-   "url": "https://www.rickenbach-zh.ch/de/veranstaltungen/detail/detail.php?i=1495"
-  },
-  {
-   "gemeinden": [
     "wiesendangen"
    ],
    "id": "wiesendangen-7406518",
@@ -5859,7 +5589,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-01-02",
    "bis": "2027-01-02",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -6161,7 +5891,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-01-03",
    "bis": "2027-01-03",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -6532,7 +6262,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-01-04",
    "bis": "2027-01-04",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -6753,6 +6483,24 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7930201",
+   "name": "Familiencafé",
+   "von": "2027-01-05",
+   "bis": "2027-01-05",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "15.00 - 16.30",
+   "age": {
+    "min": 0,
+    "max": 12,
+    "label": "Familien, alle Alter"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7930201"
+  },
+  {
+   "gemeinden": [
     "winterthur"
    ],
    "id": "winterthur-kt33032-0",
@@ -6815,13 +6563,31 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7927960",
+   "name": "Purzelbaum",
+   "von": "2027-01-05",
+   "bis": "2027-01-05",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "14.00 - 15.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7927960"
+  },
+  {
+   "gemeinden": [
     "buelach"
    ],
    "id": "buelach-7919944",
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-01-05",
    "bis": "2027-01-05",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -7376,7 +7142,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-01-06",
    "bis": "2027-01-06",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -7868,6 +7634,24 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7928260",
+   "name": "Purzelbaum",
+   "von": "2027-01-07",
+   "bis": "2027-01-07",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "9.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7928260"
+  },
+  {
+   "gemeinden": [
     "zuerich"
    ],
    "id": "zuerich-quartier-insel-baeckeranlage-9",
@@ -7888,7 +7672,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-01-07",
    "bis": "2027-01-07",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -8359,7 +8143,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-01-08",
    "bis": "2027-01-08",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -8852,7 +8636,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-01-09",
    "bis": "2027-01-09",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -9516,7 +9300,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-01-10",
    "bis": "2027-01-10",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -9796,6 +9580,21 @@
   },
   {
    "gemeinden": [
+    "h"
+   ],
+   "id": "h-7928170",
+   "name": "Kamishibai",
+   "von": "2027-01-11",
+   "bis": "2027-01-11",
+   "ort": "Gemeindebibliothek",
+   "veranstalter": "Gemeindebibliothek Fehraltorf",
+   "time": "14.30 - 15.00",
+   "age": null,
+   "url": "https://www.fehraltorf.ch/_rte/anlass/7928170",
+   "w": "https://www.bibliotheken-zh.ch/Fehraltorf/"
+  },
+  {
+   "gemeinden": [
     "oberrieden"
    ],
    "id": "oberrieden-7140-2027-01-11",
@@ -9839,7 +9638,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-01-11",
    "bis": "2027-01-11",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -10142,13 +9941,31 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7927981",
+   "name": "Purzelbaum",
+   "von": "2027-01-12",
+   "bis": "2027-01-12",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "14.00 - 15.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7927981"
+  },
+  {
+   "gemeinden": [
     "buelach"
    ],
    "id": "buelach-7919971",
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-01-12",
    "bis": "2027-01-12",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -10267,6 +10084,24 @@
    },
    "url": "https://www.urdorf.ch/_rte/anlass/7714891",
    "w": "https://www.bibliotheken-zh.ch/Urdorf/"
+  },
+  {
+   "gemeinden": [
+    "pfaeffikon"
+   ],
+   "id": "pfaeffikon-10008482",
+   "name": "Buchstart – Erzählen, Hören und Entdecken",
+   "von": "2027-01-13",
+   "bis": "2027-01-13",
+   "ort": "Gemeindebibliothek",
+   "veranstalter": "",
+   "time": "09.00 - 09.30",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.pfaeffikon.ch/event/buchstart-erzaehlen-hoeren-und-entdecken-2/2027-01-13/"
   },
   {
    "gemeinden": [
@@ -10665,7 +10500,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-01-13",
    "bis": "2027-01-13",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -11026,6 +10861,24 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7928263",
+   "name": "Purzelbaum",
+   "von": "2027-01-14",
+   "bis": "2027-01-14",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "9.00 - 10.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7928263"
+  },
+  {
+   "gemeinden": [
     "buchamirchel"
    ],
    "id": "buchamirchel-7593175",
@@ -11065,7 +10918,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-01-14",
    "bis": "2027-01-14",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -11359,7 +11212,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-01-15",
    "bis": "2027-01-15",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -11827,7 +11680,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-01-16",
    "bis": "2027-01-16",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -12386,7 +12239,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-01-17",
    "bis": "2027-01-17",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -12730,7 +12583,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-01-18",
    "bis": "2027-01-18",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -12949,13 +12802,31 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7927984",
+   "name": "Purzelbaum",
+   "von": "2027-01-19",
+   "bis": "2027-01-19",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "14.00 - 15.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7927984"
+  },
+  {
+   "gemeinden": [
     "buelach"
    ],
    "id": "buelach-7920001",
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-01-19",
    "bis": "2027-01-19",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -13274,6 +13145,24 @@
   },
   {
    "gemeinden": [
+    "pfaeffikon"
+   ],
+   "id": "pfaeffikon-10008475",
+   "name": "Gschichteziit i de Bibliothek",
+   "von": "2027-01-20",
+   "bis": "2027-01-20",
+   "ort": "Gemeindebibliothek",
+   "veranstalter": "",
+   "time": "15.30 - 16.00",
+   "age": {
+    "min": 2,
+    "max": 6,
+    "label": "Kleinkinder und Kindergarten"
+   },
+   "url": "https://www.pfaeffikon.ch/event/gschichteziit-i-de-bibliothek-2/2027-01-20/"
+  },
+  {
+   "gemeinden": [
     "e"
    ],
    "id": "e-7879990",
@@ -13527,7 +13416,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-01-20",
    "bis": "2027-01-20",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -13742,7 +13631,7 @@
    "bis": "2027-01-21",
    "ort": "Mehrzweckraum Hofwis",
    "veranstalter": "Frühe Förderung Elsau",
-   "time": "14.00 - 15.00",
+   "time": "13.30 - 15.00",
    "age": null,
    "url": "https://www.elsau.ch/_rte/anlass/7785907"
   },
@@ -14050,6 +13939,24 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7928266",
+   "name": "Purzelbaum",
+   "von": "2027-01-21",
+   "bis": "2027-01-21",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "9.00 - 10.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7928266"
+  },
+  {
+   "gemeinden": [
     "zuerich"
    ],
    "id": "zuerich-quartier-insel-baeckeranlage-11",
@@ -14070,7 +13977,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-01-21",
    "bis": "2027-01-21",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -14319,7 +14226,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-01-22",
    "bis": "2027-01-22",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -14863,7 +14770,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-01-23",
    "bis": "2027-01-23",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -15235,6 +15142,25 @@
   },
   {
    "gemeinden": [
+    "u"
+   ],
+   "id": "u-7928734",
+   "name": "Märchenhafte Sonntage",
+   "von": "2027-01-24",
+   "bis": "2027-01-24",
+   "ort": "Villa Grunholzer",
+   "veranstalter": "Villa Grunholzer",
+   "time": "11.00 - 12.00",
+   "age": {
+    "min": 5,
+    "max": 12,
+    "label": "ab 5 Jahren"
+   },
+   "url": "https://www.uster.ch/_rte/anlass/7928734",
+   "w": "https://www.villagrunholzer.ch"
+  },
+  {
+   "gemeinden": [
     "zuerich"
    ],
    "id": "zuerich-zm27540",
@@ -15275,7 +15201,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-01-24",
    "bis": "2027-01-24",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -15538,7 +15464,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-01-25",
    "bis": "2027-01-25",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -15684,13 +15610,31 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7927996",
+   "name": "Purzelbaum",
+   "von": "2027-01-26",
+   "bis": "2027-01-26",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "14.00 - 15.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7927996"
+  },
+  {
+   "gemeinden": [
     "buelach"
    ],
    "id": "buelach-7920022",
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-01-26",
    "bis": "2027-01-26",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -16126,7 +16070,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-01-27",
    "bis": "2027-01-27",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -16407,6 +16351,24 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7928269",
+   "name": "Purzelbaum",
+   "von": "2027-01-28",
+   "bis": "2027-01-28",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "9.00 - 10.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7928269"
+  },
+  {
+   "gemeinden": [
     "zuerich"
    ],
    "id": "zuerich-quartier-insel-baeckeranlage-12",
@@ -16427,7 +16389,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-01-28",
    "bis": "2027-01-28",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -16877,7 +16839,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-01-29",
    "bis": "2027-01-29",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -17159,6 +17121,24 @@
   },
   {
    "gemeinden": [
+    "pfaeffikon"
+   ],
+   "id": "pfaeffikon-61724",
+   "name": "Handlettering-Workshop in der Bibliothek Pfäffikon",
+   "von": "2027-01-30",
+   "bis": "2027-01-30",
+   "ort": "Gemeindebibliothek",
+   "veranstalter": "",
+   "time": "11.00 - 12.00",
+   "age": {
+    "min": 10,
+    "max": 12,
+    "label": "ab 10 Jahren"
+   },
+   "url": "https://www.pfaeffikon.ch/event/handlettering-workshop-in-der-bibliothek-pfaeffikon/"
+  },
+  {
+   "gemeinden": [
     "buchamirchel"
    ],
    "id": "buchamirchel-7677730",
@@ -17303,7 +17283,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-01-30",
    "bis": "2027-01-30",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -17397,7 +17377,7 @@
    ],
    "id": "zuerich-fa416751",
    "q": "q-kath",
-   "name": "Familiengottesdienst zu Maria Lichtmess",
+   "name": "Familiengottesdienst zu Maria Lichtmess und Familienchor",
    "von": "2027-01-31",
    "bis": "2027-01-31",
    "ort": "Guthirtstrasse 3-7",
@@ -17408,7 +17388,7 @@
     "max": 12,
     "label": "Familien, alle Alter"
    },
-   "url": "https://www.forum-magazin.ch/zuerich-wipkingen/agenda/20270131-familiengottesdienst-zu-maria-lichtmess-416751/"
+   "url": "https://www.forum-magazin.ch/zuerich-wipkingen/agenda/20270131-familiengottesdienst-zu-maria-lichtmess-und-familienchor-416751/"
   },
   {
    "gemeinden": [
@@ -17709,7 +17689,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-01-31",
    "bis": "2027-01-31",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -17986,7 +17966,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-02-01",
    "bis": "2027-02-01",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -18157,6 +18137,24 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7930204",
+   "name": "Familiencafé",
+   "von": "2027-02-02",
+   "bis": "2027-02-02",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "15.00 - 16.30",
+   "age": {
+    "min": 0,
+    "max": 12,
+    "label": "Familien, alle Alter"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7930204"
+  },
+  {
+   "gemeinden": [
     "winterthur"
    ],
    "id": "winterthur-kt33033-0",
@@ -18196,7 +18194,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-02-02",
    "bis": "2027-02-02",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -18650,7 +18648,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-02-03",
    "bis": "2027-02-03",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -19071,7 +19069,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-02-04",
    "bis": "2027-02-04",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -19442,7 +19440,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-02-05",
    "bis": "2027-02-05",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -19610,25 +19608,6 @@
   },
   {
    "gemeinden": [
-    "wiesendangen"
-   ],
-   "id": "wiesendangen-fa398720",
-   "q": "q-kath",
-   "name": "Chilekafi nach dem Familiengottesdienst",
-   "von": "2027-02-06",
-   "bis": "2027-02-06",
-   "ort": "St. Josef Sulz",
-   "veranstalter": "Kath. Pfarrei St. Stefan",
-   "time": "19.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.forum-magazin.ch/wiesendangen/agenda/20270206-chilekafi-nach-dem-familiengottesdienst-398720/"
-  },
-  {
-   "gemeinden": [
     "henggart"
    ],
    "id": "henggart-7805041",
@@ -19650,7 +19629,7 @@
    "name": "Eltern-Kind-Feier",
    "von": "2027-02-06",
    "bis": "2027-02-06",
-   "ort": "Kath. Kirche St. Mauritius",
+   "ort": "Kath. Pfarrei St. Mauritius",
    "veranstalter": "Kath. Pfarrei St. Mauritius",
    "time": "10.00",
    "age": {
@@ -19961,7 +19940,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-02-06",
    "bis": "2027-02-06",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -20371,7 +20350,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-02-07",
    "bis": "2027-02-07",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -20555,7 +20534,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-02-08",
    "bis": "2027-02-08",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -20745,7 +20724,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-02-09",
    "bis": "2027-02-09",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -20875,6 +20854,24 @@
     "label": "Kleinkinder"
    },
    "url": "https://www.hombrechtikon.ch/leben/freizeit/veranstaltungskalender/veranstaltungen-details.html/296/event/7871/eventdate/11605"
+  },
+  {
+   "gemeinden": [
+    "pfaeffikon"
+   ],
+   "id": "pfaeffikon-10008483",
+   "name": "Buchstart – Erzählen, Hören und Entdecken",
+   "von": "2027-02-10",
+   "bis": "2027-02-10",
+   "ort": "Gemeindebibliothek",
+   "veranstalter": "",
+   "time": "09.00 - 09.30",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.pfaeffikon.ch/event/buchstart-erzaehlen-hoeren-und-entdecken-2/2027-02-10/"
   },
   {
    "gemeinden": [
@@ -21052,7 +21049,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-02-10",
    "bis": "2027-02-10",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -21333,7 +21330,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-02-11",
    "bis": "2027-02-11",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -21638,7 +21635,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-02-12",
    "bis": "2027-02-12",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -21958,7 +21955,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-02-13",
    "bis": "2027-02-13",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -22121,7 +22118,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-02-14",
    "bis": "2027-02-14",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -22331,7 +22328,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-02-15",
    "bis": "2027-02-15",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -22563,7 +22560,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-02-16",
    "bis": "2027-02-16",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -22761,6 +22758,24 @@
   },
   {
    "gemeinden": [
+    "pfaeffikon"
+   ],
+   "id": "pfaeffikon-10008476",
+   "name": "Gschichteziit i de Bibliothek",
+   "von": "2027-02-17",
+   "bis": "2027-02-17",
+   "ort": "Gemeindebibliothek",
+   "veranstalter": "",
+   "time": "15.30 - 16.00",
+   "age": {
+    "min": 2,
+    "max": 6,
+    "label": "Kleinkinder und Kindergarten"
+   },
+   "url": "https://www.pfaeffikon.ch/event/gschichteziit-i-de-bibliothek-2/2027-02-17/"
+  },
+  {
+   "gemeinden": [
     "ruemlang"
    ],
    "id": "ruemlang-fa417295",
@@ -22913,7 +22928,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-02-17",
    "bis": "2027-02-17",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -23226,13 +23241,31 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7928272",
+   "name": "Purzelbaum",
+   "von": "2027-02-18",
+   "bis": "2027-02-18",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "9.00 - 10.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7928272"
+  },
+  {
+   "gemeinden": [
     "buelach"
    ],
    "id": "buelach-7920097",
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-02-18",
    "bis": "2027-02-18",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -23484,7 +23517,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-02-19",
    "bis": "2027-02-19",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -23652,7 +23685,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-02-20",
    "bis": "2027-02-20",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -23818,7 +23851,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-02-21",
    "bis": "2027-02-21",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -23950,7 +23983,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-02-22",
    "bis": "2027-02-22",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -24124,13 +24157,31 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7927999",
+   "name": "Purzelbaum",
+   "von": "2027-02-23",
+   "bis": "2027-02-23",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "14.00 - 15.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7927999"
+  },
+  {
+   "gemeinden": [
     "buelach"
    ],
    "id": "buelach-7920115",
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-02-23",
    "bis": "2027-02-23",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -24348,7 +24399,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-02-24",
    "bis": "2027-02-24",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -24593,7 +24644,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-02-25",
    "bis": "2027-02-25",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -24837,7 +24888,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-02-26",
    "bis": "2027-02-26",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -24978,7 +25029,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-02-27",
    "bis": "2027-02-27",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -25209,7 +25260,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-02-28",
    "bis": "2027-02-28",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -25252,6 +25303,25 @@
    "time": "12.15",
    "age": null,
    "url": "https://www.forum-magazin.ch/winterthur-neuwiesen/agenda/20270228-suppenzmittag-392155/"
+  },
+  {
+   "gemeinden": [
+    "u"
+   ],
+   "id": "u-7928824",
+   "name": "Von Narren, Weisen und Wundern",
+   "von": "2027-02-28",
+   "bis": "2027-02-28",
+   "ort": "Villa Grunholzer",
+   "veranstalter": "Villa Grunholzer",
+   "time": "16.00",
+   "age": {
+    "min": 8,
+    "max": 12,
+    "label": "ab 8 Jahren"
+   },
+   "url": "https://www.uster.ch/_rte/anlass/7928824",
+   "w": "https://www.villagrunholzer.ch"
   },
   {
    "gemeinden": [
@@ -25511,7 +25581,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-03-01",
    "bis": "2027-03-01",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -25685,6 +25755,24 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7930210",
+   "name": "Familiencafé",
+   "von": "2027-03-02",
+   "bis": "2027-03-02",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "15.00 - 16.30",
+   "age": {
+    "min": 0,
+    "max": 12,
+    "label": "Familien, alle Alter"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7930210"
+  },
+  {
+   "gemeinden": [
     "neftenbach"
    ],
    "id": "neftenbach-7552456",
@@ -25719,13 +25807,31 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7928062",
+   "name": "Purzelbaum",
+   "von": "2027-03-02",
+   "bis": "2027-03-02",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "14.00 - 15.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7928062"
+  },
+  {
+   "gemeinden": [
     "buelach"
    ],
    "id": "buelach-7920142",
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-03-02",
    "bis": "2027-03-02",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -26073,7 +26179,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-03-03",
    "bis": "2027-03-03",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -26355,6 +26461,24 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7928275",
+   "name": "Purzelbaum",
+   "von": "2027-03-04",
+   "bis": "2027-03-04",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "9.00 - 10.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7928275"
+  },
+  {
+   "gemeinden": [
     "zuerich"
    ],
    "id": "zuerich-quartier-insel-baeckeranlage-15",
@@ -26375,7 +26499,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-03-04",
    "bis": "2027-03-04",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -26535,7 +26659,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-03-05",
    "bis": "2027-03-05",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -26713,7 +26837,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-03-06",
    "bis": "2027-03-06",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -27050,7 +27174,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-03-07",
    "bis": "2027-03-07",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -27219,7 +27343,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-03-08",
    "bis": "2027-03-08",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -27405,13 +27529,31 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7928068",
+   "name": "Purzelbaum",
+   "von": "2027-03-09",
+   "bis": "2027-03-09",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "14.00 - 15.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7928068"
+  },
+  {
+   "gemeinden": [
     "buelach"
    ],
    "id": "buelach-7920163",
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-03-09",
    "bis": "2027-03-09",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -27922,7 +28064,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-03-10",
    "bis": "2027-03-10",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -28005,7 +28147,7 @@
    "bis": "2027-03-11",
    "ort": "Mehrzweckraum Hofwis",
    "veranstalter": "Frühe Förderung Elsau",
-   "time": "14.00 - 15.00",
+   "time": "13.30 - 15.00",
    "age": null,
    "url": "https://www.elsau.ch/_rte/anlass/7785910"
   },
@@ -28204,6 +28346,24 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7928278",
+   "name": "Purzelbaum",
+   "von": "2027-03-11",
+   "bis": "2027-03-11",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "9.00 - 10.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7928278"
+  },
+  {
+   "gemeinden": [
     "buchamirchel"
    ],
    "id": "buchamirchel-7593184",
@@ -28243,7 +28403,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-03-11",
    "bis": "2027-03-11",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -28503,7 +28663,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-03-12",
    "bis": "2027-03-12",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -28858,22 +29018,6 @@
   },
   {
    "gemeinden": [
-    "g"
-   ],
-   "id": "g-lc4903937",
-   "q": "q-localcities",
-   "name": "Ostermärt Greifensee und Internationale Ostereierausstellung im Schloss",
-   "von": "2027-03-13",
-   "bis": "2027-03-14",
-   "ort": "Historisches Städtli Greifensee, 8606 Greifensee",
-   "veranstalter": "",
-   "time": "10.00 - 18.00",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/greifensee/469/4903937",
-   "w": "https://www.ostermaert.ch"
-  },
-  {
-   "gemeinden": [
     "dielsdorf"
    ],
    "id": "dielsdorf-fa395033",
@@ -28915,7 +29059,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-03-13",
    "bis": "2027-03-13",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -29224,7 +29368,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-03-14",
    "bis": "2027-03-14",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -29507,7 +29651,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-03-15",
    "bis": "2027-03-15",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -29671,13 +29815,31 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7928071",
+   "name": "Purzelbaum",
+   "von": "2027-03-16",
+   "bis": "2027-03-16",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "14.00 - 15.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7928071"
+  },
+  {
+   "gemeinden": [
     "buelach"
    ],
    "id": "buelach-7920184",
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-03-16",
    "bis": "2027-03-16",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -29740,6 +29902,24 @@
    },
    "url": "https://www.duebendorf.ch/_rte/anlass/7725949",
    "w": "https://esteuern.egov-service.ch/de/zh"
+  },
+  {
+   "gemeinden": [
+    "pfaeffikon"
+   ],
+   "id": "pfaeffikon-10008484",
+   "name": "Buchstart – Erzählen, Hören und Entdecken",
+   "von": "2027-03-17",
+   "bis": "2027-03-17",
+   "ort": "Gemeindebibliothek",
+   "veranstalter": "",
+   "time": "09.00 - 09.30",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.pfaeffikon.ch/event/buchstart-erzaehlen-hoeren-und-entdecken-2/2027-03-17/"
   },
   {
    "gemeinden": [
@@ -30200,7 +30380,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-03-17",
    "bis": "2027-03-17",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -30443,6 +30623,24 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7928281",
+   "name": "Purzelbaum",
+   "von": "2027-03-18",
+   "bis": "2027-03-18",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "9.00 - 10.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7928281"
+  },
+  {
+   "gemeinden": [
     "zuerich"
    ],
    "id": "zuerich-quartier-insel-baeckeranlage-17",
@@ -30463,7 +30661,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-03-18",
    "bis": "2027-03-18",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -30791,7 +30989,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-03-19",
    "bis": "2027-03-19",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -31270,7 +31468,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-03-20",
    "bis": "2027-03-20",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -31670,6 +31868,25 @@
   },
   {
    "gemeinden": [
+    "u"
+   ],
+   "id": "u-7928737",
+   "name": "Märchenhafte Sonntage",
+   "von": "2027-03-21",
+   "bis": "2027-03-21",
+   "ort": "Villa Grunholzer",
+   "veranstalter": "Villa Grunholzer",
+   "time": "11.00 - 12.00",
+   "age": {
+    "min": 5,
+    "max": 12,
+    "label": "ab 5 Jahren"
+   },
+   "url": "https://www.uster.ch/_rte/anlass/7928737",
+   "w": "https://www.villagrunholzer.ch"
+  },
+  {
+   "gemeinden": [
     "wb"
    ],
    "id": "wb-7700014",
@@ -31744,7 +31961,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-03-21",
    "bis": "2027-03-21",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -31889,7 +32106,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-03-22",
    "bis": "2027-03-22",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -31965,13 +32182,31 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7928077",
+   "name": "Purzelbaum",
+   "von": "2027-03-23",
+   "bis": "2027-03-23",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "14.00 - 15.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7928077"
+  },
+  {
+   "gemeinden": [
     "buelach"
    ],
    "id": "buelach-7920211",
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-03-23",
    "bis": "2027-03-23",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -32151,6 +32386,24 @@
   },
   {
    "gemeinden": [
+    "pfaeffikon"
+   ],
+   "id": "pfaeffikon-10008477",
+   "name": "Gschichteziit i de Bibliothek",
+   "von": "2027-03-24",
+   "bis": "2027-03-24",
+   "ort": "Gemeindebibliothek",
+   "veranstalter": "",
+   "time": "15.30 - 16.00",
+   "age": {
+    "min": 2,
+    "max": 6,
+    "label": "Kleinkinder und Kindergarten"
+   },
+   "url": "https://www.pfaeffikon.ch/event/gschichteziit-i-de-bibliothek-2/2027-03-24/"
+  },
+  {
+   "gemeinden": [
     "neftenbach"
    ],
    "id": "neftenbach-7556290",
@@ -32248,7 +32501,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-03-24",
    "bis": "2027-03-24",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -32458,13 +32711,31 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7928284",
+   "name": "Purzelbaum",
+   "von": "2027-03-25",
+   "bis": "2027-03-25",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "9.00 - 10.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7928284"
+  },
+  {
+   "gemeinden": [
     "buelach"
    ],
    "id": "buelach-7920217",
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-03-25",
    "bis": "2027-03-25",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -32582,7 +32853,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-03-26",
    "bis": "2027-03-26",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -32646,7 +32917,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-03-27",
    "bis": "2027-03-27",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -32777,7 +33048,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-03-28",
    "bis": "2027-03-28",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -32862,7 +33133,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-03-29",
    "bis": "2027-03-29",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -32905,13 +33176,31 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7928080",
+   "name": "Purzelbaum",
+   "von": "2027-03-30",
+   "bis": "2027-03-30",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "14.00 - 15.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7928080"
+  },
+  {
+   "gemeinden": [
     "buelach"
    ],
    "id": "buelach-7920235",
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-03-30",
    "bis": "2027-03-30",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -33160,7 +33449,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-03-31",
    "bis": "2027-03-31",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -33397,6 +33686,24 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7928287",
+   "name": "Purzelbaum",
+   "von": "2027-04-01",
+   "bis": "2027-04-01",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "9.00 - 10.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7928287"
+  },
+  {
+   "gemeinden": [
     "zuerich"
    ],
    "id": "zuerich-quartier-insel-baeckeranlage-18",
@@ -33417,7 +33724,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-04-01",
    "bis": "2027-04-01",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -33614,7 +33921,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-04-02",
    "bis": "2027-04-02",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -33799,7 +34106,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-04-03",
    "bis": "2027-04-03",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -33894,6 +34201,66 @@
   },
   {
    "gemeinden": [
+    "winterthur"
+   ],
+   "id": "winterthur-fa404856",
+   "q": "q-kath",
+   "name": "Apero Erstkommunion",
+   "von": "2027-04-04",
+   "bis": "2027-04-04",
+   "ort": "Unterer Deutweg 89",
+   "veranstalter": "Kath. Pfarrei Herz Jesu",
+   "time": "11.00",
+   "age": null,
+   "url": "https://www.forum-magazin.ch/winterthur-deutweg/agenda/20270404-apero-erstkommunion-404856/"
+  },
+  {
+   "gemeinden": [
+    "aesch"
+   ],
+   "id": "aesch-fa398439",
+   "q": "q-kath",
+   "name": "Erstkommunion",
+   "von": "2027-04-04",
+   "bis": "2027-04-04",
+   "ort": "St. Martin",
+   "veranstalter": "Kath. Pfarrei St. Martin / St. Michael",
+   "time": "10.00",
+   "age": null,
+   "url": "https://www.forum-magazin.ch/birmensdorf/agenda/20270404-erstkommunion-398439/"
+  },
+  {
+   "gemeinden": [
+    "winterthur"
+   ],
+   "id": "winterthur-fa404855",
+   "q": "q-kath",
+   "name": "Erstkommunion",
+   "von": "2027-04-04",
+   "bis": "2027-04-04",
+   "ort": "Unterer Deutweg 89",
+   "veranstalter": "Kath. Pfarrei Herz Jesu",
+   "time": "10.00",
+   "age": null,
+   "url": "https://www.forum-magazin.ch/winterthur-deutweg/agenda/20270404-erstkommunion-404855/"
+  },
+  {
+   "gemeinden": [
+    "richterswil"
+   ],
+   "id": "richterswil-fa399963",
+   "q": "q-kath",
+   "name": "Erstkommunion-Gottesdienst",
+   "von": "2027-04-04",
+   "bis": "2027-04-04",
+   "ort": "Pfarrkirche Richterswil",
+   "veranstalter": "Kath. Pfarrei Heilige Familie",
+   "time": "10.00",
+   "age": null,
+   "url": "https://www.forum-magazin.ch/richterswil/agenda/20270404-erstkommunion-gottesdienst-399963/"
+  },
+  {
+   "gemeinden": [
     "zuerich"
    ],
    "id": "zuerich-kalender/familienkonzert-das-magische-tor-2055825/2027-04-04Familienko",
@@ -33929,6 +34296,36 @@
    },
    "url": "https://www.hombrechtikon.ch/leben/freizeit/veranstaltungskalender/veranstaltungen-details.html/296/event/8009/eventdate/11736",
    "w": "https://www.ov-hombrechtikon.ch/agenda"
+  },
+  {
+   "gemeinden": [
+    "zuerich"
+   ],
+   "id": "zuerich-fa399956",
+   "q": "q-kath",
+   "name": "Kids Church",
+   "von": "2027-04-04",
+   "bis": "2027-04-04",
+   "ort": "Schwamendingenstrasse 55",
+   "veranstalter": "Kath. Pfarrei Herz Jesu",
+   "time": "11.00",
+   "age": null,
+   "url": "https://www.forum-magazin.ch/zuerich-oerlikon/agenda/20270404-kids-church-399956/"
+  },
+  {
+   "gemeinden": [
+    "zuerich"
+   ],
+   "id": "zuerich-fa358436",
+   "q": "q-kath",
+   "name": "Kinderkatechese",
+   "von": "2027-04-04",
+   "bis": "2027-04-04",
+   "ort": "Raum A oder Raum B im Pfarreizentrum Liebfrauen",
+   "veranstalter": "Kath. Pfarrei Ukrainische Griechisch-Katholische Mission",
+   "time": "15.30",
+   "age": null,
+   "url": "https://www.forum-magazin.ch/ukrainische-mission/agenda/20270404-kinderkatechese-358436/"
   },
   {
    "gemeinden": [
@@ -34058,7 +34455,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-04-04",
    "bis": "2027-04-04",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -34169,7 +34566,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-04-05",
    "bis": "2027-04-05",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -34270,6 +34667,24 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7930213",
+   "name": "Familiencafé",
+   "von": "2027-04-06",
+   "bis": "2027-04-06",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "15.00 - 16.30",
+   "age": {
+    "min": 0,
+    "max": 12,
+    "label": "Familien, alle Alter"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7930213"
+  },
+  {
+   "gemeinden": [
     "n"
    ],
    "id": "n-17697-18195",
@@ -34302,13 +34717,31 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7928083",
+   "name": "Purzelbaum",
+   "von": "2027-04-06",
+   "bis": "2027-04-06",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "14.00 - 15.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7928083"
+  },
+  {
+   "gemeinden": [
     "buelach"
    ],
    "id": "buelach-7920256",
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-04-06",
    "bis": "2027-04-06",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -34621,7 +35054,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-04-07",
    "bis": "2027-04-07",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -34768,6 +35201,24 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7930138",
+   "name": "Purzelbaum",
+   "von": "2027-04-08",
+   "bis": "2027-04-08",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "9.00 - 10.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7930138"
+  },
+  {
+   "gemeinden": [
     "buchamirchel"
    ],
    "id": "buchamirchel-7593190",
@@ -34807,7 +35258,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-04-08",
    "bis": "2027-04-08",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -34969,7 +35420,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-04-09",
    "bis": "2027-04-09",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -35200,7 +35651,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-04-10",
    "bis": "2027-04-10",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -35355,7 +35806,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-04-11",
    "bis": "2027-04-11",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -35476,7 +35927,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-04-12",
    "bis": "2027-04-12",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -35643,13 +36094,31 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7928092",
+   "name": "Purzelbaum",
+   "von": "2027-04-13",
+   "bis": "2027-04-13",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "14.00 - 15.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7928092"
+  },
+  {
+   "gemeinden": [
     "buelach"
    ],
    "id": "buelach-7920277",
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-04-13",
    "bis": "2027-04-13",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -35711,6 +36180,24 @@
    },
    "url": "https://www.urdorf.ch/_rte/anlass/7714897",
    "w": "https://www.bibliotheken-zh.ch/Urdorf/"
+  },
+  {
+   "gemeinden": [
+    "pfaeffikon"
+   ],
+   "id": "pfaeffikon-10008485",
+   "name": "Buchstart – Erzählen, Hören und Entdecken",
+   "von": "2027-04-14",
+   "bis": "2027-04-14",
+   "ort": "Gemeindebibliothek",
+   "veranstalter": "",
+   "time": "09.00 - 09.30",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.pfaeffikon.ch/event/buchstart-erzaehlen-hoeren-und-entdecken-2/2027-04-14/"
   },
   {
    "gemeinden": [
@@ -35852,7 +36339,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-04-14",
    "bis": "2027-04-14",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -35977,6 +36464,20 @@
     "label": "Kleinkinder mit Eltern"
    },
    "url": "https://www.stadtaffoltern.ch/_rte/anlass/7836559"
+  },
+  {
+   "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7930189",
+   "name": "Café International",
+   "von": "2027-04-15",
+   "bis": "2027-04-15",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "13.30 - 15.00",
+   "age": null,
+   "url": "https://www.elsau.ch/_rte/anlass/7930189"
   },
   {
    "gemeinden": [
@@ -36164,6 +36665,24 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7930141",
+   "name": "Purzelbaum",
+   "von": "2027-04-15",
+   "bis": "2027-04-15",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "9.00 - 10.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7930141"
+  },
+  {
+   "gemeinden": [
     "zuerich"
    ],
    "id": "zuerich-quartier-insel-baeckeranlage-20",
@@ -36184,7 +36703,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-04-15",
    "bis": "2027-04-15",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -36331,7 +36850,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-04-16",
    "bis": "2027-04-16",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -36561,7 +37080,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-04-17",
    "bis": "2027-04-17",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -36711,7 +37230,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-04-18",
    "bis": "2027-04-18",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -36766,7 +37285,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-04-19",
    "bis": "2027-04-19",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -36841,13 +37360,31 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7928221",
+   "name": "Purzelbaum",
+   "von": "2027-04-20",
+   "bis": "2027-04-20",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "14.00 - 15.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7928221"
+  },
+  {
+   "gemeinden": [
     "buelach"
    ],
    "id": "buelach-7920301",
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-04-20",
    "bis": "2027-04-20",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -36967,6 +37504,24 @@
   },
   {
    "gemeinden": [
+    "pfaeffikon"
+   ],
+   "id": "pfaeffikon-10008478",
+   "name": "Gschichteziit i de Bibliothek",
+   "von": "2027-04-21",
+   "bis": "2027-04-21",
+   "ort": "Gemeindebibliothek",
+   "veranstalter": "",
+   "time": "15.30 - 16.00",
+   "age": {
+    "min": 2,
+    "max": 6,
+    "label": "Kleinkinder und Kindergarten"
+   },
+   "url": "https://www.pfaeffikon.ch/event/gschichteziit-i-de-bibliothek-2/2027-04-21/"
+  },
+  {
+   "gemeinden": [
     "neftenbach"
    ],
    "id": "neftenbach-7556296",
@@ -37073,7 +37628,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-04-21",
    "bis": "2027-04-21",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -37284,13 +37839,31 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7930144",
+   "name": "Purzelbaum",
+   "von": "2027-04-22",
+   "bis": "2027-04-22",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "9.00 - 10.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7930144"
+  },
+  {
+   "gemeinden": [
     "buelach"
    ],
    "id": "buelach-7920307",
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-04-22",
    "bis": "2027-04-22",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -37438,7 +38011,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-04-23",
    "bis": "2027-04-23",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -37490,7 +38063,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-04-24",
    "bis": "2027-04-24",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -37539,7 +38112,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-04-25",
    "bis": "2027-04-25",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -37662,7 +38235,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-04-26",
    "bis": "2027-04-26",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -37751,7 +38324,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-04-27",
    "bis": "2027-04-27",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -37822,7 +38395,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-04-28",
    "bis": "2027-04-28",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -37961,7 +38534,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-04-29",
    "bis": "2027-04-29",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -38086,7 +38659,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-04-30",
    "bis": "2027-04-30",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -38122,7 +38695,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-05-01",
    "bis": "2027-05-01",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -38141,7 +38714,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-05-02",
    "bis": "2027-05-02",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -38264,7 +38837,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-05-03",
    "bis": "2027-05-03",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -38314,13 +38887,31 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7930219",
+   "name": "Familiencafé",
+   "von": "2027-05-04",
+   "bis": "2027-05-04",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "15.00 - 16.30",
+   "age": {
+    "min": 0,
+    "max": 12,
+    "label": "Familien, alle Alter"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7930219"
+  },
+  {
+   "gemeinden": [
     "buelach"
    ],
    "id": "buelach-7920346",
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-05-04",
    "bis": "2027-05-04",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -38376,7 +38967,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-05-05",
    "bis": "2027-05-05",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -38461,7 +39052,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-05-06",
    "bis": "2027-05-06",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -38498,7 +39089,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-05-07",
    "bis": "2027-05-07",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -38565,7 +39156,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-05-08",
    "bis": "2027-05-08",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -38602,7 +39193,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-05-09",
    "bis": "2027-05-09",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -38675,7 +39266,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-05-10",
    "bis": "2027-05-10",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -38826,13 +39417,31 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7928227",
+   "name": "Purzelbaum",
+   "von": "2027-05-11",
+   "bis": "2027-05-11",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "14.00 - 15.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7928227"
+  },
+  {
+   "gemeinden": [
     "buelach"
    ],
    "id": "buelach-7920370",
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-05-11",
    "bis": "2027-05-11",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -38931,6 +39540,24 @@
     "label": "Kleinkinder mit Eltern"
    },
    "url": "https://www.langnauamalbis.ch/_rte/anlass/7851463"
+  },
+  {
+   "gemeinden": [
+    "pfaeffikon"
+   ],
+   "id": "pfaeffikon-10008486",
+   "name": "Buchstart – Erzählen, Hören und Entdecken",
+   "von": "2027-05-12",
+   "bis": "2027-05-12",
+   "ort": "Gemeindebibliothek",
+   "veranstalter": "",
+   "time": "09.00 - 09.30",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.pfaeffikon.ch/event/buchstart-erzaehlen-hoeren-und-entdecken-2/2027-05-12/"
   },
   {
    "gemeinden": [
@@ -39101,7 +39728,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-05-12",
    "bis": "2027-05-12",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -39252,6 +39879,24 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7930147",
+   "name": "Purzelbaum",
+   "von": "2027-05-13",
+   "bis": "2027-05-13",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "9.00 - 10.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7930147"
+  },
+  {
+   "gemeinden": [
     "buchamirchel"
    ],
    "id": "buchamirchel-7593196",
@@ -39277,7 +39922,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-05-13",
    "bis": "2027-05-13",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -39452,7 +40097,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-05-14",
    "bis": "2027-05-14",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -39471,7 +40116,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-05-15",
    "bis": "2027-05-15",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -39526,7 +40171,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-05-16",
    "bis": "2027-05-16",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -39581,7 +40226,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-05-17",
    "bis": "2027-05-17",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -39669,7 +40314,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-05-18",
    "bis": "2027-05-18",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -39756,6 +40401,24 @@
   },
   {
    "gemeinden": [
+    "pfaeffikon"
+   ],
+   "id": "pfaeffikon-10008479",
+   "name": "Gschichteziit i de Bibliothek",
+   "von": "2027-05-19",
+   "bis": "2027-05-19",
+   "ort": "Gemeindebibliothek",
+   "veranstalter": "",
+   "time": "15.30 - 16.00",
+   "age": {
+    "min": 2,
+    "max": 6,
+    "label": "Kleinkinder und Kindergarten"
+   },
+   "url": "https://www.pfaeffikon.ch/event/gschichteziit-i-de-bibliothek-2/2027-05-19/"
+  },
+  {
+   "gemeinden": [
     "e"
    ],
    "id": "e-7880002",
@@ -39832,7 +40495,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-05-19",
    "bis": "2027-05-19",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -39980,13 +40643,31 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7930150",
+   "name": "Purzelbaum",
+   "von": "2027-05-20",
+   "bis": "2027-05-20",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "9.00 - 10.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7930150"
+  },
+  {
+   "gemeinden": [
     "buelach"
    ],
    "id": "buelach-7920397",
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-05-20",
    "bis": "2027-05-20",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -40136,7 +40817,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-05-21",
    "bis": "2027-05-21",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -40342,7 +41023,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-05-22",
    "bis": "2027-05-22",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -40477,7 +41158,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-05-23",
    "bis": "2027-05-23",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -40589,7 +41270,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-05-24",
    "bis": "2027-05-24",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -40672,13 +41353,31 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7928233",
+   "name": "Purzelbaum",
+   "von": "2027-05-25",
+   "bis": "2027-05-25",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "14.00 - 15.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7928233"
+  },
+  {
+   "gemeinden": [
     "buelach"
    ],
    "id": "buelach-7920415",
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-05-25",
    "bis": "2027-05-25",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -40838,7 +41537,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-05-26",
    "bis": "2027-05-26",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -40896,6 +41595,20 @@
    "time": "",
    "age": null,
    "url": "https://www.lanterne-magique.org/clubs/winterthur/"
+  },
+  {
+   "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7930192",
+   "name": "Café International",
+   "von": "2027-05-27",
+   "bis": "2027-05-27",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "13.30 - 15.00",
+   "age": null,
+   "url": "https://www.elsau.ch/_rte/anlass/7930192"
   },
   {
    "gemeinden": [
@@ -41016,13 +41729,31 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7930153",
+   "name": "Purzelbaum",
+   "von": "2027-05-27",
+   "bis": "2027-05-27",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7930153"
+  },
+  {
+   "gemeinden": [
     "buelach"
    ],
    "id": "buelach-7920424",
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-05-27",
    "bis": "2027-05-27",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -41206,7 +41937,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-05-28",
    "bis": "2027-05-28",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -41377,7 +42108,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-05-29",
    "bis": "2027-05-29",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -41463,7 +42194,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-05-30",
    "bis": "2027-05-30",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -41584,7 +42315,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-05-31",
    "bis": "2027-05-31",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -41652,6 +42383,24 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7930222",
+   "name": "Familiencafé",
+   "von": "2027-06-01",
+   "bis": "2027-06-01",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "15.00 - 16.30",
+   "age": {
+    "min": 0,
+    "max": 12,
+    "label": "Familien, alle Alter"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7930222"
+  },
+  {
+   "gemeinden": [
     "neftenbach"
    ],
    "id": "neftenbach-7552471",
@@ -41685,13 +42434,31 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7928236",
+   "name": "Purzelbaum",
+   "von": "2027-06-01",
+   "bis": "2027-06-01",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "14.00 - 15.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7928236"
+  },
+  {
+   "gemeinden": [
     "buelach"
    ],
    "id": "buelach-7920448",
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-06-01",
    "bis": "2027-06-01",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -41882,7 +42649,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-06-02",
    "bis": "2027-06-02",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -42031,13 +42798,31 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7930156",
+   "name": "Purzelbaum",
+   "von": "2027-06-03",
+   "bis": "2027-06-03",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "9.00 - 10.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7930156"
+  },
+  {
+   "gemeinden": [
     "buelach"
    ],
    "id": "buelach-7920454",
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-06-03",
    "bis": "2027-06-03",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -42217,7 +43002,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-06-04",
    "bis": "2027-06-04",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -42277,6 +43062,21 @@
    "time": "10.30 - 13.30",
    "age": null,
    "url": "https://www.wangen-bruettisellen.ch/_rte/anlass/7926244"
+  },
+  {
+   "gemeinden": [
+    "affolternamalbis"
+   ],
+   "id": "affolternamalbis-7925707",
+   "name": "entenrennen im jonenbach",
+   "von": "2027-06-05",
+   "bis": "2027-06-05",
+   "ort": "",
+   "veranstalter": "Kulturverein Lamarotte",
+   "time": "16.00 - 18.00",
+   "age": null,
+   "url": "https://www.stadtaffoltern.ch/_rte/anlass/7925707",
+   "w": "https://www.lamarotte.ch/unterstuetzen/"
   },
   {
    "gemeinden": [
@@ -42382,7 +43182,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-06-05",
    "bis": "2027-06-05",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -42435,7 +43235,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-06-06",
    "bis": "2027-06-06",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -42575,7 +43375,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-06-07",
    "bis": "2027-06-07",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -42709,13 +43509,31 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7928239",
+   "name": "Purzelbaum",
+   "von": "2027-06-08",
+   "bis": "2027-06-08",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "14.00 - 15.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7928239"
+  },
+  {
+   "gemeinden": [
     "buelach"
    ],
    "id": "buelach-7920475",
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-06-08",
    "bis": "2027-06-08",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -42894,7 +43712,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-06-09",
    "bis": "2027-06-09",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -43076,6 +43894,24 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7930162",
+   "name": "Purzelbaum",
+   "von": "2027-06-10",
+   "bis": "2027-06-10",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "9.00 - 10.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7930162"
+  },
+  {
+   "gemeinden": [
     "buchamirchel"
    ],
    "id": "buchamirchel-7593202",
@@ -43101,7 +43937,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-06-10",
    "bis": "2027-06-10",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -43226,7 +44062,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-06-11",
    "bis": "2027-06-11",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -43309,6 +44145,21 @@
   },
   {
    "gemeinden": [
+    "hw"
+   ],
+   "id": "hw-7927702",
+   "name": "Hadliker Sommertreff",
+   "von": "2027-06-12",
+   "bis": "2027-06-12",
+   "ort": "Areal im Tobel, Hadlikon",
+   "veranstalter": "Männerriege Hadlikon",
+   "time": "17.00 - 22.00",
+   "age": null,
+   "url": "https://www.hinwil.ch/_rte/anlass/7927702",
+   "w": "https://wp.mr-hadlikon.ch/wp/"
+  },
+  {
+   "gemeinden": [
     "buchamirchel"
    ],
    "id": "buchamirchel-7677766",
@@ -43348,7 +44199,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-06-12",
    "bis": "2027-06-12",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -43431,6 +44282,25 @@
   },
   {
    "gemeinden": [
+    "u"
+   ],
+   "id": "u-7928740",
+   "name": "Märchenhafte Sonntage",
+   "von": "2027-06-13",
+   "bis": "2027-06-13",
+   "ort": "Villa Grunholzer",
+   "veranstalter": "Villa Grunholzer",
+   "time": "11.00 - 12.00",
+   "age": {
+    "min": 5,
+    "max": 12,
+    "label": "ab 5 Jahren"
+   },
+   "url": "https://www.uster.ch/_rte/anlass/7928740",
+   "w": "https://www.villagrunholzer.ch"
+  },
+  {
+   "gemeinden": [
     "zuerich"
    ],
    "id": "zuerich-/spielplan/kalendarium/musikgeschichten-heidi-gian-giachen/2027-06-1314:00",
@@ -43452,7 +44322,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-06-13",
    "bis": "2027-06-13",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -43558,7 +44428,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-06-14",
    "bis": "2027-06-14",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -43690,13 +44560,31 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7928242",
+   "name": "Purzelbaum",
+   "von": "2027-06-15",
+   "bis": "2027-06-15",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "14.00 - 15.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7928242"
+  },
+  {
+   "gemeinden": [
     "buelach"
    ],
    "id": "buelach-7920499",
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-06-15",
    "bis": "2027-06-15",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -43739,6 +44627,24 @@
    },
    "url": "https://www.urdorf.ch/_rte/anlass/7714906",
    "w": "https://www.bibliotheken-zh.ch/Urdorf/"
+  },
+  {
+   "gemeinden": [
+    "pfaeffikon"
+   ],
+   "id": "pfaeffikon-10008487",
+   "name": "Buchstart – Erzählen, Hören und Entdecken",
+   "von": "2027-06-16",
+   "bis": "2027-06-16",
+   "ort": "Gemeindebibliothek",
+   "veranstalter": "",
+   "time": "09.00 - 09.30",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.pfaeffikon.ch/event/buchstart-erzaehlen-hoeren-und-entdecken-2/2027-06-16/"
   },
   {
    "gemeinden": [
@@ -43814,7 +44720,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-06-16",
    "bis": "2027-06-16",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -43965,13 +44871,31 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7930168",
+   "name": "Purzelbaum",
+   "von": "2027-06-17",
+   "bis": "2027-06-17",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "9.00 - 10.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7930168"
+  },
+  {
+   "gemeinden": [
     "buelach"
    ],
    "id": "buelach-7920505",
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-06-17",
    "bis": "2027-06-17",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -44130,7 +45054,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-06-18",
    "bis": "2027-06-18",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -44224,7 +45148,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-06-19",
    "bis": "2027-06-19",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -44305,7 +45229,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-06-20",
    "bis": "2027-06-20",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -44394,7 +45318,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-06-21",
    "bis": "2027-06-21",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -44491,13 +45415,31 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7928245",
+   "name": "Purzelbaum",
+   "von": "2027-06-22",
+   "bis": "2027-06-22",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "14.00 - 15.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7928245"
+  },
+  {
+   "gemeinden": [
     "buelach"
    ],
    "id": "buelach-7920526",
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-06-22",
    "bis": "2027-06-22",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -44595,6 +45537,24 @@
   },
   {
    "gemeinden": [
+    "pfaeffikon"
+   ],
+   "id": "pfaeffikon-10008480",
+   "name": "Gschichteziit i de Bibliothek",
+   "von": "2027-06-23",
+   "bis": "2027-06-23",
+   "ort": "Gemeindebibliothek",
+   "veranstalter": "",
+   "time": "15.30 - 16.00",
+   "age": {
+    "min": 2,
+    "max": 6,
+    "label": "Kleinkinder und Kindergarten"
+   },
+   "url": "https://www.pfaeffikon.ch/event/gschichteziit-i-de-bibliothek-2/2027-06-23/"
+  },
+  {
+   "gemeinden": [
     "neftenbach"
    ],
    "id": "neftenbach-7552504",
@@ -44653,7 +45613,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-06-23",
    "bis": "2027-06-23",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -44711,6 +45671,20 @@
    "time": "",
    "age": null,
    "url": "https://www.lanterne-magique.org/clubs/mannedorf/"
+  },
+  {
+   "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7930195",
+   "name": "Café International",
+   "von": "2027-06-24",
+   "bis": "2027-06-24",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "13.30 - 15.00",
+   "age": null,
+   "url": "https://www.elsau.ch/_rte/anlass/7930195"
   },
   {
    "gemeinden": [
@@ -44817,13 +45791,31 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7930174",
+   "name": "Purzelbaum",
+   "von": "2027-06-24",
+   "bis": "2027-06-24",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "9.00 - 10.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7930174"
+  },
+  {
+   "gemeinden": [
     "buelach"
    ],
    "id": "buelach-7920532",
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-06-24",
    "bis": "2027-06-24",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -45000,7 +45992,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-06-25",
    "bis": "2027-06-25",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -45120,7 +46112,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-06-26",
    "bis": "2027-06-26",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -45212,7 +46204,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-06-27",
    "bis": "2027-06-27",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -45281,7 +46273,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-06-28",
    "bis": "2027-06-28",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -45313,13 +46305,31 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7928251",
+   "name": "Purzelbaum",
+   "von": "2027-06-29",
+   "bis": "2027-06-29",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "14.00 - 15.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7928251"
+  },
+  {
+   "gemeinden": [
     "buelach"
    ],
    "id": "buelach-7920550",
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-06-29",
    "bis": "2027-06-29",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -45444,7 +46454,7 @@
    "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
    "von": "2027-06-30",
    "bis": "2027-06-30",
-   "ort": "",
+   "ort": "Marktgasse 33",
    "veranstalter": "CityQuest-Games",
    "time": "23.59",
    "age": {
@@ -45519,6 +46529,24 @@
    "time": "9.15 - 9.45",
    "age": null,
    "url": "https://www.elsau.ch/_rte/anlass/7778578"
+  },
+  {
+   "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7930177",
+   "name": "Purzelbaum",
+   "von": "2027-07-01",
+   "bis": "2027-07-01",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "9.00 - 10.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7930177"
   },
   {
    "gemeinden": [
@@ -45937,6 +46965,24 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7930225",
+   "name": "Familiencafé",
+   "von": "2027-07-06",
+   "bis": "2027-07-06",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "15.00 - 16.30",
+   "age": {
+    "min": 0,
+    "max": 12,
+    "label": "Familien, alle Alter"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7930225"
+  },
+  {
+   "gemeinden": [
     "zuerich"
    ],
    "id": "zuerich-informationsabend-geburt-21",
@@ -45948,6 +46994,24 @@
    "time": "18.30 - 20.00",
    "age": null,
    "url": "https://www.stadt-zuerich.ch/stadtspital/de/ueber-uns/veranstaltungen/wiederkehrende-veranstaltungen/informationsabend-geburt.html?calentry=21"
+  },
+  {
+   "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7928254",
+   "name": "Purzelbaum",
+   "von": "2027-07-06",
+   "bis": "2027-07-06",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "14.00 - 15.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7928254"
   },
   {
    "gemeinden": [
@@ -46132,6 +47196,24 @@
   },
   {
    "gemeinden": [
+    "pfaeffikon"
+   ],
+   "id": "pfaeffikon-10008481",
+   "name": "Gschichteziit i de Bibliothek",
+   "von": "2027-07-07",
+   "bis": "2027-07-07",
+   "ort": "Gemeindebibliothek",
+   "veranstalter": "",
+   "time": "15.30 - 16.00",
+   "age": {
+    "min": 2,
+    "max": 6,
+    "label": "Kleinkinder und Kindergarten"
+   },
+   "url": "https://www.pfaeffikon.ch/event/gschichteziit-i-de-bibliothek-2/2027-07-07/"
+  },
+  {
+   "gemeinden": [
     "urdorf"
    ],
    "id": "urdorf-7907932",
@@ -46265,6 +47347,24 @@
     "label": "Familien, alle Alter"
    },
    "url": "https://www.thalwil.ch/_rte/anlass/7604887"
+  },
+  {
+   "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7930180",
+   "name": "Purzelbaum",
+   "von": "2027-07-08",
+   "bis": "2027-07-08",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "9.00 - 10.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7930180"
   },
   {
    "gemeinden": [
@@ -46511,6 +47611,24 @@
   },
   {
    "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7928257",
+   "name": "Purzelbaum",
+   "von": "2027-07-13",
+   "bis": "2027-07-13",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "14.00 - 15.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7928257"
+  },
+  {
+   "gemeinden": [
     "richterswil"
    ],
    "id": "richterswil-7907038",
@@ -46577,6 +47695,24 @@
     "label": "Kleinkinder mit Eltern"
    },
    "url": "https://www.pfaeffikon.ch/event/eltern-kind-singen-2-2/2027-07-15/"
+  },
+  {
+   "gemeinden": [
+    "elsau"
+   ],
+   "id": "elsau-7930183",
+   "name": "Purzelbaum",
+   "von": "2027-07-15",
+   "bis": "2027-07-15",
+   "ort": "Mehrzweckraum Hofwis",
+   "veranstalter": "Frühe Förderung Elsau",
+   "time": "9.00 - 10.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.elsau.ch/_rte/anlass/7930183"
   },
   {
    "gemeinden": [
@@ -47780,20 +48916,6 @@
   },
   {
    "gemeinden": [
-    "pfaeffikon"
-   ],
-   "id": "pfaeffikon-55466",
-   "name": "Pfäffiker Dorfete 2027",
-   "von": "2027-08-27",
-   "bis": "2027-08-28",
-   "ort": "Bahnhofstrasse",
-   "veranstalter": "",
-   "time": "",
-   "age": null,
-   "url": "https://www.pfaeffikon.ch/event/pfaeffiker-dorfete-2027/"
-  },
-  {
-   "gemeinden": [
     "opfikon"
    ],
    "id": "opfikon-7883470",
@@ -47880,24 +49002,6 @@
     "label": "ab 10 Jahren"
    },
    "url": "https://www.wetzikon.ch/de/veranstaltungen/detail/detail.php?i=27623"
-  },
-  {
-   "gemeinden": [
-    "pfaeffikon"
-   ],
-   "id": "pfaeffikon-10006490",
-   "name": "Eltern-Kind-Singen",
-   "von": "2027-08-30",
-   "bis": "2027-08-30",
-   "ort": "Familienverein Pfäffikon",
-   "veranstalter": "",
-   "time": "09.30 - 11.00",
-   "age": {
-    "min": 0,
-    "max": 4,
-    "label": "Kleinkinder mit Eltern"
-   },
-   "url": "https://www.pfaeffikon.ch/event/eltern-kind-singen-2-2/2027-08-30/"
   },
   {
    "gemeinden": [
@@ -48006,24 +49110,6 @@
    "age": null,
    "url": "https://www.urdorf.ch/_rte/anlass/7907935",
    "w": "https://www.favu.ch/angebote/kindercoiffeur/"
-  },
-  {
-   "gemeinden": [
-    "pfaeffikon"
-   ],
-   "id": "pfaeffikon-10006491",
-   "name": "Eltern-Kind-Singen",
-   "von": "2027-09-02",
-   "bis": "2027-09-02",
-   "ort": "Familienverein Pfäffikon",
-   "veranstalter": "",
-   "time": "09.30 - 11.00",
-   "age": {
-    "min": 0,
-    "max": 4,
-    "label": "Kleinkinder mit Eltern"
-   },
-   "url": "https://www.pfaeffikon.ch/event/eltern-kind-singen-2-2/2027-09-02/"
   },
   {
    "gemeinden": [
@@ -48197,24 +49283,6 @@
   },
   {
    "gemeinden": [
-    "pfaeffikon"
-   ],
-   "id": "pfaeffikon-10006492",
-   "name": "Eltern-Kind-Singen",
-   "von": "2027-09-06",
-   "bis": "2027-09-06",
-   "ort": "Familienverein Pfäffikon",
-   "veranstalter": "",
-   "time": "09.30 - 11.00",
-   "age": {
-    "min": 0,
-    "max": 4,
-    "label": "Kleinkinder mit Eltern"
-   },
-   "url": "https://www.pfaeffikon.ch/event/eltern-kind-singen-2-2/2027-09-06/"
-  },
-  {
-   "gemeinden": [
     "thalwil"
    ],
    "id": "thalwil-7604509",
@@ -48362,24 +49430,6 @@
   },
   {
    "gemeinden": [
-    "pfaeffikon"
-   ],
-   "id": "pfaeffikon-10006493",
-   "name": "Eltern-Kind-Singen",
-   "von": "2027-09-09",
-   "bis": "2027-09-09",
-   "ort": "Familienverein Pfäffikon",
-   "veranstalter": "",
-   "time": "09.30 - 11.00",
-   "age": {
-    "min": 0,
-    "max": 4,
-    "label": "Kleinkinder mit Eltern"
-   },
-   "url": "https://www.pfaeffikon.ch/event/eltern-kind-singen-2-2/2027-09-09/"
-  },
-  {
-   "gemeinden": [
     "thalwil"
    ],
    "id": "thalwil-7604899",
@@ -48520,24 +49570,6 @@
     "label": "Kleinkinder mit Eltern"
    },
    "url": "https://www.zollikon.ch/_rte/anlass/7887964"
-  },
-  {
-   "gemeinden": [
-    "pfaeffikon"
-   ],
-   "id": "pfaeffikon-10006494",
-   "name": "Eltern-Kind-Singen",
-   "von": "2027-09-13",
-   "bis": "2027-09-13",
-   "ort": "Familienverein Pfäffikon",
-   "veranstalter": "",
-   "time": "09.30 - 11.00",
-   "age": {
-    "min": 0,
-    "max": 4,
-    "label": "Kleinkinder mit Eltern"
-   },
-   "url": "https://www.pfaeffikon.ch/event/eltern-kind-singen-2-2/2027-09-13/"
   },
   {
    "gemeinden": [
@@ -52413,6 +53445,24 @@
    },
    "url": "https://www.ilef.ch/_rte/anlass/7818718",
    "w": "https://www.zh.ch/de/familie/angebote-fuer-familien-mit-kindern/kinder-und-jugendhilfezentren/veranstaltungen-kurse-kjz/bewegungsraum-fuer-babys1.html"
+  },
+  {
+   "gemeinden": [
+    "thalwil"
+   ],
+   "id": "thalwil-7604749",
+   "name": "Familientreff",
+   "von": "2027-12-22",
+   "bis": "2027-12-22",
+   "ort": "Pfistertreff",
+   "veranstalter": "Fachstelle Frühe Förderung",
+   "time": "9.00 - 11.00",
+   "age": {
+    "min": 0,
+    "max": 12,
+    "label": "Familien, alle Alter"
+   },
+   "url": "https://www.thalwil.ch/_rte/anlass/7604749"
   }
  ]
 }
