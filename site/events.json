@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-24",
+ "stand": "2026-12-25",
  "gemeinden": {
   "affolternamalbis": {
    "name": "Affoltern am Albis",
@@ -13,7 +13,7 @@
    "bezirk": "Affoltern",
    "domain": "www.bonstetten.ch",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   "kappelamalbis": {
    "name": "Kappel am Albis",
@@ -21,13 +21,6 @@
    "domain": "www.kappel-am-albis.ch",
    "ok": true,
    "count": 6
-  },
-  "maschwanden": {
-   "name": "Maschwanden",
-   "bezirk": "Affoltern",
-   "domain": "www.maschwanden.ch",
-   "ok": true,
-   "count": 3
   },
   "rifferswil": {
    "name": "Rifferswil",
@@ -50,6 +43,13 @@
    "ok": true,
    "count": 8
   },
+  "maschwanden": {
+   "name": "Maschwanden",
+   "bezirk": "Affoltern",
+   "domain": "www.maschwanden.ch",
+   "ok": false,
+   "count": 2
+  },
   "andelfingen": {
    "name": "Andelfingen",
    "bezirk": "Andelfingen",
@@ -62,7 +62,7 @@
    "bezirk": "Andelfingen",
    "domain": "www.benken.ch",
    "ok": true,
-   "count": 22
+   "count": 19
   },
   "buchamirchel": {
    "name": "Buch am Irchel",
@@ -90,7 +90,7 @@
    "bezirk": "Andelfingen",
    "domain": "www.flurlingen.ch",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   "henggart": {
    "name": "Henggart",
@@ -118,7 +118,7 @@
    "bezirk": "Andelfingen",
    "domain": "www.stammheim.ch",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   "truttikon": {
    "name": "Truttikon",
@@ -160,7 +160,7 @@
    "bezirk": "Bülach",
    "domain": "www.buelach.ch",
    "ok": true,
-   "count": 200
+   "count": 199
   },
   "embrach": {
    "name": "Embrach",
@@ -258,7 +258,7 @@
    "bezirk": "Dielsdorf",
    "domain": "www.niederhasli.ch",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   "oberweningen": {
    "name": "Oberweningen",
@@ -335,7 +335,7 @@
    "bezirk": "Dietikon",
    "domain": "www.oberengstringen.ch",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   "uitikon": {
    "name": "Uitikon",
@@ -356,7 +356,7 @@
    "bezirk": "Dietikon",
    "domain": "www.urdorf.ch",
    "ok": true,
-   "count": 50
+   "count": 49
   },
   "weiningen": {
    "name": "Weiningen",
@@ -384,14 +384,14 @@
    "bezirk": "Affoltern",
    "domain": "www.knonau.ch",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   "mettmenstetten": {
    "name": "Mettmenstetten",
    "bezirk": "Affoltern",
    "domain": "www.mettmenstetten.ch",
    "ok": true,
-   "count": 23
+   "count": 22
   },
   "obfelden": {
    "name": "Obfelden",
@@ -405,7 +405,7 @@
    "bezirk": "Affoltern",
    "domain": "www.stallikon.ch",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   "feuerthalen": {
    "name": "Feuerthalen",
@@ -552,7 +552,7 @@
    "bezirk": "Meilen",
    "domain": "www.herrliberg.ch",
    "ok": true,
-   "count": 10
+   "count": 8
   },
   "hb": {
    "name": "Hombrechtikon",
@@ -601,7 +601,7 @@
    "bezirk": "Winterthur",
    "domain": "www.altikon.ch",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   "dinhard": {
    "name": "Dinhard",
@@ -657,7 +657,7 @@
    "bezirk": "Affoltern",
    "domain": "www.wettswil.ch",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   "schlatt": {
    "name": "Schlatt",
@@ -699,21 +699,14 @@
    "bezirk": "Hinwil",
    "domain": "www.seegraeben.ch",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   "wa": {
    "name": "Wald",
    "bezirk": "Hinwil",
    "domain": "www.wald-zh.ch",
    "ok": true,
-   "count": 17
-  },
-  "wz": {
-   "name": "Wetzikon",
-   "bezirk": "Hinwil",
-   "domain": "www.wetzikon.ch",
-   "ok": true,
-   "count": 24
+   "count": 15
   },
   "gossau": {
    "name": "Gossau",
@@ -729,12 +722,19 @@
    "ok": true,
    "count": 0
   },
+  "wz": {
+   "name": "Wetzikon",
+   "bezirk": "Hinwil",
+   "domain": "www.wetzikon.ch",
+   "ok": false,
+   "count": 22
+  },
   "adliswil": {
    "name": "Adliswil",
    "bezirk": "Horgen",
    "domain": "www.adliswil.ch",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   "langnauamalbis": {
    "name": "Langnau am Albis",
@@ -748,7 +748,7 @@
    "bezirk": "Horgen",
    "domain": "www.richterswil.ch",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   "rueschlikon": {
    "name": "Rüschlikon",
@@ -783,14 +783,14 @@
    "bezirk": "Horgen",
    "domain": "www.oberrieden.ch",
    "ok": true,
-   "count": 7
+   "count": 5
   },
   "b": {
    "name": "Erlenbach",
    "bezirk": "Meilen",
    "domain": "www.erlenbach.ch",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   "i": {
    "name": "Meilen",
@@ -867,14 +867,14 @@
    "bezirk": "Pfäffikon",
    "domain": "www.pfaeffikon.ch",
    "ok": true,
-   "count": 110
+   "count": 111
   },
   "rs": {
    "name": "Russikon",
    "bezirk": "Pfäffikon",
    "domain": "www.russikon.ch",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   "ws": {
    "name": "Weisslingen",
@@ -888,14 +888,14 @@
    "bezirk": "Pfäffikon",
    "domain": "www.wildberg.ch",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   "d": {
    "name": "Dübendorf",
    "bezirk": "Uster",
    "domain": "www.duebendorf.ch",
    "ok": true,
-   "count": 85
+   "count": 84
   },
   "e": {
    "name": "Egg",
@@ -930,21 +930,21 @@
    "bezirk": "Uster",
    "domain": "www.schwerzenbach.ch",
    "ok": true,
-   "count": 5
+   "count": 3
   },
   "u": {
    "name": "Uster",
    "bezirk": "Uster",
    "domain": "www.uster.ch",
    "ok": true,
-   "count": 79
+   "count": 75
   },
   "wb": {
    "name": "Wangen-Brüttisellen",
    "bezirk": "Uster",
    "domain": "www.wangen-bruettisellen.ch",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   "bruetten": {
    "name": "Brütten",
@@ -979,7 +979,7 @@
    "bezirk": "Winterthur",
    "domain": "www.hettlingen.ch",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   "neftenbach": {
    "name": "Neftenbach",
@@ -995,47 +995,47 @@
    "ok": true,
    "count": 0
   },
-  "rickenbach": {
-   "name": "Rickenbach",
-   "bezirk": "Winterthur",
-   "domain": "www.rickenbach-zh.ch",
-   "ok": true,
-   "count": 53
-  },
   "seuzach": {
    "name": "Seuzach",
    "bezirk": "Winterthur",
    "domain": "www.seuzach.ch",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   "wiesendangen": {
    "name": "Wiesendangen",
    "bezirk": "Winterthur",
    "domain": "www.wiesendangen.ch",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   "zell": {
    "name": "Zell",
    "bezirk": "Winterthur",
    "domain": "www.zell.ch",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   "winterthur": {
    "name": "Winterthur",
    "bezirk": "Winterthur",
    "domain": "stadt.winterthur.ch",
    "ok": true,
-   "count": 241
+   "count": 233
+  },
+  "rickenbach": {
+   "name": "Rickenbach",
+   "bezirk": "Winterthur",
+   "domain": "www.rickenbach-zh.ch",
+   "ok": false,
+   "count": 52
   },
   "zuerich": {
    "name": "Zürich",
    "bezirk": "Zürich",
    "domain": "www.stadt-zuerich.ch",
    "ok": false,
-   "count": 176
+   "count": 174
   }
  },
  "quellen": {
@@ -1051,7 +1051,7 @@
    "bezirk": "Quellen",
    "domain": "www.forum-magazin.ch",
    "ok": true,
-   "count": 350
+   "count": 278
   },
   "q-zauberlaterne": {
    "name": "Zauberlaterne",
@@ -1107,14 +1107,14 @@
    "bezirk": "Quellen",
    "domain": "www.localcities.ch",
    "ok": true,
-   "count": 50
+   "count": 41
   },
   "q-kindaling": {
    "name": "kindaling (Familienanlässe privater Anbieter)",
    "bezirk": "Quellen",
    "domain": "www.kindaling.de",
    "ok": true,
-   "count": 44
+   "count": 45
   },
   "q-guldenen": {
    "name": "Waldhof Guldenen",
@@ -1128,7 +1128,7 @@
    "bezirk": "Quellen",
    "domain": "www.zuercher-weinland.ch",
    "ok": true,
-   "count": 36
+   "count": 33
   },
   "q-kinderthur": {
    "name": "kinderthur.ch (Winterthur)",
@@ -1178,7 +1178,7 @@
    "tip": 1,
    "name": "Die Zauberorgel",
    "von": "2026-11-14",
-   "bis": "2027-01-23",
+   "bis": "2027-01-24",
    "ort": "Zürcher Märchenbühne",
    "veranstalter": "",
    "time": "",
@@ -1198,7 +1198,7 @@
    "tip": 1,
    "name": "Der Löwe, der nicht schreiben konnte",
    "von": "2026-11-15",
-   "bis": "2027-01-23",
+   "bis": "2027-01-24",
    "ort": "Bernhard Theater",
    "veranstalter": "",
    "time": "",
@@ -1242,49 +1242,6 @@
   },
   {
    "gemeinden": [
-    "niederhasli"
-   ],
-   "id": "niederhasli-7798102",
-   "name": "Adventsfenster",
-   "von": "2026-12-01",
-   "bis": "2026-12-24",
-   "ort": "Gemeindegebiet Niederhasli",
-   "veranstalter": "Pro Hasli",
-   "time": "",
-   "age": null,
-   "url": "https://www.niederhasli.ch/_rte/anlass/7798102"
-  },
-  {
-   "gemeinden": [
-    "sg"
-   ],
-   "id": "sg-6372391",
-   "name": "Adventsfenster in der Gemeinde Seegräben",
-   "von": "2026-12-01",
-   "bis": "2026-12-24",
-   "ort": "",
-   "veranstalter": "Maya Eigenmann",
-   "time": "",
-   "age": null,
-   "url": "https://www.seegraeben.ch/_rte/anlass/6372391",
-   "w": "https://www.kirche-seegraeben.ch"
-  },
-  {
-   "gemeinden": [
-    "zell"
-   ],
-   "id": "zell-7451155",
-   "name": "Adventsfenster in Rikon",
-   "von": "2026-12-01",
-   "bis": "2026-12-24",
-   "ort": "",
-   "veranstalter": "Frauenverein Rikon",
-   "time": "",
-   "age": null,
-   "url": "https://www.zell.ch/_rte/anlass/7451155"
-  },
-  {
-   "gemeinden": [
     "rueschlikon"
    ],
    "id": "rueschlikon-7863988",
@@ -1297,21 +1254,6 @@
    "age": null,
    "url": "https://www.rueschlikon.ch/_rte/anlass/7863988",
    "w": "https://jarü.ch"
-  },
-  {
-   "gemeinden": [
-    "wb"
-   ],
-   "id": "wb-7857838",
-   "name": "Wangemer Adventskalender beim Dorfbrunnen",
-   "von": "2026-12-01",
-   "bis": "2026-12-24",
-   "ort": "Dorfbrunnen Wangen, Vorplatz Schurterhaus",
-   "veranstalter": "Kultur-Kreis Wangen-Brüttisellen",
-   "time": "",
-   "age": null,
-   "url": "https://www.wangen-bruettisellen.ch/_rte/anlass/7857838",
-   "w": "https://kultur-kreis-wb.ch/"
   },
   {
    "gemeinden": [
@@ -1369,1591 +1311,6 @@
    },
    "url": "https://www.bachenbuelach.ch/freizeit-kultur/veranstaltungen.html/236/event/2359/eventdate/2209",
    "w": "https://www.eljuki.ch/veranstaltungen/zwerglimove"
-  },
-  {
-   "gemeinden": [
-    "adliswil"
-   ],
-   "id": "adliswil-7817149",
-   "name": "An Heiligabend allein - Das muss nicht sein!",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Sihltal Kirche im UG",
-   "veranstalter": "Sihltal Kirche",
-   "time": "18.30",
-   "age": null,
-   "url": "https://www.adliswil.ch/_rte/anlass/7817149"
-  },
-  {
-   "gemeinden": [
-    "andelfingen"
-   ],
-   "id": "andelfingen-gtNwiu2V--202612241700",
-   "q": "q-weinland",
-   "name": "Andelfinger Adventsfenster 2026",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Andelfingen",
-   "veranstalter": "",
-   "time": "17.00 - 22.00",
-   "age": null,
-   "url": "https://www.zuercher-weinland.ch/veranstaltung/Nwiu2V--202612241700/"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-auf-kaktus-safari--im-rahmen-des-fereinplauschprogramm-21-25",
-   "name": "Auf Kaktus-Safari mit Sara Dorn",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Sukkulenten-Sammlung Zürich",
-   "veranstalter": "",
-   "time": "09.00 - 16.30",
-   "age": null,
-   "url": "https://www.stadt-zuerich.ch/de/aktuell/veranstaltungen/umwelt-und-energie/gruenagenda/auf-kaktus-safari--im-rahmen-des-fereinplauschprogramm-21.html?calentry=25"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-vernetzte-natur-lebenswerte-stadt-295",
-   "name": "Ausstellung: Vernetzte Natur – Lebenswerte Stadt",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Stadtgärtnerei - Zentrum für Pflanzen und Bildung",
-   "veranstalter": "",
-   "time": "09.00 - 17.30",
-   "age": null,
-   "url": "https://www.stadt-zuerich.ch/de/aktuell/veranstaltungen/umwelt-und-energie/gruenagenda/vernetzte-natur-lebenswerte-stadt.html?calentry=295"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-fa399108",
-   "q": "q-kath",
-   "name": "Caritas-Weihnacht 2026",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Volkshaus Z\\u00fcrich",
-   "veranstalter": "Kath. Pfarrei Caritas Zürich",
-   "time": "18.00",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/caritas-zurich-zurich/agenda/20261224-caritas-weihnacht-2026-399108/"
-  },
-  {
-   "gemeinden": [
-    "du"
-   ],
-   "id": "du-fa362942",
-   "q": "q-kath",
-   "name": "Chlichinderfiir/Wienachtsfiir für die Kleinsten in der Kapelle",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Kirchenrainstrasse 4",
-   "veranstalter": "Kath. Pfarrei Heilige Dreifaltigkeit",
-   "time": "11.00",
-   "age": {
-    "min": 0,
-    "max": 4,
-    "label": "Kleinkinder mit Eltern"
-   },
-   "url": "https://www.forum-magazin.ch/rueti/agenda/20261224-chlichinderfiirwienachtsfiir-fur-die-kleinsten-in-der-kapelle-362942/"
-  },
-  {
-   "gemeinden": [
-    "bonstetten"
-   ],
-   "id": "bonstetten-7830727",
-   "name": "Christmette",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "https://www.kath-bonstetten.ch/",
-   "veranstalter": "Kath. Kirche",
-   "time": "16.30",
-   "age": null,
-   "url": "https://www.bonstetten.ch/_rte/anlass/7830727"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-lc4764069",
-   "q": "q-localcities",
-   "name": "Circus Conelli 2026 - Das Original",
-   "von": "2026-12-24",
-   "bis": "2026-12-31",
-   "ort": "Restaurant Bauschänzli, 8001 Zürich",
-   "veranstalter": "",
-   "time": "11.00",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4764069",
-   "w": "https://www.ticketcorner.ch/artist/circus-conelli/?affiliate=GUI&utm_source=GUI&utm_medium=dp&utm_campaign=guidle"
-  },
-  {
-   "gemeinden": [
-    "ruemlang"
-   ],
-   "id": "ruemlang-fa400223",
-   "q": "q-kath",
-   "name": "Eucharistiefeier: Familien-Gottesdienst mit Krippenspiel",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "R\\u00fcmelbachstrasse 40",
-   "veranstalter": "Kath. Pfarrei St. Peter",
-   "time": "16.30",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.forum-magazin.ch/ruemlang/agenda/20261224-eucharistiefeier-familien-gottesdienst-mit-krippenspiel-400223/"
-  },
-  {
-   "gemeinden": [
-    "stallikon"
-   ],
-   "id": "stallikon-8811-8270",
-   "name": "Familien-Gottesdienst",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Reformierte Kirche Stallikon Chilegass",
-   "veranstalter": "Reformierte Kirche Stallikon Wettswil Seite vorlesen",
-   "time": "16.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.stallikon.ch/dorfleben/veranstaltungen.html/406/event/8811/eventdate/8270",
-   "w": "https://kirche-stallikon-wettswil.ch/auf-einen-blick/agenda/default/familien-gottesdienst/246/2026/12/24"
-  },
-  {
-   "gemeinden": [
-    "wettswilamalbis"
-   ],
-   "id": "wettswilamalbis-4250-10070",
-   "name": "Familien-Gottesdienst",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "",
-   "veranstalter": "Reformierte Kirche Stallikon Wettswil",
-   "time": "16.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.wettswil.ch/leben/freizeit/veranstaltungen.html/429/event/4250/eventdate/10070",
-   "w": "https://kirche-stallikon-wettswil.ch/auf-einen-blick/agenda/default/familien-gottesdienst/246/2026/12/24"
-  },
-  {
-   "gemeinden": [
-    "winterthur"
-   ],
-   "id": "winterthur-fa381237",
-   "q": "q-kath",
-   "name": "Familien-Gottesdienst mit Krippenspiel",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "W\\u00fclflingerstrasse 181",
-   "veranstalter": "Kath. Pfarrei St. Laurentius",
-   "time": "16.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.forum-magazin.ch/winterthur-wuelflingen/agenda/20261224-familien-gottesdienst-mit-krippenspiel-381237/"
-  },
-  {
-   "gemeinden": [
-    "zell"
-   ],
-   "id": "zell-fa365439",
-   "q": "q-kath",
-   "name": "Familien-Gottesdienst zum Heilig Abend",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Bahnhofstrasse 9a",
-   "veranstalter": "Kath. Pfarrei St. Antonius",
-   "time": "16.30",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.forum-magazin.ch/kollbrunn/agenda/20261224-familien-gottesdienst-zum-heilig-abend-365439/"
-  },
-  {
-   "gemeinden": [
-    "oberrieden"
-   ],
-   "id": "oberrieden-7323-2026-12-24",
-   "name": "Familien-Weihnacht mit Weihnachtsliedern",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "",
-   "veranstalter": "",
-   "time": "17.00 - 18.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.oberrieden.ch/events/7323",
-   "w": "https://www.ref-oberrieden.ch/angebote/gottesdienste/"
-  },
-  {
-   "gemeinden": [
-    "hw"
-   ],
-   "id": "hw-fa409532",
-   "q": "q-kath",
-   "name": "Familien-Weihnachtsfeier mit Kommunion",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Untere Bahnhofstrasse 17",
-   "veranstalter": "Kath. Pfarrei Liebfrauen",
-   "time": "17.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.forum-magazin.ch/hinwil/agenda/20261224-familien-weihnachtsfeier-mit-kommunion-409532/"
-  },
-  {
-   "gemeinden": [
-    "urdorf"
-   ],
-   "id": "urdorf-7723696",
-   "name": "Familien-Weihnachtsgottesdienst",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Kath. Kirche Urdorf",
-   "veranstalter": "Kath. Pfarramt Hl. Bruder Klaus",
-   "time": "17.00 - 18.30",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.urdorf.ch/_rte/anlass/7723696",
-   "w": "https://www.schuleurdorf.ch/web/index.php"
-  },
-  {
-   "gemeinden": [
-    "wd"
-   ],
-   "id": "wd-7883599",
-   "name": "Familien-Weihnachtsgottesdienst mit Kinderliedern",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Kirche",
-   "veranstalter": "Kirchgemeinde Wildberg",
-   "time": "17.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.wildberg.ch/_rte/anlass/7883599",
-   "w": "https://ref-wildberg.ch"
-  },
-  {
-   "gemeinden": [
-    "winterthur"
-   ],
-   "id": "winterthur-fa381752",
-   "q": "q-kath",
-   "name": "Familien-Weihnachtsgottesdienst, M. Pleines",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Kath. Pfarramt St. Marien",
-   "veranstalter": "Kath. Pfarrei St. Marien",
-   "time": "17.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.forum-magazin.ch/oberwinterthur/agenda/20261224-familien-weihnachtsgottesdienst-m-pleines-381752/"
-  },
-  {
-   "gemeinden": [
-    "knonau"
-   ],
-   "id": "knonau-4197-2995",
-   "name": "Familienfeier mit Schattenspiel",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Katholische Kirche St. Burkard",
-   "veranstalter": "",
-   "time": "",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.knonau.ch/dorfleben/freizeit-sport/veranstaltungen/detail.html/516/event/4197/eventdate/2995"
-  },
-  {
-   "gemeinden": [
-    "mettmenstetten"
-   ],
-   "id": "mettmenstetten-2216-1577",
-   "name": "Familienfeier zum Heiligabend",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "",
-   "veranstalter": "",
-   "time": "17.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.mettmenstetten.ch/themen-a-z/veranstaltungen.html/31/event/2216/eventdate/1577"
-  },
-  {
-   "gemeinden": [
-    "u"
-   ],
-   "id": "u-7056272",
-   "name": "Familienfeiern: Fiire mit de Chliine",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Evang-ref. Kirche Uster",
-   "veranstalter": "Reformierte Kirche Uster",
-   "time": "17.00",
-   "age": {
-    "min": 0,
-    "max": 4,
-    "label": "Kleinkinder mit Eltern"
-   },
-   "url": "https://www.uster.ch/_rte/anlass/7056272",
-   "w": "https://www.refuster.ch/fiire-mit-de-chliine"
-  },
-  {
-   "gemeinden": [
-    "dielsdorf"
-   ],
-   "id": "dielsdorf-fa396011",
-   "q": "q-kath",
-   "name": "Familiengottesdienst",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Kirche St. Paulus",
-   "veranstalter": "Kath. Pfarrei St. Paulus",
-   "time": "17.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.forum-magazin.ch/dielsdorf/agenda/20261224-familiengottesdienst-396011/"
-  },
-  {
-   "gemeinden": [
-    "langnauamalbis"
-   ],
-   "id": "langnauamalbis-fa405876",
-   "q": "q-kath",
-   "name": "Familiengottesdienst",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Berghaldenweg 1",
-   "veranstalter": "Kath. Pfarrei St. Marien",
-   "time": "16.30",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.forum-magazin.ch/langnau-am-albis/agenda/20261224-familiengottesdienst-405876/"
-  },
-  {
-   "gemeinden": [
-    "rs"
-   ],
-   "id": "rs-7903606",
-   "name": "Familiengottesdienst an Heiligabend",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Kirche Russikon",
-   "veranstalter": "Ref. Kirche Russikon",
-   "time": "17.00 - 18.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.russikon.ch/_rte/anlass/7903606",
-   "w": "https://www.kircherussikon.ch"
-  },
-  {
-   "gemeinden": [
-    "seuzach"
-   ],
-   "id": "seuzach-7833592",
-   "name": "Familiengottesdienst an Heiligabend",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Reformierte Kirche Seuzach",
-   "veranstalter": "Reformierte Kirchgemeinde Seuzach-Thurtal",
-   "time": "17.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.seuzach.ch/_rte/anlass/7833592"
-  },
-  {
-   "gemeinden": [
-    "n"
-   ],
-   "id": "n-fa349068",
-   "q": "q-kath",
-   "name": "Familiengottesdienst in St. Georg Küsnacht",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Heinrich Wettstein-Strasse 14",
-   "veranstalter": "Kath. Pfarrei St. Georg / St. Agnes",
-   "time": "16.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.forum-magazin.ch/kuesnacht/agenda/20261224-familiengottesdienst-in-st-georg-kusnacht-349068/"
-  },
-  {
-   "gemeinden": [
-    "richterswil"
-   ],
-   "id": "richterswil-fa381185",
-   "q": "q-kath",
-   "name": "Familiengottesdienst mit",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Erlenstrasse 32",
-   "veranstalter": "Kath. Pfarrei Heilige Familie",
-   "time": "17.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.forum-magazin.ch/richterswil/agenda/20261224-familiengottesdienst-mit-381185/"
-  },
-  {
-   "gemeinden": [
-    "horgen"
-   ],
-   "id": "horgen-fa402980",
-   "q": "q-kath",
-   "name": "Familiengottesdienst mit Krippenspiel",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Burghaldenstrasse 5",
-   "veranstalter": "Kath. Pfarrei St. Josef",
-   "time": "17.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.forum-magazin.ch/horgen/agenda/20261224-familiengottesdienst-mit-krippenspiel-402980/"
-  },
-  {
-   "gemeinden": [
-    "i"
-   ],
-   "id": "i-7810177",
-   "name": "Familiengottesdienst mit Krippenspiel",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Katholische Kirche St. Martin",
-   "veranstalter": "Katholische Kirche Meilen",
-   "time": "16.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.meilen.ch/_rte/anlass/7810177",
-   "w": "https://kath-meilen.ch"
-  },
-  {
-   "gemeinden": [
-    "oberengstringen"
-   ],
-   "id": "oberengstringen-7834372",
-   "name": "Familiengottesdienst mit Krippenspiel",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Röm.-kath. Kirche Oberengstringen",
-   "veranstalter": "Luigi Lore'",
-   "time": "17.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.oberengstringen.ch/_rte/anlass/7834372",
-   "w": "https://www.kath-kirche-engstringen"
-  },
-  {
-   "gemeinden": [
-    "hb"
-   ],
-   "id": "hb-fa402929",
-   "q": "q-kath",
-   "name": "Familiengottesdienst mit Krippenspiel – Weihnachten gemeinsam erleben",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "R\\u00fctistrasse 24",
-   "veranstalter": "Kath. Pfarrei St. Niklaus",
-   "time": "16.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.forum-magazin.ch/hombrechtikon/agenda/20261224-familiengottesdienst-mit-krippenspiel-weihnachten-gemeinsam-erleben-402929/"
-  },
-  {
-   "gemeinden": [
-    "wa"
-   ],
-   "id": "wa-7882999",
-   "name": "Familiengottesdienst mit Krippenspiel \"D'Chinde vo Bethlehem\"",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Reformierte Kirche",
-   "veranstalter": "Reformierte Kirche Wald",
-   "time": "16.00 - 17.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.wald-zh.ch/_rte/anlass/7882999",
-   "w": "https://www.ref-wald.ch/"
-  },
-  {
-   "gemeinden": [
-    "a"
-   ],
-   "id": "a-fa399194",
-   "q": "q-kath",
-   "name": "Familiengottesdienst ohne Kommunion in Männedorf",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Hasenackerstrasse 19",
-   "veranstalter": "Kath. Pfarrei St. Stephan",
-   "time": "17.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.forum-magazin.ch/maennedorf/agenda/20261224-familiengottesdienst-ohne-kommunion-in-mannedorf-399194/"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-kd33233-2026-12-24",
-   "q": "q-kindaling",
-   "name": "Familientreff",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Zürich Albisrieden",
-   "veranstalter": "GZ Heuried",
-   "time": "",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.kindaling.de/krabbelgruppe/familientreff-standort-manesse/zuerich-albisrieden",
-   "w": "http://gz-zh.ch/gz-heuried"
-  },
-  {
-   "gemeinden": [
-    "altikon",
-    "b"
-   ],
-   "id": "altikon-2892-2977",
-   "name": "Familienweihnacht",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "",
-   "veranstalter": "",
-   "time": "16.30",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.altikon.ch/freizeit/veranstaltungen.html/103/event/2892/eventdate/2977"
-  },
-  {
-   "gemeinden": [
-    "u"
-   ],
-   "id": "u-fa380114",
-   "q": "q-kath",
-   "name": "Familienweihnacht mit",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Neuwiesenstrasse 17",
-   "veranstalter": "Kath. Pfarrei St. Andreas",
-   "time": "17.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.forum-magazin.ch/uster/agenda/20261224-familienweihnacht-mit-380114/"
-  },
-  {
-   "gemeinden": [
-    "wiesendangen"
-   ],
-   "id": "wiesendangen-7768045",
-   "name": "Familienweihnachtsfeier am Heilig Abend",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Kirche St. Stefan",
-   "veranstalter": "Pfarrei St. Stefan",
-   "time": "16.30 - 17.30",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.wiesendangen.ch/_rte/anlass/7768045"
-  },
-  {
-   "gemeinden": [
-    "rickenbach"
-   ],
-   "id": "rickenbach-1769-2026-12-24",
-   "name": "Familienweihnachtsfeier am Heiligabend",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "",
-   "veranstalter": "",
-   "time": "16.30 - 17.30",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.rickenbach-zh.ch/de/veranstaltungen/detail/detail.php?i=1769"
-  },
-  {
-   "gemeinden": [
-    "s"
-   ],
-   "id": "s-3722",
-   "name": "Familienweihnachtsfeier in St. Gabriel",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "",
-   "veranstalter": "",
-   "time": "",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.schwerzenbach.ch/aktuelles/veranstaltungskalender/?tx_bssevents_calendar%5Baction%5D=detail&tx_bssevents_calendar%5Bappointment%5D=3722&tx_bssevents_calendar%5Bcontroller%5D=Event&cHash=f8b5be8ff4745a4c17cd9e236869d9fe4db76d1267e5730a5392376556bef54f"
-  },
-  {
-   "gemeinden": [
-    "hausenamalbis"
-   ],
-   "id": "hausenamalbis-fa404858",
-   "q": "q-kath",
-   "name": "Familienweihnachtsfeier mit Krippenspiel. Alle Jahre wieder freuen",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Bifangstrasse 4",
-   "veranstalter": "Kath. Pfarrei Herz Jesu",
-   "time": "17.30",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.forum-magazin.ch/hausen-am-albis/agenda/20261224-familienweihnachtsfeier-mit-krippenspiel-alle-jahre-wieder-freuen-404858/"
-  },
-  {
-   "gemeinden": [
-    "mettmenstetten"
-   ],
-   "id": "mettmenstetten-fa399618",
-   "q": "q-kath",
-   "name": "Familienweihnachtsfeier mit Schattenspiel",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "R\\u00fcteliweg 4",
-   "veranstalter": "Kath. Pfarrei St. Burkard",
-   "time": "17.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.forum-magazin.ch/mettmenstetten/agenda/20261224-familienweihnachtsfeier-mit-schattenspiel-399618/"
-  },
-  {
-   "gemeinden": [
-    "g"
-   ],
-   "id": "g-fa387723",
-   "q": "q-kath",
-   "name": "Familienweihnachtsgottesdienst mit Krippenspiel",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Landenberghaus",
-   "veranstalter": "Kath. Pfarrei Johannes XXIII",
-   "time": "17.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.forum-magazin.ch/greifensee/agenda/20261224-familienweihnachtsgottesdienst-mit-krippenspiel-387723/"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-fa405332",
-   "q": "q-kath",
-   "name": "Familienwortgottesdienst mit Weihnachtsmusical, Kirche St. Anton",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Neptunstrasse 70",
-   "veranstalter": "Kath. Pfarrei St. Anton",
-   "time": "17.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.forum-magazin.ch/zuerich-hottingen/agenda/20261224-familienwortgottesdienst-mit-weihnachtsmusical-kirche-st-anton-405332/"
-  },
-  {
-   "gemeinden": [
-    "hettlingen"
-   ],
-   "id": "hettlingen-7848577",
-   "name": "Familiewiehnacht",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Kirche",
-   "veranstalter": "Ref. Kirche Hettlingen",
-   "time": "15.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.hettlingen.ch/_rte/anlass/7848577",
-   "w": "https://www.ref-hettlingen.ch"
-  },
-  {
-   "gemeinden": [
-    "maschwanden"
-   ],
-   "id": "maschwanden-923-2026-12-24",
-   "name": "Fiire mit de Chliine Familienweihnacht",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Maschwanden",
-   "veranstalter": "",
-   "time": "17.00 - 18.00",
-   "age": {
-    "min": 0,
-    "max": 4,
-    "label": "Kleinkinder mit Eltern"
-   },
-   "url": "https://www.maschwanden.ch/de/veranstaltungen/detail/detail.php?i=923",
-   "w": "https://www.amtliche-nachrichten.ch/maschwanden"
-  },
-  {
-   "gemeinden": [
-    "dielsdorf"
-   ],
-   "id": "dielsdorf-fa381174",
-   "q": "q-kath",
-   "name": "Fiire mit de Chliine Wiehnacht",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Kapelle Niederweningen",
-   "veranstalter": "Kath. Pfarrei St. Paulus",
-   "time": "16.30",
-   "age": {
-    "min": 0,
-    "max": 4,
-    "label": "Kleinkinder mit Eltern"
-   },
-   "url": "https://www.forum-magazin.ch/dielsdorf/agenda/20261224-fiire-mit-de-chliine-wiehnacht-381174/"
-  },
-  {
-   "gemeinden": [
-    "a"
-   ],
-   "id": "a-fa399192",
-   "q": "q-kath",
-   "name": "Fiire mit de Chliine zu Weihnachten in Uetikon",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Hasenackerstrasse 19",
-   "veranstalter": "Kath. Pfarrei St. Stephan",
-   "time": "10.00",
-   "age": {
-    "min": 0,
-    "max": 4,
-    "label": "Kleinkinder mit Eltern"
-   },
-   "url": "https://www.forum-magazin.ch/maennedorf/agenda/20261224-fiire-mit-de-chliine-zu-weihnachten-in-uetikon-399192/"
-  },
-  {
-   "gemeinden": [
-    "pfaeffikon"
-   ],
-   "id": "pfaeffikon-lc4909467",
-   "q": "q-localcities",
-   "name": "Gemeinsam Weihnachten feiern",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Reformiertes Kirchgemeindehaus Pfäffikon ZH, 8330 Pfäffikon ZH",
-   "veranstalter": "",
-   "time": "18.00 - 22.00",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/pfaeffikon/489/4909467"
-  },
-  {
-   "gemeinden": [
-    "il"
-   ],
-   "id": "il-fa369328",
-   "q": "q-kath",
-   "name": "Heiligabend für Familien",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Birchstrasse 20",
-   "veranstalter": "Kath. Pfarrei St. Martin",
-   "time": "17.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.forum-magazin.ch/effretikon/agenda/20261224-heiligabend-fur-familien-369328/"
-  },
-  {
-   "gemeinden": [
-    "u"
-   ],
-   "id": "u-7786777",
-   "name": "Heiligabend und Weihnachten",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Evang.-ref. Kirche Uster",
-   "veranstalter": "Reformierte Kirche Uster",
-   "time": "17.00",
-   "age": null,
-   "url": "https://www.uster.ch/_rte/anlass/7786777",
-   "w": "https://www.refuster.ch"
-  },
-  {
-   "gemeinden": [
-    "waedenswil"
-   ],
-   "id": "waedenswil-fa384178",
-   "q": "q-kath",
-   "name": "Hl. Messe mit Krippenspiel, Hütten",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Etzelstrasse 3",
-   "veranstalter": "Kath. Pfarrei Heilige Familie / Heiliger Jakobus",
-   "time": "17.00",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/schoenenberg/agenda/20261224-hl-messe-mit-krippenspiel-hutten-384178/"
-  },
-  {
-   "gemeinden": [
-    "l"
-   ],
-   "id": "l-6026-12021",
-   "name": "Kath. Kirche: Familienweihnacht",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Rennweg 35",
-   "veranstalter": "Kath. Kirche",
-   "time": "17.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.herrliberg.ch/leben/freizeit/veranstaltungen.html/288/event/6026/eventdate/12021",
-   "w": "https://www.kath-herrliberg.ch"
-  },
-  {
-   "gemeinden": [
-    "oberrieden"
-   ],
-   "id": "oberrieden-7311-2026-12-24",
-   "name": "Kinder- und Familiengottesdienst mit Krippenspiel: «Die Suche nach dem Weihnachtsstern...»",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "",
-   "veranstalter": "",
-   "time": "17.00 - 18.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.oberrieden.ch/events/7311",
-   "w": "http://www.kath-oberrieden.ch"
-  },
-  {
-   "gemeinden": [
-    "embrach"
-   ],
-   "id": "embrach-fa381179",
-   "q": "q-kath",
-   "name": "Kinder- und Familienweihnacht mit Krippenspiel",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Steinackerweg 22",
-   "veranstalter": "Kath. Pfarrei St. Petrus",
-   "time": "16.30",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.forum-magazin.ch/embrach/agenda/20261224-kinder-und-familienweihnacht-mit-krippenspiel-381179/"
-  },
-  {
-   "gemeinden": [
-    "benken"
-   ],
-   "id": "benken-7792165",
-   "name": "Kindermette am Heilig Abend",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Pfarrkirche",
-   "veranstalter": "Pfarrei Benken",
-   "time": "16.30 - 17.30",
-   "age": null,
-   "url": "https://www.benken.ch/_rte/anlass/7792165",
-   "w": "http://kath-gaster.ch"
-  },
-  {
-   "gemeinden": [
-    "glattfelden"
-   ],
-   "id": "glattfelden-fa408605",
-   "q": "q-kath",
-   "name": "Kindermette und Eucharistiefeier mit Krippenspiel",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Kirche Rafz",
-   "veranstalter": "Kath. Pfarrei St. Josef / Judas Thaddäus / Maria Magdalena",
-   "time": "17.00",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/eglisau/agenda/20261224-kindermette-und-eucharistiefeier-mit-krippenspiel-408605/"
-  },
-  {
-   "gemeinden": [
-    "aesch"
-   ],
-   "id": "aesch-fa349340",
-   "q": "q-kath",
-   "name": "Kinderweihnacht",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "St. Michael",
-   "veranstalter": "Kath. Pfarrei St. Martin / St. Michael",
-   "time": "17.00",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/birmensdorf/agenda/20261224-kinderweihnacht-349340/"
-  },
-  {
-   "gemeinden": [
-    "bassersdorf"
-   ],
-   "id": "bassersdorf-fa381208",
-   "q": "q-kath",
-   "name": "Kinderweihnacht",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "\\u00c4ussere Auenstrasse 3",
-   "veranstalter": "Kath. Pfarrei St. Franziskus",
-   "time": "17.00",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/bassersdorf/agenda/20261224-kinderweihnacht-381208/"
-  },
-  {
-   "gemeinden": [
-    "wa"
-   ],
-   "id": "wa-7831447",
-   "name": "Kinderweihnacht",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Kath. Kirche",
-   "veranstalter": "Kath. Pfarrei Wald",
-   "time": "16.30 - 17.00",
-   "age": null,
-   "url": "https://www.wald-zh.ch/_rte/anlass/7831447",
-   "w": "http://www.pfarrei-wald.ch"
-  },
-  {
-   "gemeinden": [
-    "hb"
-   ],
-   "id": "hb-fa402923",
-   "q": "q-kath",
-   "name": "Kinderweihnachts-Gottesdienst mit Chinder-/Jugendchor",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "R\\u00fctistrasse 24",
-   "veranstalter": "Kath. Pfarrei St. Niklaus",
-   "time": "16.00",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/hombrechtikon/agenda/20261224-kinderweihnachts-gottesdienst-mit-chinder-jugendchor-402923/"
-  },
-  {
-   "gemeinden": [
-    "kappelamalbis"
-   ],
-   "id": "kappelamalbis-lc4903061",
-   "q": "q-localcities",
-   "name": "Klostertage Weihnachten",
-   "von": "2026-12-24",
-   "bis": "2026-12-26",
-   "ort": "Kloster Kappel, 8926 Kappel am Albis",
-   "veranstalter": "",
-   "time": "12.00 - 13.30",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/kappel-am-albis/21/4903061",
-   "w": "https://www.klosterkappel.ch/de/form/klostertage-weihnachten"
-  },
-  {
-   "gemeinden": [
-    "opfikon"
-   ],
-   "id": "opfikon-fa390296",
-   "q": "q-kath",
-   "name": "Krippenfeier für Kinder und Erwachsene",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Wallisellerstrasse 20",
-   "veranstalter": "Kath. Pfarrei St. Anna",
-   "time": "16.30",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/glattbrugg/agenda/20261224-krippenfeier-fur-kinder-und-erwachsene-390296/"
-  },
-  {
-   "gemeinden": [
-    "richterswil"
-   ],
-   "id": "richterswil-7796500",
-   "name": "Krippenspiel",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Reformierte Kirche Richterswil",
-   "veranstalter": "Reformierte Kirche Richterswil",
-   "time": "17.00",
-   "age": {
-    "min": 3,
-    "max": 12,
-    "label": "ab 3 Jahren"
-   },
-   "url": "https://www.richterswil.ch/_rte/anlass/7796500",
-   "w": "https://www.refrichterswil.ch/"
-  },
-  {
-   "gemeinden": [
-    "kloten"
-   ],
-   "id": "kloten-fa381200",
-   "q": "q-kath",
-   "name": "Krippenspiel «D’ Ängel wänd no bliibe»",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Rosenweg 7",
-   "veranstalter": "Kath. Pfarrei Christkönig",
-   "time": "17.00",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/kloten/agenda/20261224-krippenspiel-d-angel-wand-no-bliibe-381200/"
-  },
-  {
-   "gemeinden": [
-    "embrach"
-   ],
-   "id": "embrach-fa381180",
-   "q": "q-kath",
-   "name": "Krippenspiel Generalprobe",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Steinackerweg 22",
-   "veranstalter": "Kath. Pfarrei St. Petrus",
-   "time": "15.00",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/embrach/agenda/20261224-krippenspiel-generalprobe-381180/"
-  },
-  {
-   "gemeinden": [
-    "kilchberg"
-   ],
-   "id": "kilchberg-fa408846",
-   "q": "q-kath",
-   "name": "Krippenspiel zu Weihnachten",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Pfarreizentrum und Kirche St.Elisabeth",
-   "veranstalter": "Kath. Pfarrei St. Elisabeth",
-   "time": "17.00",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/kilchberg/agenda/20261224-krippenspiel-zu-weihnachten-408846/"
-  },
-  {
-   "gemeinden": [
-    "du"
-   ],
-   "id": "du-lc4879115",
-   "q": "q-localcities",
-   "name": "Meiers Weihnachtszauber",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Garten-Center Meier, 8635 Dürnten",
-   "veranstalter": "",
-   "time": "09.00 - 17.00",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/duernten/329/4879115",
-   "w": "https://www.gartencenter-meier.ch/event/1062/meiers-weihnachtszauber"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-fa410049",
-   "q": "q-kath",
-   "name": "Nativity Play",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "St. Anton",
-   "veranstalter": "Kath. Pfarrei English Speaking Catholic Mission",
-   "time": "19.00",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/english-speaking-mission/agenda/20261224-nativity-play-410049/"
-  },
-  {
-   "gemeinden": [
-    "winterthur"
-   ],
-   "id": "winterthur-kt22371-0",
-   "name": "Offene Weihnachten Seen (für Angemeldete)",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Reformierte Kirche Seen",
-   "veranstalter": "",
-   "time": "18.30 - 20.15",
-   "age": null,
-   "url": "https://www.kinderthur.ch/events/familien-weihnachtsfeier-an-heiligabend-in-seen/"
-  },
-  {
-   "gemeinden": [
-    "winterthur"
-   ],
-   "id": "winterthur-kt33711-0",
-   "name": "Offenes Weihnachtsessen Ref. Kirche Mattenbach",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Zwinglikirche",
-   "veranstalter": "",
-   "time": "18.30",
-   "age": null,
-   "url": "https://www.kinderthur.ch/events/offenes-weihnachtsessen-ref-kirche-mattenbach/"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-lc4925391",
-   "q": "q-localcities",
-   "name": "Polarzauber",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Hauptbahnhof Zürich, 8001 Zürich",
-   "veranstalter": "",
-   "time": "",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4925391",
-   "w": "https://polarzauber.ch/de/"
-  },
-  {
-   "gemeinden": [
-    "l"
-   ],
-   "id": "l-5883-11929",
-   "name": "Ref. Kirche: Familiengottesdienst",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "",
-   "veranstalter": "Reformierte Kirche Herrliberg",
-   "time": "17.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.herrliberg.ch/leben/freizeit/veranstaltungen.html/288/event/5883/eventdate/11929"
-  },
-  {
-   "gemeinden": [
-    "dachsen"
-   ],
-   "id": "dachsen-gtwFicXA--202612241300",
-   "q": "q-weinland",
-   "name": "Rentier- Adventsweg",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Dachsen, Mühlenbachhof",
-   "veranstalter": "",
-   "time": "13.00 - 22.00",
-   "age": null,
-   "url": "https://www.zuercher-weinland.ch/veranstaltung/wFicXA--202612241300/"
-  },
-  {
-   "gemeinden": [
-    "buelach"
-   ],
-   "id": "buelach-7919905",
-   "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Marktgasse 33",
-   "veranstalter": "CityQuest-Games",
-   "time": "23.59",
-   "age": {
-    "min": 4,
-    "max": 10,
-    "label": "4 bis 10 Jahre"
-   },
-   "url": "https://www.buelach.ch/_rte/anlass/7919905",
-   "w": "https://eventfrog.ch/de/p/freizeit-ausfluege/gruppen-spiele/rettet-zauberschueler-elian-das-magische-kinder-abenteuer-buelach-7539134260717870642.html"
-  },
-  {
-   "gemeinden": [
-    "u"
-   ],
-   "id": "u-7786720",
-   "name": "Shaun das Schaf - Spuk im Kürbisfeld",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "qtopia",
-   "veranstalter": "qtopia",
-   "time": "14.30",
-   "age": null,
-   "url": "https://www.uster.ch/_rte/anlass/7786720",
-   "w": "http://www.qtopia.ch"
-  },
-  {
-   "gemeinden": [
-    "urdorf"
-   ],
-   "id": "urdorf-lc4825023",
-   "q": "q-localcities",
-   "name": "Urdorfer Adventsfenster 2026",
-   "von": "2026-12-24",
-   "bis": "2027-01-06",
-   "ort": "Gem&auml;ss &Uuml;bersichtsplan auf dem Flyer, 8902 Urdorf",
-   "veranstalter": "",
-   "time": "18.00",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/urdorf/617/4825023",
-   "w": "http://www.urdorf.ch"
-  },
-  {
-   "gemeinden": [
-    "v"
-   ],
-   "id": "v-fa409354",
-   "q": "q-kath",
-   "name": "Vorprobe Krippenspiel",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Feldhofstrasse 25",
-   "veranstalter": "Kath. Pfarrei Bruder Klaus",
-   "time": "15.30",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/volketswil/agenda/20261224-vorprobe-krippenspiel-409354/"
-  },
-  {
-   "gemeinden": [
-    "staefa"
-   ],
-   "id": "staefa-fa393897",
-   "q": "q-kath",
-   "name": "Weihnachts-Familien-Wortgottesdienst mit Aufführung",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Kreuzstrasse 15",
-   "veranstalter": "Kath. Pfarrei St. Verena",
-   "time": "16.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.forum-magazin.ch/staefa/agenda/20261224-weihnachts-familien-wortgottesdienst-mit-auffuhrung-393897/"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-fa403001",
-   "q": "q-kath",
-   "name": "Weihnachts-Krippenspiel",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Guthirtstrasse 3-7",
-   "veranstalter": "Kath. Pfarrei Guthirt",
-   "time": "16.30",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/zuerich-wipkingen/agenda/20261224-weihnachts-krippenspiel-403001/"
-  },
-  {
-   "gemeinden": [
-    "stammheim"
-   ],
-   "id": "stammheim-7928353",
-   "name": "Weihnachtsfeier für Familien",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Ref. Kirche Unterstammheim",
-   "veranstalter": "Ref. Kirche Stammheim",
-   "time": "17.00 - 18.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.stammheim.ch/_rte/anlass/7928353",
-   "w": "https://www.kirche-stammheim.ch/angebote/gottesdienste/"
-  },
-  {
-   "gemeinden": [
-    "flurlingen"
-   ],
-   "id": "flurlingen-7233692",
-   "name": "Weihnachtsfeier für Klein und Gross",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Kirche Laufen am Rheinfall",
-   "veranstalter": "Refomierte Kirchgemeinde Laufen am Rheinfall",
-   "time": "17.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.flurlingen.ch/_rte/anlass/7233692",
-   "w": "https://www.kircheamrheinfall.ch"
-  },
-  {
-   "gemeinden": [
-    "s"
-   ],
-   "id": "s-3694",
-   "name": "Weihnachtsfeier für KLEIN und gross am Heiligabend",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "",
-   "veranstalter": "",
-   "time": "",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.schwerzenbach.ch/aktuelles/veranstaltungskalender/?tx_bssevents_calendar%5Baction%5D=detail&tx_bssevents_calendar%5Bappointment%5D=3694&tx_bssevents_calendar%5Bcontroller%5D=Event&cHash=8cbe49a701608132eeaad636d5f1d572db26ad0e505c54b4741ec89cfd5c0c5e"
-  },
-  {
-   "gemeinden": [
-    "d"
-   ],
-   "id": "d-7933651",
-   "name": "Weihnachtsfeier für KLEIN und gross am Heiligabend in Schwerzenbach",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Evang.-ref. Kirche Wil",
-   "veranstalter": "Evang.-ref. Kirchgemeinde Dübendorf",
-   "time": "17.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.duebendorf.ch/_rte/anlass/7933651",
-   "w": "https://esteuern.egov-service.ch/de/zh"
-  },
-  {
-   "gemeinden": [
-    "benken"
-   ],
-   "id": "benken-7638772",
-   "name": "Weihnachtsfilm",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "neuer Dorfsaal",
-   "veranstalter": "Jugendteam Benken (JTB)",
-   "time": "13.30",
-   "age": null,
-   "url": "https://www.benken.ch/_rte/anlass/7638772",
-   "w": "https://jtb.ch/"
-  },
-  {
-   "gemeinden": [
-    "v"
-   ],
-   "id": "v-fa381210",
-   "q": "q-kath",
-   "name": "Weihnachtsgottesdienst mit Krippenspiel",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Feldhofstrasse 25",
-   "veranstalter": "Kath. Pfarrei Bruder Klaus",
-   "time": "17.00",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/volketswil/agenda/20261224-weihnachtsgottesdienst-mit-krippenspiel-381210/"
-  },
-  {
-   "gemeinden": [
-    "d"
-   ],
-   "id": "d-lc4938757",
-   "q": "q-localcities",
-   "name": "Weihnachtskrippe im Gfenn",
-   "von": "2026-12-24",
-   "bis": "2026-12-27",
-   "ort": "Lazariterkirche, 8600 Dübendorf",
-   "veranstalter": "",
-   "time": "15.30 - 17.00",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/duebendorf/497/4938757"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-lc4867177",
-   "q": "q-localcities",
-   "name": "Weihnachtsmarkt am Münsterhof",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "8001 Zürich",
-   "veranstalter": "",
-   "time": "11.00 - 21.30",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4867177",
-   "w": "https://www.Zuerich-weihnachtsmarkt.ch"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-lc4928353",
-   "q": "q-localcities",
-   "name": "Weihnachtsmenü im Zunfthaus zur Zimmerleuten",
-   "von": "2026-12-24",
-   "bis": "2026-12-26",
-   "ort": "Zunfthaus zur Zimmerleuten, 8001 Zürich",
-   "veranstalter": "",
-   "time": "11.30 - 14.00",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4928353",
-   "w": "https://zunfthaus-zimmerleuten.ch/weihnachten/"
-  },
-  {
-   "gemeinden": [
-    "u"
-   ],
-   "id": "u-lc4940487",
-   "q": "q-localcities",
-   "name": "WeihnachtsWunderWellen - 5 Rhythmen",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "FRJZ, 8610 Uster",
-   "veranstalter": "",
-   "time": "19.00 - 21.00",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/uster/513/4940487",
-   "w": "https://eventfrog.ch/de/p/tanz/tanz/weihnachtswunderwellen-uster-7520033398385061020.html"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-lc4906693",
-   "q": "q-localcities",
-   "name": "Weihnachtszauber im Sonnenberg",
-   "von": "2026-12-24",
-   "bis": "2026-12-25",
-   "ort": "Sonnenberg Restaurant, 8032 Zürich",
-   "veranstalter": "",
-   "time": "",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4906693",
-   "w": "https://www.sonnenberg-zurich.ch/weihnachten/"
-  },
-  {
-   "gemeinden": [
-    "dietikon"
-   ],
-   "id": "dietikon-lc4807805",
-   "q": "q-localcities",
-   "name": "Weihnachtszauber im Stall",
-   "von": "2026-12-24",
-   "bis": "2026-12-25",
-   "ort": "Freizeitanlage Chrüzacher, 8953 Dietikon",
-   "veranstalter": "",
-   "time": "15.00 - 17.00",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/dietikon/629/4807805",
-   "w": "https://www.dietikon.ch/freizeitanlage-chruezacher"
-  },
-  {
-   "gemeinden": [
-    "dachsen"
-   ],
-   "id": "dachsen-gti4YED2--202612241200",
-   "q": "q-weinland",
-   "name": "Winterzauber",
-   "von": "2026-12-24",
-   "bis": "2026-12-24",
-   "ort": "Dachsen, Schloss Laufen am Rheinfall",
-   "veranstalter": "",
-   "time": "12.00 - 18.00",
-   "age": null,
-   "url": "https://www.zuercher-weinland.ch/veranstaltung/i4YED2--202612241200/"
   },
   {
    "gemeinden": [
@@ -3130,6 +1487,22 @@
   },
   {
    "gemeinden": [
+    "kappelamalbis"
+   ],
+   "id": "kappelamalbis-lc4903061",
+   "q": "q-localcities",
+   "name": "Klostertage Weihnachten",
+   "von": "2026-12-25",
+   "bis": "2026-12-26",
+   "ort": "Kloster Kappel, 8926 Kappel am Albis",
+   "veranstalter": "",
+   "time": "12.00 - 13.30",
+   "age": null,
+   "url": "https://www.localcities.ch/de/veranstaltungen/kappel-am-albis/21/4903061",
+   "w": "https://www.klosterkappel.ch/de/form/klostertage-weihnachten"
+  },
+  {
+   "gemeinden": [
     "winterthur"
    ],
    "id": "winterthur-fa402611",
@@ -3208,6 +1581,22 @@
   },
   {
    "gemeinden": [
+    "urdorf"
+   ],
+   "id": "urdorf-lc4825023",
+   "q": "q-localcities",
+   "name": "Urdorfer Adventsfenster 2026",
+   "von": "2026-12-25",
+   "bis": "2027-01-06",
+   "ort": "Gem&auml;ss &Uuml;bersichtsplan auf dem Flyer, 8902 Urdorf",
+   "veranstalter": "",
+   "time": "18.00",
+   "age": null,
+   "url": "https://www.localcities.ch/de/veranstaltungen/urdorf/617/4825023",
+   "w": "http://www.urdorf.ch"
+  },
+  {
+   "gemeinden": [
     "r"
    ],
    "id": "r-/2026-12-25Waldhof Gu",
@@ -3236,6 +1625,69 @@
    "time": "17.30 - 20.30",
    "age": null,
    "url": "https://www.hof-narr.ch/kalender/2025/12/25/weihnachten-fr-alleinstehende-29mac"
+  },
+  {
+   "gemeinden": [
+    "d"
+   ],
+   "id": "d-lc4938757",
+   "q": "q-localcities",
+   "name": "Weihnachtskrippe im Gfenn",
+   "von": "2026-12-25",
+   "bis": "2026-12-27",
+   "ort": "Lazariterkirche, 8600 Dübendorf",
+   "veranstalter": "",
+   "time": "14.30 - 16.00",
+   "age": null,
+   "url": "https://www.localcities.ch/de/veranstaltungen/duebendorf/497/4938757"
+  },
+  {
+   "gemeinden": [
+    "zuerich"
+   ],
+   "id": "zuerich-lc4928353",
+   "q": "q-localcities",
+   "name": "Weihnachtsmenü im Zunfthaus zur Zimmerleuten",
+   "von": "2026-12-25",
+   "bis": "2026-12-26",
+   "ort": "Zunfthaus zur Zimmerleuten, 8001 Zürich",
+   "veranstalter": "",
+   "time": "11.30 - 14.00",
+   "age": null,
+   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4928353",
+   "w": "https://zunfthaus-zimmerleuten.ch/weihnachten/"
+  },
+  {
+   "gemeinden": [
+    "zuerich"
+   ],
+   "id": "zuerich-lc4906693",
+   "q": "q-localcities",
+   "name": "Weihnachtszauber im Sonnenberg",
+   "von": "2026-12-25",
+   "bis": "2026-12-25",
+   "ort": "Sonnenberg Restaurant, 8032 Zürich",
+   "veranstalter": "",
+   "time": "",
+   "age": null,
+   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4906693",
+   "w": "https://www.sonnenberg-zurich.ch/weihnachten/"
+  },
+  {
+   "gemeinden": [
+    "dietikon"
+   ],
+   "id": "dietikon-lc4807805",
+   "q": "q-localcities",
+   "name": "Weihnachtszauber im Stall",
+   "von": "2026-12-25",
+   "bis": "2026-12-25",
+   "ort": "Freizeitanlage Chrüzacher, 8953 Dietikon",
+   "veranstalter": "",
+   "time": "15.00 - 17.00",
+   "age": null,
+   "url": "https://www.localcities.ch/de/veranstaltungen/dietikon/629/4807805",
+   "w": "https://www.dietikon.ch/freizeitanlage-chruezacher"
   },
   {
    "gemeinden": [
@@ -3294,6 +1746,22 @@
    "time": "09.00 - 17.30",
    "age": null,
    "url": "https://www.stadt-zuerich.ch/de/aktuell/veranstaltungen/umwelt-und-energie/gruenagenda/vernetzte-natur-lebenswerte-stadt.html?calentry=297"
+  },
+  {
+   "gemeinden": [
+    "zuerich"
+   ],
+   "id": "zuerich-lc4764069",
+   "q": "q-localcities",
+   "name": "Circus Conelli 2026 - Das Original",
+   "von": "2026-12-26",
+   "bis": "2026-12-31",
+   "ort": "Restaurant Bauschänzli, 8001 Zürich",
+   "veranstalter": "",
+   "time": "11.00",
+   "age": null,
+   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4764069",
+   "w": "https://www.ticketcorner.ch/artist/circus-conelli/?affiliate=GUI&utm_source=GUI&utm_medium=dp&utm_campaign=guidle"
   },
   {
    "gemeinden": [
@@ -5845,21 +4313,6 @@
   },
   {
    "gemeinden": [
-    "benken"
-   ],
-   "id": "benken-7892995",
-   "name": "Wunschphase Ferienpass 2027",
-   "von": "2027-01-04",
-   "bis": "2026-12-24",
-   "ort": "diverse",
-   "veranstalter": "Ferienpass Gaster",
-   "time": "",
-   "age": null,
-   "url": "https://www.benken.ch/_rte/anlass/7892995",
-   "w": "https://gaster.feriennet.projuventute.ch/"
-  },
-  {
-   "gemeinden": [
     "andelfingen"
    ],
    "id": "andelfingen-gtNwiu2V--202701051700",
@@ -6963,7 +5416,7 @@
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4605-63525",
+   "id": "horgen-4605-63646",
    "name": "ElKi-Singen",
    "von": "2027-01-07",
    "bis": "2027-01-07",
@@ -6975,7 +5428,7 @@
     "max": 4,
     "label": "Kleinkinder mit Eltern"
    },
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4605/eventdate/63525",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4605/eventdate/63646",
    "w": "https://refhorgen.ch/veranstaltung/64952"
   },
   {
@@ -10515,7 +8968,7 @@
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4606-63526",
+   "id": "horgen-4606-63647",
    "name": "ElKi-Singen",
    "von": "2027-01-14",
    "bis": "2027-01-14",
@@ -10527,7 +8980,7 @@
     "max": 4,
     "label": "Kleinkinder mit Eltern"
    },
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4606/eventdate/63526",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4606/eventdate/63647",
    "w": "https://refhorgen.ch/veranstaltung/64953"
   },
   {
@@ -11720,7 +10173,7 @@
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-3653-63418",
+   "id": "horgen-3653-63539",
    "name": "Ausstellung LEGO Stadt",
    "von": "2027-01-17",
    "bis": "2027-01-17",
@@ -11732,7 +10185,7 @@
     "max": 12,
     "label": "8 bis 12 Jahre"
    },
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/3653/eventdate/63418",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/3653/eventdate/63539",
    "w": "https://refhorgen.ch/veranstaltung/61657"
   },
   {
@@ -12174,6 +10627,26 @@
    "time": "14.00 - 16.00",
    "age": null,
    "url": "https://www.stadt-zuerich.ch/nonam/de/veranstaltungen/biber.html?calentry=1"
+  },
+  {
+   "gemeinden": [
+    "zuerich"
+   ],
+   "id": "zuerich-kd32126-2027-01-17",
+   "q": "q-kindaling",
+   "name": "Wenn die Trommel ruft...",
+   "von": "2027-01-17",
+   "bis": "2027-01-17",
+   "ort": "Zürich Seefeld",
+   "veranstalter": "NONAM",
+   "time": "",
+   "age": {
+    "min": 6,
+    "max": 10,
+    "label": "6 bis 10 Jahre"
+   },
+   "url": "https://www.kindaling.de/sonstige-veranstaltungen/wenn-die-trommel-ruft/zuerich-seefeld",
+   "w": "http://www.nonam.ch"
   },
   {
    "gemeinden": [
@@ -13607,7 +12080,7 @@
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4607-63527",
+   "id": "horgen-4607-63648",
    "name": "ElKi-Singen",
    "von": "2027-01-21",
    "bis": "2027-01-21",
@@ -13619,7 +12092,7 @@
     "max": 4,
     "label": "Kleinkinder mit Eltern"
    },
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4607/eventdate/63527",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4607/eventdate/63648",
    "w": "https://refhorgen.ch/veranstaltung/64954"
   },
   {
@@ -16274,7 +14747,7 @@
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4608-63528",
+   "id": "horgen-4608-63649",
    "name": "ElKi-Singen",
    "von": "2027-01-28",
    "bis": "2027-01-28",
@@ -16286,7 +14759,7 @@
     "max": 4,
     "label": "Kleinkinder mit Eltern"
    },
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4608/eventdate/63528",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4608/eventdate/63649",
    "w": "https://refhorgen.ch/veranstaltung/64955"
   },
   {
@@ -19042,7 +17515,7 @@
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4609-63529",
+   "id": "horgen-4609-63650",
    "name": "ElKi-Singen",
    "von": "2027-02-04",
    "bis": "2027-02-04",
@@ -19054,7 +17527,7 @@
     "max": 4,
     "label": "Kleinkinder mit Eltern"
    },
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4609/eventdate/63529",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4609/eventdate/63650",
    "w": "https://refhorgen.ch/veranstaltung/64956"
   },
   {
@@ -20400,16 +18873,16 @@
    "gemeinden": [
     "i"
    ],
-   "id": "i-fa413426",
-   "q": "q-kath",
+   "id": "i-7937551",
    "name": "Chinderfiir",
    "von": "2027-02-07",
    "bis": "2027-02-07",
-   "ort": "Martinszentrum: grosser Saal",
-   "veranstalter": "Kath. Pfarrei St. Martin",
+   "ort": "Martinszentrum",
+   "veranstalter": "Katholische Kirche Meilen",
    "time": "10.30",
    "age": null,
-   "url": "https://www.forum-magazin.ch/meilen/agenda/20270207-chinderfiir-413426/"
+   "url": "https://www.meilen.ch/_rte/anlass/7937551",
+   "w": "https://kath-meilen.ch"
   },
   {
    "gemeinden": [
@@ -21493,7 +19966,7 @@
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4610-63530",
+   "id": "horgen-4610-63651",
    "name": "ElKi-Singen",
    "von": "2027-02-11",
    "bis": "2027-02-11",
@@ -21505,7 +19978,7 @@
     "max": 4,
     "label": "Kleinkinder mit Eltern"
    },
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4610/eventdate/63530",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4610/eventdate/63651",
    "w": "https://refhorgen.ch/veranstaltung/64957"
   },
   {
@@ -24009,7 +22482,7 @@
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4405-63515",
+   "id": "horgen-4405-63636",
    "name": "Winterwoche für Familien mit Kindern, Enkeln und Jugendlichen 2.0",
    "von": "2027-02-19",
    "bis": "2027-02-24",
@@ -24021,7 +22494,7 @@
     "max": 12,
     "label": "Familien, alle Alter"
    },
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4405/eventdate/63515",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4405/eventdate/63636",
    "w": "https://www.sonne-bezau.at/"
   },
   {
@@ -24715,36 +23188,6 @@
    "time": "",
    "age": null,
    "url": "https://www.opfikon.ch/_rte/anlass/7936393"
-  },
-  {
-   "gemeinden": [
-    "il"
-   ],
-   "id": "il-fa421164",
-   "q": "q-kath",
-   "name": "ChÃ¤ferburg",
-   "von": "2027-02-24",
-   "bis": "2027-02-24",
-   "ort": "Birchstrasse 20",
-   "veranstalter": "Kath. Pfarrei St. Martin",
-   "time": "09.30",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/effretikon/agenda/20270224-chaferburg-421164/"
-  },
-  {
-   "gemeinden": [
-    "il"
-   ],
-   "id": "il-fa405695",
-   "q": "q-kath",
-   "name": "Chäferburg",
-   "von": "2027-02-24",
-   "bis": "2027-02-24",
-   "ort": "Birchstrasse 20",
-   "veranstalter": "Kath. Pfarrei St. Martin",
-   "time": "09.30",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/effretikon/agenda/20270224-chaferburg-405695/"
   },
   {
    "gemeinden": [
@@ -25454,25 +23897,6 @@
   },
   {
    "gemeinden": [
-    "winterthur"
-   ],
-   "id": "winterthur-lc4914035",
-   "q": "q-localcities",
-   "name": "Theaterfest- MINIMUM",
-   "von": "2027-02-26",
-   "bis": "2027-02-26",
-   "ort": "8400 Winterthur",
-   "veranstalter": "",
-   "time": "09.15 - 09.45",
-   "age": {
-    "min": 3,
-    "max": 12,
-    "label": "ab 3 Jahren"
-   },
-   "url": "https://www.localcities.ch/de/veranstaltungen/winterthur/585/4914035"
-  },
-  {
-   "gemeinden": [
     "zuerich"
    ],
    "id": "zuerich-fa391594",
@@ -25774,7 +24198,7 @@
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4483-63426",
+   "id": "horgen-4483-63547",
    "name": "Kolibri-Familiengottesdienst",
    "von": "2027-02-28",
    "bis": "2027-02-28",
@@ -25786,7 +24210,7 @@
     "max": 12,
     "label": "Familien, alle Alter"
    },
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4483/eventdate/63426",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4483/eventdate/63547",
    "w": "https://refhorgen.ch/veranstaltung/62184"
   },
   {
@@ -26522,21 +24946,6 @@
   },
   {
    "gemeinden": [
-    "il"
-   ],
-   "id": "il-fa405696",
-   "q": "q-kath",
-   "name": "Chäferburg",
-   "von": "2027-03-03",
-   "bis": "2027-03-03",
-   "ort": "Birchstrasse 20",
-   "veranstalter": "Kath. Pfarrei St. Martin",
-   "time": "09.30",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/effretikon/agenda/20270303-chaferburg-405696/"
-  },
-  {
-   "gemeinden": [
     "kloten"
    ],
    "id": "kloten-7736059",
@@ -26549,21 +24958,6 @@
    "age": null,
    "url": "https://www.kloten.ch/_rte/anlass/7736059",
    "w": "http://www.schluefweg.ch/"
-  },
-  {
-   "gemeinden": [
-    "il"
-   ],
-   "id": "il-fa421173",
-   "q": "q-kath",
-   "name": "ChnÃ¶pflisinge - ChÃ¤ferburg",
-   "von": "2027-03-03",
-   "bis": "2027-03-03",
-   "ort": "Birchstrasse 20",
-   "veranstalter": "Kath. Pfarrei St. Martin",
-   "time": "09.30",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/effretikon/agenda/20270303-chnapflisinge-chaferburg-421173/"
   },
   {
    "gemeinden": [
@@ -26893,7 +25287,7 @@
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4611-63531",
+   "id": "horgen-4611-63652",
    "name": "ElKi-Singen",
    "von": "2027-03-04",
    "bis": "2027-03-04",
@@ -26905,7 +25299,7 @@
     "max": 4,
     "label": "Kleinkinder mit Eltern"
    },
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4611/eventdate/63531",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4611/eventdate/63652",
    "w": "https://refhorgen.ch/veranstaltung/64958"
   },
   {
@@ -27441,7 +25835,7 @@
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4627-63432",
+   "id": "horgen-4627-63553",
    "name": "Gschichtehöck vor Ostern",
    "von": "2027-03-06",
    "bis": "2027-03-06",
@@ -27449,7 +25843,7 @@
    "veranstalter": "",
    "time": "10.00 - 12.00",
    "age": null,
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4627/eventdate/63432",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4627/eventdate/63553",
    "w": "https://refhorgen.ch/veranstaltung/62244"
   },
   {
@@ -28869,7 +27263,7 @@
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4612-63532",
+   "id": "horgen-4612-63653",
    "name": "ElKi-Singen",
    "von": "2027-03-11",
    "bis": "2027-03-11",
@@ -28881,7 +27275,7 @@
     "max": 4,
     "label": "Kleinkinder mit Eltern"
    },
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4612/eventdate/63532",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4612/eventdate/63653",
    "w": "https://refhorgen.ch/veranstaltung/64959"
   },
   {
@@ -30814,14 +29208,13 @@
    "bis": "2027-03-17",
    "ort": "Evang-ref. Kirche Uster",
    "veranstalter": "Reformierte Kirche Uster",
-   "time": "10.00",
+   "time": "",
    "age": {
     "min": 0,
     "max": 4,
     "label": "Kleinkinder mit Eltern"
    },
-   "url": "https://www.uster.ch/_rte/anlass/7911010",
-   "w": "https://www.refuster.ch/fiire-mit-de-chliine"
+   "url": "https://www.uster.ch/_rte/anlass/7911010"
   },
   {
    "gemeinden": [
@@ -31325,7 +29718,7 @@
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4613-63533",
+   "id": "horgen-4613-63654",
    "name": "ElKi-Singen",
    "von": "2027-03-18",
    "bis": "2027-03-18",
@@ -31337,7 +29730,7 @@
     "max": 4,
     "label": "Kleinkinder mit Eltern"
    },
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4613/eventdate/63533",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4613/eventdate/63654",
    "w": "https://refhorgen.ch/veranstaltung/64960"
   },
   {
@@ -32202,7 +30595,7 @@
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4628-63433",
+   "id": "horgen-4628-63554",
    "name": "Gschichtehöck vor Ostern",
    "von": "2027-03-20",
    "bis": "2027-03-20",
@@ -32210,7 +30603,7 @@
    "veranstalter": "",
    "time": "10.00 - 12.00",
    "age": null,
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4628/eventdate/63433",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4628/eventdate/63554",
    "w": "https://refhorgen.ch/gemeindeleben/kinder-und-familie/gschichtehoeck-fiire-mit-de-chliine/"
   },
   {
@@ -32272,10 +30665,9 @@
    "bis": "2027-03-20",
    "ort": "Reformiertes Kirchgemeindehaus Adliswil",
    "veranstalter": "Verein Kinderartikelbörse Adliswil",
-   "time": "9.30 - 11.30",
+   "time": "",
    "age": null,
-   "url": "https://www.adliswil.ch/_rte/anlass/7898203",
-   "w": "http://www.boerse-adliswil.ch."
+   "url": "https://www.adliswil.ch/_rte/anlass/7898203"
   },
   {
    "gemeinden": [
@@ -32891,6 +31283,26 @@
    },
    "url": "https://www.langnauamalbis.ch/_rte/anlass/7830811",
    "w": "https://www.turbinetheater.ch/event/sophia/"
+  },
+  {
+   "gemeinden": [
+    "zuerich"
+   ],
+   "id": "zuerich-kd32126-2027-03-21",
+   "q": "q-kindaling",
+   "name": "Wenn die Trommel ruft...",
+   "von": "2027-03-21",
+   "bis": "2027-03-21",
+   "ort": "Zürich Seefeld",
+   "veranstalter": "NONAM",
+   "time": "",
+   "age": {
+    "min": 6,
+    "max": 10,
+    "label": "6 bis 10 Jahre"
+   },
+   "url": "https://www.kindaling.de/sonstige-veranstaltungen/wenn-die-trommel-ruft/zuerich-seefeld",
+   "w": "http://www.nonam.ch"
   },
   {
    "gemeinden": [
@@ -33546,7 +31958,7 @@
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4614-63534",
+   "id": "horgen-4614-63655",
    "name": "ElKi-Singen",
    "von": "2027-03-25",
    "bis": "2027-03-25",
@@ -33558,7 +31970,7 @@
     "max": 4,
     "label": "Kleinkinder mit Eltern"
    },
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4614/eventdate/63534",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4614/eventdate/63655",
    "w": "https://refhorgen.ch/veranstaltung/64961"
   },
   {
@@ -33869,7 +32281,7 @@
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4626-63431",
+   "id": "horgen-4626-63552",
    "name": "Gschichtehöck vor Ostern",
    "von": "2027-03-27",
    "bis": "2027-03-27",
@@ -33877,38 +32289,8 @@
    "veranstalter": "",
    "time": "10.00 - 12.00",
    "age": null,
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4626/eventdate/63431",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4626/eventdate/63552",
    "w": "https://refhorgen.ch/veranstaltung/62243"
-  },
-  {
-   "gemeinden": [
-    "winterthur"
-   ],
-   "id": "winterthur-fa398899",
-   "q": "q-kath",
-   "name": "Messfeier Osternacht",
-   "von": "2027-03-27",
-   "bis": "2027-03-27",
-   "ort": "W\\u00fclflingerstrasse 181",
-   "veranstalter": "Kath. Pfarrei St. Laurentius",
-   "time": "22.00",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/winterthur-wuelflingen/agenda/20270327-messfeier-osternacht-398899/"
-  },
-  {
-   "gemeinden": [
-    "bassersdorf"
-   ],
-   "id": "bassersdorf-fa398878",
-   "q": "q-kath",
-   "name": "Osterfeuer bewachen",
-   "von": "2027-03-27",
-   "bis": "2027-03-27",
-   "ort": "Pfarreizentrum St. Franziskus",
-   "veranstalter": "Kath. Pfarrei St. Franziskus",
-   "time": "21.00",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/bassersdorf/agenda/20270327-osterfeuer-bewachen-398878/"
   },
   {
    "gemeinden": [
@@ -33931,21 +32313,6 @@
   },
   {
    "gemeinden": [
-    "niederhasli"
-   ],
-   "id": "niederhasli-fa398933",
-   "q": "q-kath",
-   "name": "Chinderchile",
-   "von": "2027-03-28",
-   "bis": "2027-03-28",
-   "ort": "Pfarreizentrum Niederhasli",
-   "veranstalter": "Kath. Pfarrei St. Christophorus",
-   "time": "10.00",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/niederhasli/agenda/20270328-chinderchile-398933/"
-  },
-  {
-   "gemeinden": [
     "knonau"
    ],
    "id": "knonau-4307-3109",
@@ -33961,51 +32328,6 @@
     "label": "Familien, alle Alter"
    },
    "url": "https://www.knonau.ch/dorfleben/freizeit-sport/veranstaltungen/detail.html/516/event/4307/eventdate/3109"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-fa398927",
-   "q": "q-kath",
-   "name": "Kids Church",
-   "von": "2027-03-28",
-   "bis": "2027-03-28",
-   "ort": "Schwamendingenstrasse 55",
-   "veranstalter": "Kath. Pfarrei Herz Jesu",
-   "time": "11.00",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/zuerich-oerlikon/agenda/20270328-kids-church-398927/"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-fa356292",
-   "q": "q-kath",
-   "name": "Kinderkatechese",
-   "von": "2027-03-28",
-   "bis": "2027-03-28",
-   "ort": "Raum A oder Raum B im Pfarreizentrum Liebfrauen",
-   "veranstalter": "Kath. Pfarrei Ukrainische Griechisch-Katholische Mission",
-   "time": "15.30",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/ukrainische-mission/agenda/20270328-kinderkatechese-356292/"
-  },
-  {
-   "gemeinden": [
-    "winterthur"
-   ],
-   "id": "winterthur-fa398975",
-   "q": "q-kath",
-   "name": "Messfeier zu Ostern",
-   "von": "2027-03-28",
-   "bis": "2027-03-28",
-   "ort": "W\\u00fclflingerstrasse 181",
-   "veranstalter": "Kath. Pfarrei St. Laurentius",
-   "time": "09.30",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/winterthur-wuelflingen/agenda/20270328-messfeier-zu-ostern-398975/"
   },
   {
    "gemeinden": [
@@ -34025,21 +32347,6 @@
    },
    "url": "https://www.ilef.ch/_rte/anlass/7766341",
    "w": "http://www.ideesport.ch"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-fa418680",
-   "q": "q-kath",
-   "name": "Ostergottesdienst",
-   "von": "2027-03-28",
-   "bis": "2027-03-28",
-   "ort": "Zentrum Sichtbar Plus",
-   "veranstalter": "Kath. Pfarrei Behindertenseelsorge",
-   "time": "10.00",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/behindertenseelsorge/agenda/20270328-ostergottesdienst-418680/"
   },
   {
    "gemeinden": [
@@ -34113,21 +32420,6 @@
   },
   {
    "gemeinden": [
-    "winterthur"
-   ],
-   "id": "winterthur-fa399124",
-   "q": "q-kath",
-   "name": "Messfeier Ostermontag",
-   "von": "2027-03-29",
-   "bis": "2027-03-29",
-   "ort": "W\\u00fclflingerstrasse 181",
-   "veranstalter": "Kath. Pfarrei St. Laurentius",
-   "time": "09.30",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/winterthur-wuelflingen/agenda/20270329-messfeier-ostermontag-399124/"
-  },
-  {
-   "gemeinden": [
     "buelach"
    ],
    "id": "buelach-7920229",
@@ -34159,21 +32451,6 @@
    "age": null,
    "url": "https://www.wallisellen.ch/_rte/anlass/7851076",
    "w": "https://www.wbk.ch/kursangebot"
-  },
-  {
-   "gemeinden": [
-    "u"
-   ],
-   "id": "u-fa408320",
-   "q": "q-kath",
-   "name": "Probe, Kinderchor",
-   "von": "2027-03-30",
-   "bis": "2027-03-30",
-   "ort": "Neuwiesenstrasse 17",
-   "veranstalter": "Kath. Pfarrei St. Andreas",
-   "time": "18.00",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/uster/agenda/20270330-probe-kinderchor-408320/"
   },
   {
    "gemeinden": [
@@ -34252,21 +32529,6 @@
   },
   {
    "gemeinden": [
-    "il"
-   ],
-   "id": "il-fa405700",
-   "q": "q-kath",
-   "name": "Chäferburg",
-   "von": "2027-03-31",
-   "bis": "2027-03-31",
-   "ort": "Birchstrasse 20",
-   "veranstalter": "Kath. Pfarrei St. Martin",
-   "time": "09.30",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/effretikon/agenda/20270331-chaferburg-405700/"
-  },
-  {
-   "gemeinden": [
     "kloten"
    ],
    "id": "kloten-7736065",
@@ -34298,44 +32560,6 @@
    },
    "url": "https://www.duebendorf.ch/_rte/anlass/7719001",
    "w": "https://duebendorf.zauberlaterne.org"
-  },
-  {
-   "gemeinden": [
-    "du"
-   ],
-   "id": "du-fa414176",
-   "q": "q-kath",
-   "name": "ELKI Treffen/Cheminéeraum",
-   "von": "2027-03-31",
-   "bis": "2027-03-31",
-   "ort": "Kirchenrainstrasse 4",
-   "veranstalter": "Kath. Pfarrei Heilige Dreifaltigkeit",
-   "time": "09.00",
-   "age": {
-    "min": 0,
-    "max": 4,
-    "label": "Kleinkinder mit Eltern"
-   },
-   "url": "https://www.forum-magazin.ch/rueti/agenda/20270331-elki-treffenchemineeraum-414176/"
-  },
-  {
-   "gemeinden": [
-    "g"
-   ],
-   "id": "g-fa356922",
-   "q": "q-kath",
-   "name": "Eltern-Kind-Singen",
-   "von": "2027-03-31",
-   "bis": "2027-03-31",
-   "ort": "Im St\\u00e4dtli 13",
-   "veranstalter": "Kath. Pfarrei Johannes XXIII",
-   "time": "09.30",
-   "age": {
-    "min": 0,
-    "max": 4,
-    "label": "Kleinkinder mit Eltern"
-   },
-   "url": "https://www.forum-magazin.ch/greifensee/agenda/20270331-eltern-kind-singen-356922/"
   },
   {
    "gemeinden": [
@@ -34391,22 +32615,6 @@
    },
    "url": "https://www.wettswil.ch/leben/freizeit/veranstaltungen.html/429/event/4317/eventdate/10163",
    "w": "http://www.buchstart.ch"
-  },
-  {
-   "gemeinden": [
-    "seuzach",
-    "wiesendangen"
-   ],
-   "id": "seuzach-fa399431",
-   "q": "q-kath",
-   "name": "Mini Treff",
-   "von": "2027-03-31",
-   "bis": "2027-03-31",
-   "ort": "Pfarreizentrum St. Martin Seuzach",
-   "veranstalter": "Kath. Pfarrei St. Martin",
-   "time": "13.30",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/seuzach/agenda/20270331-mini-treff-399431/"
   },
   {
    "gemeinden": [
@@ -34489,21 +32697,6 @@
    "time": "10.00",
    "age": null,
    "url": "https://gz-zh.ch/gz-hirzenbach/angebote/sprach-cafe-deutsch-mit-ohne-kinder/"
-  },
-  {
-   "gemeinden": [
-    "embrach"
-   ],
-   "id": "embrach-fa399419",
-   "q": "q-kath",
-   "name": "Unti-Treff 3. Klasse (Erstkommunionvorbereitung)",
-   "von": "2027-03-31",
-   "bis": "2027-03-31",
-   "ort": "Kirchenzentrum St. Petrus",
-   "veranstalter": "Kath. Pfarrei St. Petrus",
-   "time": "13.30",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/embrach/agenda/20270331-unti-treff-3-klasse-erstkommunionvorbereitung-399419/"
   },
   {
    "gemeinden": [
@@ -34618,25 +32811,6 @@
     "label": "Familien, alle Alter"
    },
    "url": "https://www.thalwil.ch/_rte/anlass/7604845"
-  },
-  {
-   "gemeinden": [
-    "wiesendangen"
-   ],
-   "id": "wiesendangen-fa399461",
-   "q": "q-kath",
-   "name": "Fiire mit de Chliine",
-   "von": "2027-04-01",
-   "bis": "2027-04-01",
-   "ort": "ref. Kirche Elsau",
-   "veranstalter": "Kath. Pfarrei St. Stefan",
-   "time": "09.15",
-   "age": {
-    "min": 0,
-    "max": 4,
-    "label": "Kleinkinder mit Eltern"
-   },
-   "url": "https://www.forum-magazin.ch/wiesendangen/agenda/20270401-fiire-mit-de-chliine-399461/"
   },
   {
    "gemeinden": [
@@ -34826,25 +33000,6 @@
   },
   {
    "gemeinden": [
-    "aesch"
-   ],
-   "id": "aesch-fa403503",
-   "q": "q-kath",
-   "name": "Eltern-Kind-Singen",
-   "von": "2027-04-02",
-   "bis": "2027-04-02",
-   "ort": "St. Martin",
-   "veranstalter": "Kath. Pfarrei St. Martin / St. Michael",
-   "time": "09.15",
-   "age": {
-    "min": 0,
-    "max": 4,
-    "label": "Kleinkinder mit Eltern"
-   },
-   "url": "https://www.forum-magazin.ch/birmensdorf/agenda/20270402-eltern-kind-singen-403503/"
-  },
-  {
-   "gemeinden": [
     "waedenswil"
    ],
    "id": "waedenswil-7923541",
@@ -34968,21 +33123,6 @@
   },
   {
    "gemeinden": [
-    "richterswil"
-   ],
-   "id": "richterswil-fa405327",
-   "q": "q-kath",
-   "name": "Schopfclub",
-   "von": "2027-04-02",
-   "bis": "2027-04-02",
-   "ort": "KiGa Rosengarten",
-   "veranstalter": "Kath. Pfarrei Heilige Familie",
-   "time": "19.00",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/richterswil/agenda/20270402-schopfclub-405327/"
-  },
-  {
-   "gemeinden": [
     "winterthur"
    ],
    "id": "winterthur-kt32914-0",
@@ -35017,40 +33157,6 @@
    },
    "url": "https://www.aesch-zh.ch/_rte/anlass/7848043",
    "w": "https://www.bibliotheken-zh.ch/aesch-zh/Veranstaltungen"
-  },
-  {
-   "gemeinden": [
-    "richterswil"
-   ],
-   "id": "richterswil-fa399867",
-   "q": "q-kath",
-   "name": "Erstkommunion-Gottesdienst",
-   "von": "2027-04-03",
-   "bis": "2027-04-03",
-   "ort": "Pfarrkirche Richterswil",
-   "veranstalter": "Kath. Pfarrei Heilige Familie",
-   "time": "16.30",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/richterswil/agenda/20270403-erstkommunion-gottesdienst-399867/"
-  },
-  {
-   "gemeinden": [
-    "seuzach"
-   ],
-   "id": "seuzach-fa399875",
-   "q": "q-kath",
-   "name": "Fiire mit de Chliine",
-   "von": "2027-04-03",
-   "bis": "2027-04-03",
-   "ort": "ref. Kirche Seuzach",
-   "veranstalter": "Kath. Pfarrei St. Martin",
-   "time": "10.00",
-   "age": {
-    "min": 0,
-    "max": 4,
-    "label": "Kleinkinder mit Eltern"
-   },
-   "url": "https://www.forum-magazin.ch/seuzach/agenda/20270403-fiire-mit-de-chliine-399875/"
   },
   {
    "gemeinden": [
@@ -35187,21 +33293,6 @@
   },
   {
    "gemeinden": [
-    "embrach"
-   ],
-   "id": "embrach-fa399865",
-   "q": "q-kath",
-   "name": "Zäme cho - Zäme si... i de Chile",
-   "von": "2027-04-03",
-   "bis": "2027-04-03",
-   "ort": "Kirchenzentrum St. Petrus",
-   "veranstalter": "Kath. Pfarrei St. Petrus",
-   "time": "10.30",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/embrach/agenda/20270403-zame-cho-zame-si-i-de-chile-399865/"
-  },
-  {
-   "gemeinden": [
     "zuerich"
    ],
    "id": "zuerich-/clubs/zurich-abaton/2027-04-03Zauberlate",
@@ -35250,66 +33341,6 @@
   },
   {
    "gemeinden": [
-    "winterthur"
-   ],
-   "id": "winterthur-fa404856",
-   "q": "q-kath",
-   "name": "Apero Erstkommunion",
-   "von": "2027-04-04",
-   "bis": "2027-04-04",
-   "ort": "Unterer Deutweg 89",
-   "veranstalter": "Kath. Pfarrei Herz Jesu",
-   "time": "11.00",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/winterthur-deutweg/agenda/20270404-apero-erstkommunion-404856/"
-  },
-  {
-   "gemeinden": [
-    "aesch"
-   ],
-   "id": "aesch-fa398439",
-   "q": "q-kath",
-   "name": "Erstkommunion",
-   "von": "2027-04-04",
-   "bis": "2027-04-04",
-   "ort": "St. Martin",
-   "veranstalter": "Kath. Pfarrei St. Martin / St. Michael",
-   "time": "10.00",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/birmensdorf/agenda/20270404-erstkommunion-398439/"
-  },
-  {
-   "gemeinden": [
-    "winterthur"
-   ],
-   "id": "winterthur-fa404855",
-   "q": "q-kath",
-   "name": "Erstkommunion",
-   "von": "2027-04-04",
-   "bis": "2027-04-04",
-   "ort": "Unterer Deutweg 89",
-   "veranstalter": "Kath. Pfarrei Herz Jesu",
-   "time": "10.00",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/winterthur-deutweg/agenda/20270404-erstkommunion-404855/"
-  },
-  {
-   "gemeinden": [
-    "richterswil"
-   ],
-   "id": "richterswil-fa399963",
-   "q": "q-kath",
-   "name": "Erstkommunion-Gottesdienst",
-   "von": "2027-04-04",
-   "bis": "2027-04-04",
-   "ort": "Pfarrkirche Richterswil",
-   "veranstalter": "Kath. Pfarrei Heilige Familie",
-   "time": "10.00",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/richterswil/agenda/20270404-erstkommunion-gottesdienst-399963/"
-  },
-  {
-   "gemeinden": [
     "zuerich"
    ],
    "id": "zuerich-kalender/familienkonzert-das-magische-tor-2055825/2027-04-04Familienko",
@@ -35345,36 +33376,6 @@
    },
    "url": "https://www.hombrechtikon.ch/leben/freizeit/veranstaltungskalender/veranstaltungen-details.html/296/event/8009/eventdate/11736",
    "w": "https://www.ov-hombrechtikon.ch/agenda"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-fa399956",
-   "q": "q-kath",
-   "name": "Kids Church",
-   "von": "2027-04-04",
-   "bis": "2027-04-04",
-   "ort": "Schwamendingenstrasse 55",
-   "veranstalter": "Kath. Pfarrei Herz Jesu",
-   "time": "11.00",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/zuerich-oerlikon/agenda/20270404-kids-church-399956/"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-fa358436",
-   "q": "q-kath",
-   "name": "Kinderkatechese",
-   "von": "2027-04-04",
-   "bis": "2027-04-04",
-   "ort": "Raum A oder Raum B im Pfarreizentrum Liebfrauen",
-   "veranstalter": "Kath. Pfarrei Ukrainische Griechisch-Katholische Mission",
-   "time": "15.30",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/ukrainische-mission/agenda/20270404-kinderkatechese-358436/"
   },
   {
    "gemeinden": [
@@ -38062,7 +36063,7 @@
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4387-63514",
+   "id": "horgen-4387-63635",
    "name": "Städtereise Mailand",
    "von": "2027-04-16",
    "bis": "2027-04-18",
@@ -38074,7 +36075,7 @@
     "max": 12,
     "label": "ab 15 Jahren"
    },
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4387/eventdate/63514",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4387/eventdate/63635",
    "w": "https://refhorgen.ch/veranstaltung/64759"
   },
   {
@@ -42331,7 +40332,7 @@
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4644-63524",
+   "id": "horgen-4644-63645",
    "name": "Fofeldea-Tag mit Sponsorenlauf",
    "von": "2027-05-22",
    "bis": "2027-05-22",
@@ -42339,7 +40340,7 @@
    "veranstalter": "",
    "time": "13.00 - 16.00",
    "age": null,
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4644/eventdate/63524",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4644/eventdate/63645",
    "w": "https://www.fofeldea-lebt.ch/"
   },
   {
@@ -50710,6 +48711,24 @@
   },
   {
    "gemeinden": [
+    "pfaeffikon"
+   ],
+   "id": "pfaeffikon-10006490",
+   "name": "Eltern-Kind-Singen",
+   "von": "2027-08-30",
+   "bis": "2027-08-30",
+   "ort": "Familienverein Pfäffikon",
+   "veranstalter": "",
+   "time": "09.30 - 11.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.pfaeffikon.ch/event/eltern-kind-singen-2-2/2027-08-30/"
+  },
+  {
+   "gemeinden": [
     "thalwil"
    ],
    "id": "thalwil-7604506",
@@ -52645,7 +50664,7 @@
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-3548-63446",
+   "id": "horgen-3548-63567",
    "name": "Chindermusicalwuche 2027",
    "von": "2027-10-12",
    "bis": "2027-10-15",
@@ -52653,7 +50672,7 @@
    "veranstalter": "",
    "time": "9.00",
    "age": null,
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/3548/eventdate/63446",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/3548/eventdate/63567",
    "w": "https://refhorgen.ch/veranstaltung/62568"
   },
   {
@@ -55250,6 +53269,24 @@
    },
    "url": "https://www.uster.ch/_rte/anlass/7911019",
    "w": "https://www.refuster.ch/fiire-mit-de-chliine"
+  },
+  {
+   "gemeinden": [
+    "knonau"
+   ],
+   "id": "knonau-4430-3196",
+   "name": "Familiengottesdienst mit Krippenspiel",
+   "von": "2027-12-24",
+   "bis": "2027-12-24",
+   "ort": "Katholische Kirche St. Burkard",
+   "veranstalter": "",
+   "time": "",
+   "age": {
+    "min": 0,
+    "max": 12,
+    "label": "Familien, alle Alter"
+   },
+   "url": "https://www.knonau.ch/dorfleben/freizeit-sport/veranstaltungen/detail.html/516/event/4430/eventdate/3196"
   },
   {
    "gemeinden": [
