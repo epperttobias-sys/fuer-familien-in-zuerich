@@ -567,6 +567,10 @@
 "e": "Next to the city park, in the shade of a beautiful magnolia tree, there is a small lathe and a large sand court with fountains for playing. All around it has a meadow to relax and some stones as well as a bench to rest.",
 "p": "Anschliessend zum Stadtpark, im Schatten eines schönen Magnolienbaums befindet sich eine kleine Drehbank und ein grosser Sandplatz mit Brunnen zum Spielen. Rundherum hat es eine Wiese zum Entspannen und einige Steine sowie eine Sitzbank zum Ausruhen."
 },
+"Apero Erstkommunion": {
+"e": "Apero First Communion",
+"p": "Apero Erstkommunion"
+},
 "April - Oktober jeden 1. Samstag im Monat  von 10:00 - 15:00 Uhr oder nach Vereinbarung, Tel. 055 245 22 59 (abends)\n\nOffene Samstage 2020:(wegen dem Corona-Virus und den restriktiven Auflagen bleibt": {
 "e": "April - October every 1st Saturday of the month from 10:00 - 15:00 o'clock or by appointment, Tel. 055 245 22 59 (evening) Open Saturdays 2020:(because of the Corona virus and the restrictive conditions remains",
 "p": "April - Oktober jeden 1. Samstag im Monat  von 10:00 - 15:00 Uhr oder nach Vereinbarung, Tel. 055 245 22 59 (abends)\n\nOffene Samstage 2020:(wegen dem Corona-Virus und den restriktiven Auflagen bleibt"
@@ -2175,6 +2179,14 @@
 "e": "First aid course for emergencies in babies and infants",
 "p": "Erste-Hilfe-Kurs für Notfälle bei Babys und Kleinkindern"
 },
+"Erstkommunion": {
+"e": "First Communion",
+"p": "Erstkommunion"
+},
+"Erstkommunion-Gottesdienst": {
+"e": "First Communion Service",
+"p": "Erstkommunion-Gottesdienst"
+},
 "Erweiterungsbau Kunsthaus": {
 "e": "Extension building Kunsthaus",
 "p": "Erweiterungsbau Kunsthaus"
@@ -2851,6 +2863,10 @@
 "e": "Family club - Easter walk",
 "p": "Familienverein - Osterspaziergang"
 },
+"Familienverein - Sommerfest (interner Anlass)": {
+"e": "Family club - summer festival (internal occasion)",
+"p": "Familienverein - Sommerfest (interner Anlass)"
+},
 "Familienverein am Weihnachtsmarkt": {
 "e": "Family Association at the Christmas Market",
 "p": "Familienverein am Weihnachtsmarkt"
@@ -3115,9 +3131,17 @@
 "e": "FinkeTwitters",
 "p": "FinkeZwitschere"
 },
+"Firmkurs 3.OS: Firmrallye": {
+"e": "Firm course 3.OS: Firmrallye",
+"p": "Firmkurs 3.OS: Firmrallye"
+},
 "Firmkurs 3.OS: Firmtag 1": {
 "e": "Firm course 3.OS: Firmtag 1",
 "p": "Firmkurs 3.OS: Firmtag 1"
+},
+"Firmkurs 3.OS: Firmtag 2": {
+"e": "Firm course 3.OS: Firmtag 2",
+"p": "Firmkurs 3.OS: Firmtag 2"
 },
 "Flohmarkt Kronensaal Wetzikon 12.12.2026": {
 "e": "Flea market Kronensaal Wetzikon 12.12.2026",
@@ -5059,6 +5083,10 @@
 "e": "Concert with the Cantalino Choir of the Ecumenical Singing School Stäfa",
 "p": "Konzert mit dem Cantalino Chor der ökumenischen Singschule Stäfa"
 },
+"Konzert «Thank you for the music»": {
+"e": "Concert «Thank you for the music»",
+"p": "Konzert «Thank you for the music»"
+},
 "Konzert – Blooming Rhythms": {
 "e": "Concert – Blooming Rhythms",
 "p": "Konzert – Blooming Rhythms"
@@ -5547,6 +5575,10 @@
 "e": "Meitlitreff Veltheim",
 "p": "Meitlitreff Veltheim"
 },
+"Messfeier Ostermontag": {
+"e": "Mass celebration Easter Monday",
+"p": "Messfeier Ostermontag"
+},
 "Messfeier Osternacht": {
 "e": "Mass celebration Easter night",
 "p": "Messfeier Osternacht"
@@ -5586,6 +5618,10 @@
 "Mini Rave Kinderdisco - GZ Oerlikon": {
 "e": "Mini Rave Kinderdisco - GZ Oerlikon",
 "p": "Mini Rave Kinderdisco - GZ Oerlikon"
+},
+"Mini Treff": {
+"e": "Mini meeting",
+"p": "Mini Treff"
 },
 "Mini Treff Kinonachmittag": {
 "e": "Mini meeting cinema afternoon",
@@ -5682,6 +5718,10 @@
 "Mitenand Treff": {
 "e": "Mitenand Treff",
 "p": "Mitenand Treff"
+},
+"Mitenand-Gottesdienst in Zürich-Höngg": {
+"e": "Mitenand service in Zurich-Höngg",
+"p": "Mitenand-Gottesdienst in Zürich-Höngg"
 },
 "Mitmach-Café - GZ Loogarten": {
 "e": "Joining Café - GZ Loogarten",
@@ -7571,6 +7611,10 @@
 "e": "Theater performance \"Where's Mr. Bien?\"",
 "p": "Theateraufführung \"Wo ist Mr. Bien?\""
 },
+"Theaterfest- MINIMUM": {
+"e": "Theatre festival minimum",
+"p": "Theaterfest- Minimum"
+},
 "Thees Uhlmann – «SOPHIA, DER TOD UND ICH»": {
 "e": "Thees Uhlmann – «Sophia, THE DEATH AND I»",
 "p": "Thees Uhlmann – «Sophia, DER TOD UND ICH»"
@@ -7722,6 +7766,10 @@
 "Versöhnungsfeier mit Erstkommunionkindern": {
 "e": "Reconciliation with First Communion Children",
 "p": "Versöhnungsfeier mit Erstkommunionkindern"
+},
+"Versöhnungsfeier mit de Erstkommunikanten und ihren Familien": {
+"e": "Reconciliation celebration with the first communicators and their families",
+"p": "Versöhnungsfeier mit den Erstkommunikanten und ihren Familien"
 },
 "Versöhnungsweg 4. Klasse": {
 "e": "4th Class Reconciliation Way",
@@ -8662,6 +8710,10 @@
 "Zwhatt Eröffnungsfest": {
 "e": "Zwhatt Opening Festival",
 "p": "Zwhatt Eröffnungsfest"
+},
+"Zwischenhalt/Versöhnungsweg": {
+"e": "Intermediary/Reconciliation",
+"p": "Zwischenhalt/Versöhnungsweg"
 },
 "Zyt für Gschichte in der Bibliothek": {
 "e": "Cyt for stories in the library",
