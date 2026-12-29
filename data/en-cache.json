@@ -1635,6 +1635,14 @@
 "e": "Dan White's Children's Magic Show",
 "p": "Dan White's Kinderzaubershow"
 },
+"Dankesfeier 4. Klasse zum Versöhnungsweg (Kommunionfeier)": {
+"e": "Thanksgiving 4th grade on the road to reconciliation (comunion celebration)",
+"p": "Dankesfeier 4. Klasse zum Versöhnungsweg (Kommunionfeier)"
+},
+"Dankgottesdienst mit Erstkommunikanten und ihren Familien": {
+"e": "Thanksgiving service with first communicators and their families",
+"p": "Dankgottesdienst mit Erstkommunikanten und ihren Familien"
+},
 "Das Chamäleon ist eines der zwölf Dschungeltiere. Die Tiere wurden für die Kinder des Manessequartiers gebaut.": {
 "e": "The Chameleon is one of the twelve jungle animals. The animals were built for the children of the Manesse Quarter.",
 "p": "Das Chamäleon ist eines der zwölf Dschungeltiere. Die Tiere wurden für die Kinder des Manessequartiers gebaut."
@@ -4542,6 +4550,10 @@
 "Kindercoiffeur Illnau": {
 "e": "Children's hairdresser Illnau",
 "p": "Kindercoiffeur Illnau"
+},
+"Kindercoiffeur im ELKI-Treff": {
+"e": "Children's hairdresser in the ELKI-Treff",
+"p": "Kindercoiffeur im ELKI-Treff"
 },
 "Kindercoiffeur im Elki-Treff": {
 "e": "Children's hairdresser in the Elki-Treff",
@@ -8970,6 +8982,10 @@
 "Ökum. Chinderfiir": {
 "e": "Ecum. Children's party",
 "p": "Ökum. Kinderfeier"
+},
+"Ökum. Fasnachtsgottesdienst": {
+"e": "Ecum. Fasnachtsdienst",
+"p": "Ökum. Fasnachtsgottesdienst"
 },
 "Ökum. Fasnachtsgottesdienst in Oberstammheim": {
 "e": "Ecum. Carnival service in Oberstammheim",
