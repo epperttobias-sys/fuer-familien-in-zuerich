@@ -1,5 +1,5 @@
 window.FAMILIENAGENDA = {
- "stand": "2026-12-31",
+ "stand": "2027-01-01",
  "gemeinden": {
   "affolternamalbis": {
    "name": "Affoltern am Albis",
@@ -160,7 +160,7 @@ window.FAMILIENAGENDA = {
    "bezirk": "Bülach",
    "domain": "www.buelach.ch",
    "ok": true,
-   "count": 193
+   "count": 192
   },
   "embrach": {
    "name": "Embrach",
@@ -224,6 +224,90 @@ window.FAMILIENAGENDA = {
    "domain": "www.winkel.ch",
    "ok": true,
    "count": 4
+  },
+  "buchs": {
+   "name": "Buchs",
+   "bezirk": "Dielsdorf",
+   "domain": "www.buchs-zh.ch",
+   "ok": true,
+   "count": 0
+  },
+  "dielsdorf": {
+   "name": "Dielsdorf",
+   "bezirk": "Dielsdorf",
+   "domain": "www.dielsdorf.ch",
+   "ok": true,
+   "count": 0
+  },
+  "daellikon": {
+   "name": "Dällikon",
+   "bezirk": "Dielsdorf",
+   "domain": "www.daellikon.ch",
+   "ok": true,
+   "count": 7
+  },
+  "niederglatt": {
+   "name": "Niederglatt",
+   "bezirk": "Dielsdorf",
+   "domain": "www.niederglatt-zh.ch",
+   "ok": true,
+   "count": 2
+  },
+  "niederhasli": {
+   "name": "Niederhasli",
+   "bezirk": "Dielsdorf",
+   "domain": "www.niederhasli.ch",
+   "ok": true,
+   "count": 3
+  },
+  "oberweningen": {
+   "name": "Oberweningen",
+   "bezirk": "Dielsdorf",
+   "domain": "www.oberweningen.ch",
+   "ok": true,
+   "count": 4
+  },
+  "regensdorf": {
+   "name": "Regensdorf",
+   "bezirk": "Dielsdorf",
+   "domain": "www.regensdorf.ch",
+   "ok": true,
+   "count": 2
+  },
+  "ruemlang": {
+   "name": "Rümlang",
+   "bezirk": "Dielsdorf",
+   "domain": "www.ruemlang.ch",
+   "ok": true,
+   "count": 26
+  },
+  "schleinikon": {
+   "name": "Schleinikon",
+   "bezirk": "Dielsdorf",
+   "domain": "www.schleinikon.ch",
+   "ok": true,
+   "count": 4
+  },
+  "schoefflisdorf": {
+   "name": "Schöfflisdorf",
+   "bezirk": "Dielsdorf",
+   "domain": "www.schoefflisdorf.ch",
+   "ok": true,
+   "count": 4
+  },
+  "stadel": {
+   "name": "Stadel",
+   "bezirk": "Dielsdorf",
+   "domain": "www.stadel.ch",
+   "ok": true,
+   "count": 2
+  },
+  "steinmaur": {
+   "name": "Steinmaur",
+   "bezirk": "Dielsdorf",
+   "domain": "www.steinmaur.ch",
+   "ok": true,
+   "count": 0
   },
   "aesch": {
    "name": "Aesch",
@@ -440,7 +524,7 @@ window.FAMILIENAGENDA = {
    "bezirk": "Dietikon",
    "domain": "www.geroldswil.ch",
    "ok": true,
-   "count": 0
+   "count": 2
   },
   "gr": {
    "name": "Grüningen",
@@ -552,7 +636,7 @@ window.FAMILIENAGENDA = {
    "bezirk": "Winterthur",
    "domain": "www.turbenthal.ch",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   "nuerensdorf": {
    "name": "Nürensdorf",
@@ -657,7 +741,7 @@ window.FAMILIENAGENDA = {
    "bezirk": "Horgen",
    "domain": "www.langnauamalbis.ch",
    "ok": true,
-   "count": 44
+   "count": 45
   },
   "richterswil": {
    "name": "Richterswil",
@@ -671,7 +755,7 @@ window.FAMILIENAGENDA = {
    "bezirk": "Horgen",
    "domain": "www.rueschlikon.ch",
    "ok": true,
-   "count": 4
+   "count": 2
   },
   "thalwil": {
    "name": "Thalwil",
@@ -769,7 +853,7 @@ window.FAMILIENAGENDA = {
    "bezirk": "Pfäffikon",
    "domain": "www.ilef.ch",
    "ok": true,
-   "count": 84
+   "count": 86
   },
   "li": {
    "name": "Lindau",
@@ -811,7 +895,7 @@ window.FAMILIENAGENDA = {
    "bezirk": "Uster",
    "domain": "www.duebendorf.ch",
    "ok": true,
-   "count": 84
+   "count": 85
   },
   "e": {
    "name": "Egg",
@@ -846,14 +930,14 @@ window.FAMILIENAGENDA = {
    "bezirk": "Uster",
    "domain": "www.schwerzenbach.ch",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   "u": {
    "name": "Uster",
    "bezirk": "Uster",
    "domain": "www.uster.ch",
    "ok": true,
-   "count": 74
+   "count": 77
   },
   "wb": {
    "name": "Wangen-Brüttisellen",
@@ -923,7 +1007,7 @@ window.FAMILIENAGENDA = {
    "bezirk": "Winterthur",
    "domain": "www.wiesendangen.ch",
    "ok": true,
-   "count": 29
+   "count": 36
   },
   "zell": {
    "name": "Zell",
@@ -937,7 +1021,7 @@ window.FAMILIENAGENDA = {
    "bezirk": "Winterthur",
    "domain": "stadt.winterthur.ch",
    "ok": true,
-   "count": 219
+   "count": 217
   },
   "rickenbach": {
    "name": "Rickenbach",
@@ -951,91 +1035,7 @@ window.FAMILIENAGENDA = {
    "bezirk": "Zürich",
    "domain": "www.stadt-zuerich.ch",
    "ok": false,
-   "count": 162
-  },
-  "buchs": {
-   "name": "Buchs",
-   "bezirk": "Dielsdorf",
-   "domain": "www.buchs-zh.ch",
-   "ok": false,
-   "count": 0
-  },
-  "dielsdorf": {
-   "name": "Dielsdorf",
-   "bezirk": "Dielsdorf",
-   "domain": "www.dielsdorf.ch",
-   "ok": false,
-   "count": 0
-  },
-  "daellikon": {
-   "name": "Dällikon",
-   "bezirk": "Dielsdorf",
-   "domain": "www.daellikon.ch",
-   "ok": false,
-   "count": 7
-  },
-  "niederglatt": {
-   "name": "Niederglatt",
-   "bezirk": "Dielsdorf",
-   "domain": "www.niederglatt-zh.ch",
-   "ok": false,
-   "count": 2
-  },
-  "niederhasli": {
-   "name": "Niederhasli",
-   "bezirk": "Dielsdorf",
-   "domain": "www.niederhasli.ch",
-   "ok": false,
-   "count": 3
-  },
-  "oberweningen": {
-   "name": "Oberweningen",
-   "bezirk": "Dielsdorf",
-   "domain": "www.oberweningen.ch",
-   "ok": false,
-   "count": 4
-  },
-  "regensdorf": {
-   "name": "Regensdorf",
-   "bezirk": "Dielsdorf",
-   "domain": "www.regensdorf.ch",
-   "ok": false,
-   "count": 2
-  },
-  "ruemlang": {
-   "name": "Rümlang",
-   "bezirk": "Dielsdorf",
-   "domain": "www.ruemlang.ch",
-   "ok": false,
-   "count": 21
-  },
-  "schleinikon": {
-   "name": "Schleinikon",
-   "bezirk": "Dielsdorf",
-   "domain": "www.schleinikon.ch",
-   "ok": false,
-   "count": 0
-  },
-  "schoefflisdorf": {
-   "name": "Schöfflisdorf",
-   "bezirk": "Dielsdorf",
-   "domain": "www.schoefflisdorf.ch",
-   "ok": false,
-   "count": 0
-  },
-  "stadel": {
-   "name": "Stadel",
-   "bezirk": "Dielsdorf",
-   "domain": "www.stadel.ch",
-   "ok": false,
-   "count": 2
-  },
-  "steinmaur": {
-   "name": "Steinmaur",
-   "bezirk": "Dielsdorf",
-   "domain": "www.steinmaur.ch",
-   "ok": false,
-   "count": 0
+   "count": 160
   }
  },
  "quellen": {
@@ -1051,7 +1051,7 @@ window.FAMILIENAGENDA = {
    "bezirk": "Quellen",
    "domain": "www.forum-magazin.ch",
    "ok": true,
-   "count": 326
+   "count": 332
   },
   "q-zauberlaterne": {
    "name": "Zauberlaterne",
@@ -1107,7 +1107,7 @@ window.FAMILIENAGENDA = {
    "bezirk": "Quellen",
    "domain": "www.localcities.ch",
    "ok": true,
-   "count": 36
+   "count": 29
   },
   "q-kindaling": {
    "name": "kindaling (Familienanlässe privater Anbieter)",
@@ -1121,14 +1121,14 @@ window.FAMILIENAGENDA = {
    "bezirk": "Quellen",
    "domain": "www.waldhofguldenen.ch",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   "q-weinland": {
    "name": "Zürcher Weinland (Regionalagenda)",
    "bezirk": "Quellen",
    "domain": "www.zuercher-weinland.ch",
    "ok": true,
-   "count": 15
+   "count": 12
   },
   "q-kinderthur": {
    "name": "kinderthur.ch (Winterthur)",
@@ -1178,7 +1178,7 @@ window.FAMILIENAGENDA = {
    "tip": 1,
    "name": "Die Zauberorgel",
    "von": "2026-11-14",
-   "bis": "2027-01-30",
+   "bis": "2027-01-31",
    "ort": "Zürcher Märchenbühne",
    "veranstalter": "",
    "time": "",
@@ -1198,7 +1198,7 @@ window.FAMILIENAGENDA = {
    "tip": 1,
    "name": "Der Löwe, der nicht schreiben konnte",
    "von": "2026-11-15",
-   "bis": "2027-01-30",
+   "bis": "2027-01-31",
    "ort": "Bernhard Theater",
    "veranstalter": "",
    "time": "",
@@ -1224,36 +1224,6 @@ window.FAMILIENAGENDA = {
    "time": "",
    "age": null,
    "url": "https://www.schloss-eisbahn.ch/"
-  },
-  {
-   "gemeinden": [
-    "rueschlikon"
-   ],
-   "id": "rueschlikon-7833655",
-   "name": "Lichterweg Thalwil-Oberrieden",
-   "von": "2026-11-29",
-   "bis": "2026-12-31",
-   "ort": "Mettli",
-   "veranstalter": "Wild Boars Oberrieden",
-   "time": "",
-   "age": null,
-   "url": "https://www.rueschlikon.ch/_rte/anlass/7833655",
-   "w": "https://www.los-locos.ch/lichterweg"
-  },
-  {
-   "gemeinden": [
-    "rueschlikon"
-   ],
-   "id": "rueschlikon-7863988",
-   "name": "Treffs in der Jugi Oetikergut",
-   "von": "2026-12-01",
-   "bis": "2026-12-31",
-   "ort": "Jugi Oetikergut",
-   "veranstalter": "Jugendarbeit Rüschlikon",
-   "time": "",
-   "age": null,
-   "url": "https://www.rueschlikon.ch/_rte/anlass/7863988",
-   "w": "https://jarü.ch"
   },
   {
    "gemeinden": [
@@ -1332,117 +1302,6 @@ window.FAMILIENAGENDA = {
   },
   {
    "gemeinden": [
-    "waedenswil"
-   ],
-   "id": "waedenswil-lc4920913",
-   "q": "q-localcities",
-   "name": "«Die Zauberflöte – what else?»",
-   "von": "2026-12-31",
-   "bis": "2026-12-31",
-   "ort": "Theater Ticino, 8820 Wädenswil",
-   "veranstalter": "",
-   "time": "21.30",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/waedenswil/389/4920913",
-   "w": "https://annagitschthaler.com/"
-  },
-  {
-   "gemeinden": [
-    "andelfingen"
-   ],
-   "id": "andelfingen-gtNwiu2V--202612311700",
-   "q": "q-weinland",
-   "name": "Andelfinger Adventsfenster 2026",
-   "von": "2026-12-31",
-   "bis": "2026-12-31",
-   "ort": "Andelfingen",
-   "veranstalter": "",
-   "time": "17.00 - 22.00",
-   "age": null,
-   "url": "https://www.zuercher-weinland.ch/veranstaltung/Nwiu2V--202612311700/"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-auf-kaktus-safari--im-rahmen-des-fereinplauschprogramm-21-32",
-   "name": "Auf Kaktus-Safari mit Sara Dorn",
-   "von": "2026-12-31",
-   "bis": "2026-12-31",
-   "ort": "Sukkulenten-Sammlung Zürich",
-   "veranstalter": "",
-   "time": "09.00 - 16.30",
-   "age": null,
-   "url": "https://www.stadt-zuerich.ch/de/aktuell/veranstaltungen/umwelt-und-energie/gruenagenda/auf-kaktus-safari--im-rahmen-des-fereinplauschprogramm-21.html?calentry=32"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-vernetzte-natur-lebenswerte-stadt-302",
-   "name": "Ausstellung: Vernetzte Natur – Lebenswerte Stadt",
-   "von": "2026-12-31",
-   "bis": "2026-12-31",
-   "ort": "Stadtgärtnerei - Zentrum für Pflanzen und Bildung",
-   "veranstalter": "",
-   "time": "09.00 - 17.30",
-   "age": null,
-   "url": "https://www.stadt-zuerich.ch/de/aktuell/veranstaltungen/umwelt-und-energie/gruenagenda/vernetzte-natur-lebenswerte-stadt.html?calentry=302"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-lc4764069",
-   "q": "q-localcities",
-   "name": "Circus Conelli 2026 - Das Original",
-   "von": "2026-12-31",
-   "bis": "2026-12-31",
-   "ort": "Restaurant Bauschänzli, 8001 Zürich",
-   "veranstalter": "",
-   "time": "14.00",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4764069",
-   "w": "https://www.ticketcorner.ch/artist/circus-conelli/?affiliate=GUI&utm_source=GUI&utm_medium=dp&utm_campaign=guidle"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-lc4788551",
-   "q": "q-localcities",
-   "name": "Die Zauberorgel",
-   "von": "2026-12-31",
-   "bis": "2027-01-31",
-   "ort": "Theater am Hechtplatz, 8001 Zürich",
-   "veranstalter": "",
-   "time": "13.30",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4788551",
-   "w": "https://theaterhechtplatz.ch/produktionen/zauberorgel/"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-kd33233-2026-12-31",
-   "q": "q-kindaling",
-   "name": "Familientreff",
-   "von": "2026-12-31",
-   "bis": "2026-12-31",
-   "ort": "Zürich Albisrieden",
-   "veranstalter": "GZ Heuried",
-   "time": "",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.kindaling.de/krabbelgruppe/familientreff-standort-manesse/zuerich-albisrieden",
-   "w": "http://gz-zh.ch/gz-heuried"
-  },
-  {
-   "gemeinden": [
     "z"
    ],
    "id": "z-7835659",
@@ -1459,210 +1318,6 @@ window.FAMILIENAGENDA = {
    },
    "url": "https://www.zollikon.ch/_rte/anlass/7835659",
    "w": "https://zuercher-kammeroper.ch"
-  },
-  {
-   "gemeinden": [
-    "pfungen"
-   ],
-   "id": "pfungen-fa382511",
-   "q": "q-kath",
-   "name": "Ökum. Silvester-Gottesdienst",
-   "von": "2026-12-31",
-   "bis": "2026-12-31",
-   "ort": "Kirche St. Pirminius Pfungen",
-   "veranstalter": "Kath. Pfarrei St. Pirminius",
-   "time": "18.00",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/pfungen/agenda/20261231-okum-silvester-gottesdienst-382511/"
-  },
-  {
-   "gemeinden": [
-    "dachsen"
-   ],
-   "id": "dachsen-gtwFicXA--202612311300",
-   "q": "q-weinland",
-   "name": "Rentier- Adventsweg",
-   "von": "2026-12-31",
-   "bis": "2026-12-31",
-   "ort": "Dachsen, Mühlenbachhof",
-   "veranstalter": "",
-   "time": "13.00 - 22.00",
-   "age": null,
-   "url": "https://www.zuercher-weinland.ch/veranstaltung/wFicXA--202612311300/"
-  },
-  {
-   "gemeinden": [
-    "buelach"
-   ],
-   "id": "buelach-7919929",
-   "name": "Rettet Zauberschüler Elian! Das magische Kinder-Abenteuer",
-   "von": "2026-12-31",
-   "bis": "2026-12-31",
-   "ort": "Marktgasse 33",
-   "veranstalter": "CityQuest-Games",
-   "time": "23.59",
-   "age": {
-    "min": 4,
-    "max": 10,
-    "label": "4 bis 10 Jahre"
-   },
-   "url": "https://www.buelach.ch/_rte/anlass/7919929",
-   "w": "https://eventfrog.ch/de/p/freizeit-ausfluege/gruppen-spiele/rettet-zauberschueler-elian-das-magische-kinder-abenteuer-buelach-7539134261330240249.html"
-  },
-  {
-   "gemeinden": [
-    "kloten"
-   ],
-   "id": "kloten-lc4652571",
-   "q": "q-localcities",
-   "name": "Salto 2026 - Familientag",
-   "von": "2026-12-31",
-   "bis": "2026-12-31",
-   "ort": "Parkplatz Holberg, 8302 Kloten",
-   "veranstalter": "",
-   "time": "15.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.localcities.ch/de/veranstaltungen/kloten/189/4652571",
-   "w": "https://www.ticketcorner.ch/artist/salto/?affiliate=GUI&utm_source=GUI&utm_medium=dp&utm_campaign=guidle"
-  },
-  {
-   "gemeinden": [
-    "kloten"
-   ],
-   "id": "kloten-lc4794769",
-   "q": "q-localcities",
-   "name": "Salto Kaleido - Familientag",
-   "von": "2026-12-31",
-   "bis": "2026-12-31",
-   "ort": "Parkplatz Holberg, 8302 Kloten",
-   "veranstalter": "",
-   "time": "15.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.localcities.ch/de/veranstaltungen/kloten/189/4794769",
-   "w": "https://www.ticketcorner.ch/artist/salto/?affiliate=GUI&utm_source=GUI&utm_medium=dp&utm_campaign=guidle"
-  },
-  {
-   "gemeinden": [
-    "kloten"
-   ],
-   "id": "kloten-lc4911485",
-   "q": "q-localcities",
-   "name": "SHOWTICKET – Familientag",
-   "von": "2026-12-31",
-   "bis": "2026-12-31",
-   "ort": "Parkplatz Holberg, 8302 Kloten",
-   "veranstalter": "",
-   "time": "15.00",
-   "age": {
-    "min": 0,
-    "max": 12,
-    "label": "Familien, alle Alter"
-   },
-   "url": "https://www.localcities.ch/de/veranstaltungen/kloten/189/4911485",
-   "w": "https://www.ticketcorner.ch/artist/salto/?affiliate=GUI&utm_source=GUI&utm_medium=dp&utm_campaign=guidle"
-  },
-  {
-   "gemeinden": [
-    "winterthur"
-   ],
-   "id": "winterthur-kt22433-0",
-   "name": "Silvester im Casinotheater «Forever Young»",
-   "von": "2026-12-31",
-   "bis": "2026-12-31",
-   "ort": "Casinotheater Winterthur",
-   "veranstalter": "",
-   "time": "17.30",
-   "age": {
-    "min": 11,
-    "max": 12,
-    "label": "ab 11 Jahren"
-   },
-   "url": "https://www.kinderthur.ch/events/silvester-im-casinotheater/"
-  },
-  {
-   "gemeinden": [
-    "zuerich"
-   ],
-   "id": "zuerich-lc1838541",
-   "q": "q-localcities",
-   "name": "Silvesterzauber",
-   "von": "2026-12-31",
-   "bis": "2026-12-31",
-   "ort": "8001 Zürich",
-   "veranstalter": "",
-   "time": "14.00 - 03.00",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/1838541",
-   "w": "http://www.silvesterzauber.ch/"
-  },
-  {
-   "gemeinden": [
-    "waedenswil"
-   ],
-   "id": "waedenswil-fa405501",
-   "q": "q-kath",
-   "name": "Sternsinger",
-   "von": "2026-12-31",
-   "bis": "2026-12-31",
-   "ort": "Katholisches Pfarramt St. Marien",
-   "veranstalter": "Kath. Pfarrei St. Marien",
-   "time": "",
-   "age": null,
-   "url": "https://www.forum-magazin.ch/waedenswil/agenda/20261231-sternsinger-405501/"
-  },
-  {
-   "gemeinden": [
-    "urdorf"
-   ],
-   "id": "urdorf-lc4825023",
-   "q": "q-localcities",
-   "name": "Urdorfer Adventsfenster 2026",
-   "von": "2026-12-31",
-   "bis": "2027-01-06",
-   "ort": "Gem&auml;ss &Uuml;bersichtsplan auf dem Flyer, 8902 Urdorf",
-   "veranstalter": "",
-   "time": "18.00",
-   "age": null,
-   "url": "https://www.localcities.ch/de/veranstaltungen/urdorf/617/4825023",
-   "w": "http://www.urdorf.ch"
-  },
-  {
-   "gemeinden": [
-    "r"
-   ],
-   "id": "r-/2026-12-31Waldhof Gu",
-   "q": "q-guldenen",
-   "name": "Waldhof Guldenen",
-   "von": "2026-12-31",
-   "bis": "2026-12-31",
-   "ort": "Waldhof Guldenen, Hinter Guldenen 3, Forch",
-   "veranstalter": "Waldhof Guldenen",
-   "time": "",
-   "age": null,
-   "url": "https://www.waldhofguldenen.ch/"
-  },
-  {
-   "gemeinden": [
-    "dachsen"
-   ],
-   "id": "dachsen-gti4YED2--202612311200",
-   "q": "q-weinland",
-   "name": "Winterzauber",
-   "von": "2026-12-31",
-   "bis": "2026-12-31",
-   "ort": "Dachsen, Schloss Laufen am Rheinfall",
-   "veranstalter": "",
-   "time": "12.00 - 18.00",
-   "age": null,
-   "url": "https://www.zuercher-weinland.ch/veranstaltung/i4YED2--202612311200/"
   },
   {
    "gemeinden": [
@@ -1832,6 +1487,22 @@ window.FAMILIENAGENDA = {
   },
   {
    "gemeinden": [
+    "urdorf"
+   ],
+   "id": "urdorf-lc4825023",
+   "q": "q-localcities",
+   "name": "Urdorfer Adventsfenster 2026",
+   "von": "2027-01-01",
+   "bis": "2027-01-06",
+   "ort": "Gem&auml;ss &Uuml;bersichtsplan auf dem Flyer, 8902 Urdorf",
+   "veranstalter": "",
+   "time": "18.00",
+   "age": null,
+   "url": "https://www.localcities.ch/de/veranstaltungen/urdorf/617/4825023",
+   "w": "http://www.urdorf.ch"
+  },
+  {
+   "gemeinden": [
     "dachsen"
    ],
    "id": "dachsen-gti4YED2--202701011200",
@@ -1941,7 +1612,7 @@ window.FAMILIENAGENDA = {
    "q": "q-localcities",
    "name": "Familie Mann-Zimmer",
    "von": "2027-01-02",
-   "bis": "2027-01-16",
+   "bis": "2027-01-17",
    "ort": "Conrad Ferdinand Meyer-Haus, 8802 Kilchberg ZH",
    "veranstalter": "",
    "time": "14.00 - 17.00",
@@ -3946,7 +3617,7 @@ window.FAMILIENAGENDA = {
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4605-64355",
+   "id": "horgen-4605-64471",
    "name": "ElKi-Singen",
    "von": "2027-01-07",
    "bis": "2027-01-07",
@@ -3958,7 +3629,7 @@ window.FAMILIENAGENDA = {
     "max": 4,
     "label": "Kleinkinder mit Eltern"
    },
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4605/eventdate/64355",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4605/eventdate/64471",
    "w": "https://refhorgen.ch/veranstaltung/64952"
   },
   {
@@ -3978,6 +3649,25 @@ window.FAMILIENAGENDA = {
     "label": "Kleinkinder mit Eltern"
    },
    "url": "https://www.pfaeffikon.ch/event/eltern-kind-singen-2-2/2027-01-07/"
+  },
+  {
+   "gemeinden": [
+    "staefa"
+   ],
+   "id": "staefa-fa389286",
+   "q": "q-kath",
+   "name": "Eltern-Kind-Treff",
+   "von": "2027-01-07",
+   "bis": "2027-01-07",
+   "ort": "Im Pfarreizentrum",
+   "veranstalter": "Kath. Pfarrei St. Verena",
+   "time": "09.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.forum-magazin.ch/staefa/agenda/20270107-eltern-kind-treff-389286/"
   },
   {
    "gemeinden": [
@@ -6114,6 +5804,21 @@ window.FAMILIENAGENDA = {
   },
   {
    "gemeinden": [
+    "pfaeffikon"
+   ],
+   "id": "pfaeffikon-fa412826",
+   "q": "q-kath",
+   "name": "Sternsinger:innen - Aussendungsgottesdienst",
+   "von": "2027-01-10",
+   "bis": "2027-01-10",
+   "ort": "Sch\\u00e4rackerstrasse 14",
+   "veranstalter": "Kath. Pfarrei St. Benignus",
+   "time": "09.45",
+   "age": null,
+   "url": "https://www.forum-magazin.ch/pfaeffikon/agenda/20270110-sternsingerinnen-aussendungsgottesdienst-412826/"
+  },
+  {
+   "gemeinden": [
     "u"
    ],
    "id": "u-7795462",
@@ -6486,6 +6191,24 @@ window.FAMILIENAGENDA = {
   },
   {
    "gemeinden": [
+    "geroldswil"
+   ],
+   "id": "geroldswil-1195-3078",
+   "name": "Buchstart - Reim und Spiel mit Lotta",
+   "von": "2027-01-12",
+   "bis": "2027-01-12",
+   "ort": "Poststrasse 5",
+   "veranstalter": "Bibliothek Geroldswil",
+   "time": "10.00 - 10.30",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.geroldswil.ch/freizeit-und-kultur/kultur/veranstaltungen.html/67/event/1195/eventdate/3078"
+  },
+  {
+   "gemeinden": [
     "oberglatt"
    ],
    "id": "oberglatt-2550-4611",
@@ -6520,6 +6243,21 @@ window.FAMILIENAGENDA = {
     "label": "Kleinkinder mit Eltern"
    },
    "url": "https://www.ottenbach.ch/event-management/buchstart-treff-die-welt-der-sprache-entdecken-1"
+  },
+  {
+   "gemeinden": [
+    "buelach"
+   ],
+   "id": "buelach-fa412837",
+   "q": "q-kath",
+   "name": "Chäfertreff (im PZ)",
+   "von": "2027-01-12",
+   "bis": "2027-01-12",
+   "ort": "Scheuchzerstrase 1",
+   "veranstalter": "Kath. Pfarrei Dreifaltigkeit",
+   "time": "09.15",
+   "age": null,
+   "url": "https://www.forum-magazin.ch/buelach/agenda/20270112-chafertreff-im-pz-412837/"
   },
   {
    "gemeinden": [
@@ -7498,7 +7236,7 @@ window.FAMILIENAGENDA = {
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4606-64356",
+   "id": "horgen-4606-64472",
    "name": "ElKi-Singen",
    "von": "2027-01-14",
    "bis": "2027-01-14",
@@ -7510,7 +7248,7 @@ window.FAMILIENAGENDA = {
     "max": 4,
     "label": "Kleinkinder mit Eltern"
    },
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4606/eventdate/64356",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4606/eventdate/64472",
    "w": "https://refhorgen.ch/veranstaltung/64953"
   },
   {
@@ -7549,6 +7287,25 @@ window.FAMILIENAGENDA = {
     "label": "Kleinkinder mit Eltern"
    },
    "url": "https://www.pfaeffikon.ch/event/eltern-kind-singen-2-2/2027-01-14/"
+  },
+  {
+   "gemeinden": [
+    "staefa"
+   ],
+   "id": "staefa-fa389287",
+   "q": "q-kath",
+   "name": "Eltern-Kind-Treff",
+   "von": "2027-01-14",
+   "bis": "2027-01-14",
+   "ort": "Im Pfarreizentrum",
+   "veranstalter": "Kath. Pfarrei St. Verena",
+   "time": "09.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.forum-magazin.ch/staefa/agenda/20270114-eltern-kind-treff-389287/"
   },
   {
    "gemeinden": [
@@ -8209,6 +7966,22 @@ window.FAMILIENAGENDA = {
   },
   {
    "gemeinden": [
+    "zuerich"
+   ],
+   "id": "zuerich-lc4788551",
+   "q": "q-localcities",
+   "name": "Die Zauberorgel",
+   "von": "2027-01-16",
+   "bis": "2027-02-03",
+   "ort": "Theater am Hechtplatz, 8001 Zürich",
+   "veranstalter": "",
+   "time": "13.00",
+   "age": null,
+   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4788551",
+   "w": "https://theaterhechtplatz.ch/produktionen/zauberorgel/"
+  },
+  {
+   "gemeinden": [
     "dietikon"
    ],
    "id": "dietikon-7565239",
@@ -8453,20 +8226,19 @@ window.FAMILIENAGENDA = {
    "gemeinden": [
     "geroldswil"
    ],
-   "id": "geroldswil-lc4940787",
-   "q": "q-localcities",
+   "id": "geroldswil-1205-3106",
    "name": "Märli",
    "von": "2027-01-16",
    "bis": "2027-01-16",
-   "ort": "Bibliothek Geroldswil, 8954 Geroldswil",
-   "veranstalter": "",
+   "ort": "Poststrasse 5",
+   "veranstalter": "Bibliothek Geroldswil",
    "time": "10.30 - 11.00",
    "age": {
     "min": 4,
     "max": 12,
     "label": "ab 4 Jahren"
    },
-   "url": "https://www.localcities.ch/de/veranstaltungen/geroldswil/581/4940787"
+   "url": "https://www.geroldswil.ch/freizeit-und-kultur/kultur/veranstaltungen.html/67/event/1205/eventdate/3106"
   },
   {
    "gemeinden": [
@@ -8718,7 +8490,7 @@ window.FAMILIENAGENDA = {
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-3653-64249",
+   "id": "horgen-3653-64367",
    "name": "Ausstellung LEGO Stadt",
    "von": "2027-01-17",
    "bis": "2027-01-17",
@@ -8730,7 +8502,7 @@ window.FAMILIENAGENDA = {
     "max": 12,
     "label": "8 bis 12 Jahre"
    },
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/3653/eventdate/64249",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/3653/eventdate/64367",
    "w": "https://refhorgen.ch/veranstaltung/61657"
   },
   {
@@ -8868,6 +8640,21 @@ window.FAMILIENAGENDA = {
    "time": "11.00",
    "age": null,
    "url": "https://www.forum-magazin.ch/zuerich-oerlikon/agenda/20270117-kids-church-385249/"
+  },
+  {
+   "gemeinden": [
+    "buelach"
+   ],
+   "id": "buelach-fa413903",
+   "q": "q-kath",
+   "name": "Kindergottesdienst (Krypta)",
+   "von": "2027-01-17",
+   "bis": "2027-01-17",
+   "ort": "Scheuchzerstrase 1",
+   "veranstalter": "Kath. Pfarrei Dreifaltigkeit",
+   "time": "10.00",
+   "age": null,
+   "url": "https://www.forum-magazin.ch/buelach/agenda/20270117-kindergottesdienst-krypta-413903/"
   },
   {
    "gemeinden": [
@@ -9964,6 +9751,25 @@ window.FAMILIENAGENDA = {
   },
   {
    "gemeinden": [
+    "buelach"
+   ],
+   "id": "buelach-fa413915",
+   "q": "q-kath",
+   "name": "Familiennachmittag: Looslis Pupppentheater",
+   "von": "2027-01-20",
+   "bis": "2027-01-20",
+   "ort": "Scheuchzerstrase 1",
+   "veranstalter": "Kath. Pfarrei Dreifaltigkeit",
+   "time": "14.00",
+   "age": {
+    "min": 0,
+    "max": 12,
+    "label": "Familien, alle Alter"
+   },
+   "url": "https://www.forum-magazin.ch/buelach/agenda/20270120-familiennachmittag-looslis-pupppentheater-413915/"
+  },
+  {
+   "gemeinden": [
     "thalwil"
    ],
    "id": "thalwil-7604620",
@@ -10682,7 +10488,7 @@ window.FAMILIENAGENDA = {
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4607-64357",
+   "id": "horgen-4607-64473",
    "name": "ElKi-Singen",
    "von": "2027-01-21",
    "bis": "2027-01-21",
@@ -10694,7 +10500,7 @@ window.FAMILIENAGENDA = {
     "max": 4,
     "label": "Kleinkinder mit Eltern"
    },
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4607/eventdate/64357",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4607/eventdate/64473",
    "w": "https://refhorgen.ch/veranstaltung/64954"
   },
   {
@@ -10751,6 +10557,25 @@ window.FAMILIENAGENDA = {
     "label": "Kleinkinder mit Eltern"
    },
    "url": "https://www.pfaeffikon.ch/event/eltern-kind-singen-2-2/2027-01-21/"
+  },
+  {
+   "gemeinden": [
+    "staefa"
+   ],
+   "id": "staefa-fa389288",
+   "q": "q-kath",
+   "name": "Eltern-Kind-Treff",
+   "von": "2027-01-21",
+   "bis": "2027-01-21",
+   "ort": "Im Pfarreizentrum",
+   "veranstalter": "Kath. Pfarrei St. Verena",
+   "time": "09.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.forum-magazin.ch/staefa/agenda/20270121-eltern-kind-treff-389288/"
   },
   {
    "gemeinden": [
@@ -13421,7 +13246,7 @@ window.FAMILIENAGENDA = {
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4608-64358",
+   "id": "horgen-4608-64474",
    "name": "ElKi-Singen",
    "von": "2027-01-28",
    "bis": "2027-01-28",
@@ -13433,7 +13258,7 @@ window.FAMILIENAGENDA = {
     "max": 4,
     "label": "Kleinkinder mit Eltern"
    },
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4608/eventdate/64358",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4608/eventdate/64474",
    "w": "https://refhorgen.ch/veranstaltung/64955"
   },
   {
@@ -13453,6 +13278,25 @@ window.FAMILIENAGENDA = {
     "label": "Kleinkinder mit Eltern"
    },
    "url": "https://www.pfaeffikon.ch/event/eltern-kind-singen-2-2/2027-01-28/"
+  },
+  {
+   "gemeinden": [
+    "staefa"
+   ],
+   "id": "staefa-fa389289",
+   "q": "q-kath",
+   "name": "Eltern-Kind-Treff",
+   "von": "2027-01-28",
+   "bis": "2027-01-28",
+   "ort": "Im Pfarreizentrum",
+   "veranstalter": "Kath. Pfarrei St. Verena",
+   "time": "09.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.forum-magazin.ch/staefa/agenda/20270128-eltern-kind-treff-389289/"
   },
   {
    "gemeinden": [
@@ -14301,20 +14145,20 @@ window.FAMILIENAGENDA = {
    "gemeinden": [
     "u"
    ],
-   "id": "u-fa411004",
-   "q": "q-kath",
+   "id": "u-7947265",
    "name": "Chliichind-Fiir",
    "von": "2027-01-30",
    "bis": "2027-01-30",
-   "ort": "Neuwiesenstrasse 17",
-   "veranstalter": "Kath. Pfarrei St. Andreas",
+   "ort": "Röm.-kath. Kirche St. Andreas",
+   "veranstalter": "Katholische Pfarrei St. Andreas",
    "time": "10.00",
    "age": {
     "min": 0,
     "max": 4,
     "label": "Kleinkinder mit Eltern"
    },
-   "url": "https://www.forum-magazin.ch/uster/agenda/20270130-chliichind-fiir-411004/"
+   "url": "https://www.uster.ch/_rte/anlass/7947265",
+   "w": "https://www.pfarrei-uster.ch/"
   },
   {
    "gemeinden": [
@@ -15065,6 +14909,24 @@ window.FAMILIENAGENDA = {
    "time": "12.00",
    "age": null,
    "url": "https://www.forum-magazin.ch/winterthur-neuwiesen/agenda/20270131-pfarrei-fasnacht-zirkus-387308/"
+  },
+  {
+   "gemeinden": [
+    "turbenthal"
+   ],
+   "id": "turbenthal-8151-8908",
+   "name": "Pfeifen verboten",
+   "von": "2027-01-31",
+   "bis": "2027-01-31",
+   "ort": "Schulhaus Breiti",
+   "veranstalter": "Kulturkommission Turbenthal",
+   "time": "",
+   "age": {
+    "min": 4,
+    "max": 12,
+    "label": "ab 4 Jahren"
+   },
+   "url": "https://www.turbenthal.ch/freizeit/veranstaltungen/detail.html/56/event/8151/eventdate/8908"
   },
   {
    "gemeinden": [
@@ -16273,7 +16135,7 @@ window.FAMILIENAGENDA = {
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4609-64359",
+   "id": "horgen-4609-64475",
    "name": "ElKi-Singen",
    "von": "2027-02-04",
    "bis": "2027-02-04",
@@ -16285,7 +16147,7 @@ window.FAMILIENAGENDA = {
     "max": 4,
     "label": "Kleinkinder mit Eltern"
    },
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4609/eventdate/64359",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4609/eventdate/64475",
    "w": "https://refhorgen.ch/veranstaltung/64956"
   },
   {
@@ -17907,6 +17769,25 @@ window.FAMILIENAGENDA = {
   },
   {
    "gemeinden": [
+    "il"
+   ],
+   "id": "il-7766320",
+   "name": "Open Sunday",
+   "von": "2027-02-07",
+   "bis": "2027-02-07",
+   "ort": "Schulhaus Schlimperg",
+   "veranstalter": "Stadt Illnau-Effretikon",
+   "time": "13.30 - 16.30",
+   "age": {
+    "min": 4,
+    "max": 12,
+    "label": "Kinder"
+   },
+   "url": "https://www.ilef.ch/_rte/anlass/7766320",
+   "w": "http://www.ideesport.ch"
+  },
+  {
+   "gemeinden": [
     "glattfelden"
    ],
    "id": "glattfelden-fa420951",
@@ -18806,7 +18687,7 @@ window.FAMILIENAGENDA = {
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4610-64360",
+   "id": "horgen-4610-64476",
    "name": "ElKi-Singen",
    "von": "2027-02-11",
    "bis": "2027-02-11",
@@ -18818,7 +18699,7 @@ window.FAMILIENAGENDA = {
     "max": 4,
     "label": "Kleinkinder mit Eltern"
    },
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4610/eventdate/64360",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4610/eventdate/64476",
    "w": "https://refhorgen.ch/veranstaltung/64957"
   },
   {
@@ -21352,7 +21233,7 @@ window.FAMILIENAGENDA = {
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4405-64345",
+   "id": "horgen-4405-64461",
    "name": "Winterwoche für Familien mit Kindern, Enkeln und Jugendlichen 2.0",
    "von": "2027-02-19",
    "bis": "2027-02-24",
@@ -21364,7 +21245,7 @@ window.FAMILIENAGENDA = {
     "max": 12,
     "label": "Familien, alle Alter"
    },
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4405/eventdate/64345",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4405/eventdate/64461",
    "w": "https://www.sonne-bezau.at/"
   },
   {
@@ -23119,7 +23000,7 @@ window.FAMILIENAGENDA = {
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4483-64257",
+   "id": "horgen-4483-64374",
    "name": "Kolibri-Familiengottesdienst",
    "von": "2027-02-28",
    "bis": "2027-02-28",
@@ -23131,7 +23012,7 @@ window.FAMILIENAGENDA = {
     "max": 12,
     "label": "Familien, alle Alter"
    },
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4483/eventdate/64257",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4483/eventdate/64374",
    "w": "https://refhorgen.ch/veranstaltung/62184"
   },
   {
@@ -24208,7 +24089,7 @@ window.FAMILIENAGENDA = {
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4611-64361",
+   "id": "horgen-4611-64477",
    "name": "ElKi-Singen",
    "von": "2027-03-04",
    "bis": "2027-03-04",
@@ -24220,7 +24101,7 @@ window.FAMILIENAGENDA = {
     "max": 4,
     "label": "Kleinkinder mit Eltern"
    },
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4611/eventdate/64361",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4611/eventdate/64477",
    "w": "https://refhorgen.ch/veranstaltung/64958"
   },
   {
@@ -24775,7 +24656,7 @@ window.FAMILIENAGENDA = {
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4627-64263",
+   "id": "horgen-4627-64380",
    "name": "Gschichtehöck vor Ostern",
    "von": "2027-03-06",
    "bis": "2027-03-06",
@@ -24783,7 +24664,7 @@ window.FAMILIENAGENDA = {
    "veranstalter": "",
    "time": "10.00 - 12.00",
    "age": null,
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4627/eventdate/64263",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4627/eventdate/64380",
    "w": "https://refhorgen.ch/veranstaltung/62244"
   },
   {
@@ -25155,6 +25036,25 @@ window.FAMILIENAGENDA = {
    "time": "12.00",
    "age": null,
    "url": "https://www.forum-magazin.ch/niederhasli/agenda/20270307-okumenischer-suppensonntag-412528/"
+  },
+  {
+   "gemeinden": [
+    "il"
+   ],
+   "id": "il-7766329",
+   "name": "Open Sunday",
+   "von": "2027-03-07",
+   "bis": "2027-03-07",
+   "ort": "Schulhaus Schlimperg",
+   "veranstalter": "Stadt Illnau-Effretikon",
+   "time": "13.30 - 16.30",
+   "age": {
+    "min": 4,
+    "max": 12,
+    "label": "Kinder"
+   },
+   "url": "https://www.ilef.ch/_rte/anlass/7766329",
+   "w": "http://www.ideesport.ch"
   },
   {
    "gemeinden": [
@@ -25983,6 +25883,20 @@ window.FAMILIENAGENDA = {
   },
   {
    "gemeinden": [
+    "wiesendangen"
+   ],
+   "id": "wiesendangen-6097654",
+   "name": "Kreativ mit Susanne",
+   "von": "2027-03-10",
+   "bis": "2027-03-10",
+   "ort": "Bibliothek Wiesendangen, Wisenthalle",
+   "veranstalter": "Bibliothek Wiesendangen",
+   "time": "14.00 - 16.00",
+   "age": null,
+   "url": "https://www.wiesendangen.ch/_rte/anlass/6097654"
+  },
+  {
+   "gemeinden": [
     "ruemlang"
    ],
    "id": "ruemlang-5452949",
@@ -26222,7 +26136,7 @@ window.FAMILIENAGENDA = {
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4612-64362",
+   "id": "horgen-4612-64478",
    "name": "ElKi-Singen",
    "von": "2027-03-11",
    "bis": "2027-03-11",
@@ -26234,7 +26148,7 @@ window.FAMILIENAGENDA = {
     "max": 4,
     "label": "Kleinkinder mit Eltern"
    },
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4612/eventdate/64362",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4612/eventdate/64478",
    "w": "https://refhorgen.ch/veranstaltung/64959"
   },
   {
@@ -27606,6 +27520,25 @@ window.FAMILIENAGENDA = {
   },
   {
    "gemeinden": [
+    "langnauamalbis"
+   ],
+   "id": "langnauamalbis-7830823",
+   "name": "Thees Uhlmann – «SOPHIA, DER TOD UND ICH»",
+   "von": "2027-03-14",
+   "bis": "2027-03-14",
+   "ort": "turbine theater",
+   "veranstalter": "turbine theater",
+   "time": "13.00",
+   "age": {
+    "min": 12,
+    "max": 12,
+    "label": "ab 12 Jahren"
+   },
+   "url": "https://www.langnauamalbis.ch/_rte/anlass/7830823",
+   "w": "https://www.turbinetheater.ch/event/sophia/"
+  },
+  {
+   "gemeinden": [
     "zuerich"
    ],
    "id": "zuerich-kd32126-2027-03-14",
@@ -28730,7 +28663,7 @@ window.FAMILIENAGENDA = {
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4613-64363",
+   "id": "horgen-4613-64479",
    "name": "ElKi-Singen",
    "von": "2027-03-18",
    "bis": "2027-03-18",
@@ -28742,7 +28675,7 @@ window.FAMILIENAGENDA = {
     "max": 4,
     "label": "Kleinkinder mit Eltern"
    },
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4613/eventdate/64363",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4613/eventdate/64479",
    "w": "https://refhorgen.ch/veranstaltung/64960"
   },
   {
@@ -29626,7 +29559,7 @@ window.FAMILIENAGENDA = {
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4628-64264",
+   "id": "horgen-4628-64381",
    "name": "Gschichtehöck vor Ostern",
    "von": "2027-03-20",
    "bis": "2027-03-20",
@@ -29634,7 +29567,7 @@ window.FAMILIENAGENDA = {
    "veranstalter": "",
    "time": "10.00 - 12.00",
    "age": null,
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4628/eventdate/64264",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4628/eventdate/64381",
    "w": "https://refhorgen.ch/gemeindeleben/kinder-und-familie/gschichtehoeck-fiire-mit-de-chliine/"
   },
   {
@@ -30527,6 +30460,24 @@ window.FAMILIENAGENDA = {
   },
   {
    "gemeinden": [
+    "wiesendangen"
+   ],
+   "id": "wiesendangen-4391447",
+   "name": "Dem Osterhasen auf der Spur",
+   "von": "2027-03-23",
+   "bis": "2027-03-23",
+   "ort": "Bibliothek Wiesendangen, Wisenthalle",
+   "veranstalter": "Bibliothek Wiesendangen",
+   "time": "9.30 - 10.30",
+   "age": {
+    "min": 2,
+    "max": 4,
+    "label": "2 bis 4 Jahre"
+   },
+   "url": "https://www.wiesendangen.ch/_rte/anlass/4391447"
+  },
+  {
+   "gemeinden": [
     "wallisellen"
    ],
    "id": "wallisellen-7851070",
@@ -31040,7 +30991,7 @@ window.FAMILIENAGENDA = {
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4614-64364",
+   "id": "horgen-4614-64480",
    "name": "ElKi-Singen",
    "von": "2027-03-25",
    "bis": "2027-03-25",
@@ -31052,7 +31003,7 @@ window.FAMILIENAGENDA = {
     "max": 4,
     "label": "Kleinkinder mit Eltern"
    },
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4614/eventdate/64364",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4614/eventdate/64480",
    "w": "https://refhorgen.ch/veranstaltung/64961"
   },
   {
@@ -31383,7 +31334,7 @@ window.FAMILIENAGENDA = {
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4626-64262",
+   "id": "horgen-4626-64379",
    "name": "Gschichtehöck vor Ostern",
    "von": "2027-03-27",
    "bis": "2027-03-27",
@@ -31391,7 +31342,7 @@ window.FAMILIENAGENDA = {
    "veranstalter": "",
    "time": "10.00 - 12.00",
    "age": null,
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4626/eventdate/64262",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4626/eventdate/64379",
    "w": "https://refhorgen.ch/veranstaltung/62243"
   },
   {
@@ -31588,6 +31539,26 @@ window.FAMILIENAGENDA = {
    },
    "url": "https://www.buelach.ch/_rte/anlass/7920226",
    "w": "https://eventfrog.ch/de/p/freizeit-ausfluege/gruppen-spiele/rettet-zauberschueler-elian-das-magische-kinder-abenteuer-buelach-7539134267047078925.html"
+  },
+  {
+   "gemeinden": [
+    "zuerich"
+   ],
+   "id": "zuerich-kd32126-2027-03-28",
+   "q": "q-kindaling",
+   "name": "Wenn die Trommel ruft...",
+   "von": "2027-03-28",
+   "bis": "2027-03-28",
+   "ort": "Zürich Seefeld",
+   "veranstalter": "NONAM",
+   "time": "",
+   "age": {
+    "min": 6,
+    "max": 10,
+    "label": "6 bis 10 Jahre"
+   },
+   "url": "https://www.kindaling.de/sonstige-veranstaltungen/wenn-die-trommel-ruft/zuerich-seefeld",
+   "w": "http://www.nonam.ch"
   },
   {
    "gemeinden": [
@@ -34440,20 +34411,20 @@ window.FAMILIENAGENDA = {
    "gemeinden": [
     "u"
    ],
-   "id": "u-fa411026",
-   "q": "q-kath",
+   "id": "u-7947268",
    "name": "Chliichind-Fiir",
    "von": "2027-04-10",
    "bis": "2027-04-10",
-   "ort": "Neuwiesenstrasse 17",
-   "veranstalter": "Kath. Pfarrei St. Andreas",
+   "ort": "Röm.-kath. Kirche St. Andreas",
+   "veranstalter": "Katholische Pfarrei St. Andreas",
    "time": "10.00",
    "age": {
     "min": 0,
     "max": 4,
     "label": "Kleinkinder mit Eltern"
    },
-   "url": "https://www.forum-magazin.ch/uster/agenda/20270410-chliichind-fiir-411026/"
+   "url": "https://www.uster.ch/_rte/anlass/7947268",
+   "w": "https://www.pfarrei-uster.ch/"
   },
   {
    "gemeinden": [
@@ -36121,7 +36092,7 @@ window.FAMILIENAGENDA = {
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4387-64344",
+   "id": "horgen-4387-64460",
    "name": "Städtereise Mailand",
    "von": "2027-04-16",
    "bis": "2027-04-18",
@@ -36133,7 +36104,7 @@ window.FAMILIENAGENDA = {
     "max": 12,
     "label": "ab 15 Jahren"
    },
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4387/eventdate/64344",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4387/eventdate/64460",
    "w": "https://refhorgen.ch/veranstaltung/64759"
   },
   {
@@ -38434,6 +38405,24 @@ window.FAMILIENAGENDA = {
   },
   {
    "gemeinden": [
+    "wiesendangen"
+   ],
+   "id": "wiesendangen-6577552",
+   "name": "Muttertagsbasteln",
+   "von": "2027-05-05",
+   "bis": "2027-05-05",
+   "ort": "Bibliothek Wiesendangen, Wisenthalle",
+   "veranstalter": "Bibliothek Wiesendangen",
+   "time": "14.00 - 15.00",
+   "age": {
+    "min": 6,
+    "max": 8,
+    "label": "6 bis 8 Jahre"
+   },
+   "url": "https://www.wiesendangen.ch/_rte/anlass/6577552"
+  },
+  {
+   "gemeinden": [
     "buelach"
    ],
    "id": "buelach-7920349",
@@ -38672,6 +38661,21 @@ window.FAMILIENAGENDA = {
     "label": "Familien, alle Alter"
    },
    "url": "https://www.knonau.ch/dorfleben/freizeit-sport/veranstaltungen/detail.html/516/event/4397/eventdate/3175"
+  },
+  {
+   "gemeinden": [
+    "d"
+   ],
+   "id": "d-7947280",
+   "name": "Muttertagskonzert",
+   "von": "2027-05-09",
+   "bis": "2027-05-09",
+   "ort": "Obere Mühle",
+   "veranstalter": "Stadtmusik Dübendorf",
+   "time": "10.00 - 14.00",
+   "age": null,
+   "url": "https://www.duebendorf.ch/_rte/anlass/7947280",
+   "w": "https://www.stadtmusik-duebendorf.ch/"
   },
   {
    "gemeinden": [
@@ -40545,7 +40549,7 @@ window.FAMILIENAGENDA = {
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-4644-64354",
+   "id": "horgen-4644-64470",
    "name": "Fofeldea-Tag mit Sponsorenlauf",
    "von": "2027-05-22",
    "bis": "2027-05-22",
@@ -40553,7 +40557,7 @@ window.FAMILIENAGENDA = {
    "veranstalter": "",
    "time": "13.00 - 16.00",
    "age": null,
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4644/eventdate/64354",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/4644/eventdate/64470",
    "w": "https://www.fofeldea-lebt.ch/"
   },
   {
@@ -43952,6 +43956,24 @@ window.FAMILIENAGENDA = {
   },
   {
    "gemeinden": [
+    "s"
+   ],
+   "id": "s-2740",
+   "name": "Fiire mit de Chliine",
+   "von": "2027-06-12",
+   "bis": "2027-06-12",
+   "ort": "",
+   "veranstalter": "",
+   "time": "",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.schwerzenbach.ch/aktuelles/veranstaltungskalender/?tx_bssevents_calendar%5Baction%5D=detail&tx_bssevents_calendar%5Bappointment%5D=2740&tx_bssevents_calendar%5Bcontroller%5D=Event&cHash=a097d47840e5480495953effcd179e44f63b4f0c5c93a8066edf4dea2653dbbc"
+  },
+  {
+   "gemeinden": [
     "hw"
    ],
    "id": "hw-7927702",
@@ -44964,6 +44986,25 @@ window.FAMILIENAGENDA = {
    "age": null,
    "url": "https://www.seuzach.ch/_rte/anlass/7902916",
    "w": "https://www.ceviseuzi.ch"
+  },
+  {
+   "gemeinden": [
+    "u"
+   ],
+   "id": "u-7947271",
+   "name": "Chliichind-Fiir",
+   "von": "2027-06-19",
+   "bis": "2027-06-19",
+   "ort": "Röm.-kath. Kirche St. Andreas",
+   "veranstalter": "Katholische Pfarrei St. Andreas",
+   "time": "10.00",
+   "age": {
+    "min": 0,
+    "max": 4,
+    "label": "Kleinkinder mit Eltern"
+   },
+   "url": "https://www.uster.ch/_rte/anlass/7947271",
+   "w": "https://www.pfarrei-uster.ch/"
   },
   {
    "gemeinden": [
@@ -48760,6 +48801,24 @@ window.FAMILIENAGENDA = {
   },
   {
    "gemeinden": [
+    "wiesendangen"
+   ],
+   "id": "wiesendangen-5370088",
+   "name": "Sommerferienprogamm",
+   "von": "2027-08-17",
+   "bis": "2027-08-17",
+   "ort": "Bibliothek Wiesendangen, Wisenthalle",
+   "veranstalter": "Bibliothek Wiesendangen",
+   "time": "9.00 - 11.00",
+   "age": {
+    "min": 10,
+    "max": 12,
+    "label": "10 bis 12 Jahre"
+   },
+   "url": "https://www.wiesendangen.ch/_rte/anlass/5370088"
+  },
+  {
+   "gemeinden": [
     "thalwil"
    ],
    "id": "thalwil-7604695",
@@ -49676,6 +49735,20 @@ window.FAMILIENAGENDA = {
     "label": "Familien, alle Alter"
    },
    "url": "https://www.thalwil.ch/_rte/anlass/7604704"
+  },
+  {
+   "gemeinden": [
+    "wiesendangen"
+   ],
+   "id": "wiesendangen-7373101",
+   "name": "Kreativ mit Susanne",
+   "von": "2027-09-08",
+   "bis": "2027-09-08",
+   "ort": "Bibliothek Wiesendangen, Wisenthalle",
+   "veranstalter": "Bibliothek Wiesendangen",
+   "time": "14.00 - 16.00",
+   "age": null,
+   "url": "https://www.wiesendangen.ch/_rte/anlass/7373101"
   },
   {
    "gemeinden": [
@@ -50858,8 +50931,12 @@ window.FAMILIENAGENDA = {
    "bis": "2027-10-03",
    "ort": "Gemeindezentrum Brüelmatt",
    "veranstalter": "Gemeindeverwaltung Birmensdorf",
-   "time": "",
-   "age": null,
+   "time": "14.00 - 14.55",
+   "age": {
+    "min": 5,
+    "max": 12,
+    "label": "ab 5 Jahren"
+   },
    "url": "https://www.birmensdorf.ch/_rte/anlass/7289216"
   },
   {
@@ -51221,7 +51298,7 @@ window.FAMILIENAGENDA = {
    "gemeinden": [
     "horgen"
    ],
-   "id": "horgen-3548-64277",
+   "id": "horgen-3548-64394",
    "name": "Chindermusicalwuche 2027",
    "von": "2027-10-12",
    "bis": "2027-10-15",
@@ -51229,7 +51306,7 @@ window.FAMILIENAGENDA = {
    "veranstalter": "",
    "time": "9.00",
    "age": null,
-   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/3548/eventdate/64277",
+   "url": "https://www.horgen.ch/leben-in-horgen/freizeit/veranstaltungen/veranstaltung-details.html/100/event/3548/eventdate/64394",
    "w": "https://refhorgen.ch/veranstaltung/62568"
   },
   {
@@ -51697,6 +51774,24 @@ window.FAMILIENAGENDA = {
    },
    "url": "https://www.ilef.ch/_rte/anlass/7818814",
    "w": "http://www.bibliotheksverein.ch/illnau"
+  },
+  {
+   "gemeinden": [
+    "wiesendangen"
+   ],
+   "id": "wiesendangen-7713862",
+   "name": "Übernachtung der Kuscheltiere",
+   "von": "2027-10-29",
+   "bis": "2027-10-29",
+   "ort": "Bibliothek Wiesendangen, Wisenthalle",
+   "veranstalter": "Bibliothek Wiesendangen",
+   "time": "17.00 - 18.00",
+   "age": {
+    "min": 4,
+    "max": 6,
+    "label": "4 bis 6 Jahre"
+   },
+   "url": "https://www.wiesendangen.ch/_rte/anlass/7713862"
   },
   {
    "gemeinden": [
@@ -52233,6 +52328,20 @@ window.FAMILIENAGENDA = {
     "label": "Familien, alle Alter"
    },
    "url": "https://www.thalwil.ch/_rte/anlass/7604731"
+  },
+  {
+   "gemeinden": [
+    "wiesendangen"
+   ],
+   "id": "wiesendangen-7373104",
+   "name": "Kreativ mit Susanne",
+   "von": "2027-11-10",
+   "bis": "2027-11-10",
+   "ort": "Bibliothek Wiesendangen, Wisenthalle",
+   "veranstalter": "Bibliothek Wiesendangen",
+   "time": "14.00 - 16.00",
+   "age": null,
+   "url": "https://www.wiesendangen.ch/_rte/anlass/7373104"
   },
   {
    "gemeinden": [
